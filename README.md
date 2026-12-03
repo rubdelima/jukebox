@@ -235,3 +235,18 @@ uv run --with faster-whisper python scripts/verify_speech.py --asr-device cuda
 
 This checker is a diagnostic, not a dependency loaded by normal inference. `--asr-device cpu`
 avoids sharing CUDA memory when validating larger precision configurations.
+
+### Orange Pi test status — December 3, 2026
+
+The actual board was ARM64/A733 with 3.7 GiB RAM. Python 3.12.16, CPU torch
+2.8.0+cpu and torchaudio 2.8.0 installed successfully; the official checkpoint downloaded.
+The model loaded with 196 INT8 Linear layers and one quantized language embedding,
+using approximately 2 GiB process RSS. The automated suite passed 31 tests locally.
+
+The end-to-end board audio test was stopped: CPU sensors reported approximately
+100–101 °C, both fast cores were at 416 MHz rather than their 2 GHz maximum, and
+CPU cooling devices reported their maximum throttling states. The user confirmed no
+heatsink or fan was installed. No completed board audio or intelligibility score was
+obtained, and no audio was saved. The prolonged times must not be presented as a normal
+performance benchmark of a cooled board. The voice process was stopped instead of
+continuing heavy inference. Resume the local audio benchmark after cooling is addressed.

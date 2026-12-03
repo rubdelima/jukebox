@@ -93,3 +93,10 @@ with QNNPACK versus 0.079 s with oneDNN (same two little cores and matrix shape)
 justifies the current oneDNN preference; it is not an end-to-end speedup claim. CPUs 6–7
 were verified as the faster Cortex-A76 cores, so the measured server was launched with
 `taskset -c 6,7`. Do not assume those CPU IDs on other boards.
+
+Current Orange Pi handoff: the December 3 hardware test reached reported CPU temperatures
+around 100–101 °C, 416 MHz fast-core clocks, and maximum thermal cooling states. The
+user confirmed that the board had no heatsink or fan. The voice server was stopped; do not
+resume a sustained benchmark on that board until the cooling issue is addressed. Python
+and the CPU checkpoint are installed, but no completed board speech-quality result was
+obtained. Do not generalize the throttled timings to normal cooled-board performance.
