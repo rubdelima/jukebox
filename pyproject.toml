@@ -5,11 +5,11 @@ build-backend = "hatchling.build"
 [project]
 name = "jukebokx"
 version = "0.1.0"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.14"
 dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "numpy>=1.26,<3", "soundfile>=0.12,<1", "httpx>=0.27,<1"]
 
 [project.optional-dependencies]
-inference = ["omnivoice @ git+https://github.com/k2-fsa/OmniVoice.git@4d5ed0f0621507e8aebd4560bde316549e85c553"]
+inference = ["omnivoice @ https://github.com/k2-fsa/OmniVoice/archive/4d5ed0f0621507e8aebd4560bde316549e85c553.tar.gz"]
 notebook = ["jupyterlab>=4,<5", "ipywidgets>=8,<9", "ipykernel>=6,<8"]
 test = ["pytest>=8,<10", "nbformat>=5,<6", "nbclient>=0.10,<1"]
 
@@ -20,7 +20,7 @@ voice-server = "jukebokx.cli:server_main"
 
 [dependency-groups]
 inference = [
-  "omnivoice @ git+https://github.com/k2-fsa/OmniVoice.git@4d5ed0f0621507e8aebd4560bde316549e85c553",
+  "omnivoice @ https://github.com/k2-fsa/OmniVoice/archive/4d5ed0f0621507e8aebd4560bde316549e85c553.tar.gz",
   "torch==2.8.0",
   "torchaudio==2.8.0",
   "bitsandbytes>=0.48,<1; sys_platform == 'linux' and platform_machine == 'x86_64'",
@@ -31,8 +31,19 @@ dev = ["jupyterlab>=4,<5", "ipywidgets>=8,<9", "ipykernel>=6,<8", "pytest>=8,<10
 default-groups = ["dev", "inference"]
 
 [tool.uv.sources]
-torch = [{ index = "pytorch-cuda", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'" }]
-torchaudio = [{ index = "pytorch-cuda", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'" }]
+torch = [
+  { index = "pytorch-cuda", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'" },
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux' and platform_machine == 'aarch64'" },
+]
+torchaudio = [
+  { index = "pytorch-cuda", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'" },
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux' and platform_machine == 'aarch64'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
 
 [[tool.uv.index]]
 name = "pytorch-cuda"
