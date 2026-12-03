@@ -24,7 +24,9 @@ def runtime_options(parser, optional=False):
                         help="Hugging Face model ID or compatible local directory.")
     parser.add_argument("--quantization", choices=["none", "int8", "int4"],
                         default=None if optional else os.getenv("JUKEBOKX_QUANTIZATION", "none"),
-                        help="Startup weight quantization. int4 = NF4 + double quantization; CUDA required.")
+                        help="Startup quantization: CPU int8 = Torch dynamic; CUDA int8/int4 = bitsandbytes. CPU int4 is unavailable.")
+    parser.add_argument("--threads", type=int, default=None if optional else os.getenv("JUKEBOKX_THREADS"),
+                        help="CPU inference threads; ARM64 defaults to 2. Set at startup.")
     parser.add_argument("--dtype", choices=["auto", "float16", "bfloat16", "float32"],
                         default=None if optional else os.getenv("JUKEBOKX_DTYPE", "auto"),
                         help="Startup compute/non-quantized dtype. auto: float16 on CUDA, float32 on CPU.")
@@ -111,17 +113,20 @@ def prefer_cached_hub(model_id):
     if not all((snapshot / name).is_file() for name in required):
         return
     import importlib.util
-    if importlib.util.find_spec("kernels") is not None:
+    if os.getenv("USE_HUB_KERNELS", "1") != "0" and importlib.util.find_spec("kernels") is not None:
         if not all((hub / ("kernels--kernels-community--" + name)).is_dir()
                    for name in ["activation", "rotary", "liger-kernels"]):
             return
     os.environ["HF_HUB_OFFLINE"] = "1"
 
 
-def quiet_loading(model_id=None):
+def quiet_loading(model_id=None, device=None):
     os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
     os.environ.setdefault("TRANSFORMERS_VERBOSITY", "error")
     logging.getLogger("kernels").setLevel(logging.ERROR)
+    import platform
+    if device == "cpu" or (platform.system() == "Linux" and platform.machine() == "aarch64"):
+        os.environ.setdefault("USE_HUB_KERNELS", "0")
     prefer_cached_hub(model_id or os.getenv("JUKEBOKX_MODEL", "k2-fsa/OmniVoice"))
 
 
@@ -141,9 +146,9 @@ def local_main(argv=None):
     try:
         request = prepare(args)
         player = find_player(args)
-        quiet_loading(args.model)
+        quiet_loading(args.model, args.device)
         engine = VoiceEngine(model_id=args.model, device=args.device,
-                             quantization=args.quantization, dtype=args.dtype)
+                             quantization=args.quantization, dtype=args.dtype, threads=args.threads)
         print(f"Loading model (quantization={engine.quantization}, dtype={engine.dtype}, device={engine.device})…", flush=True)
         print_request(request)
         wav, metrics = engine.synthesize(request)
@@ -205,10 +210,10 @@ def start_server(args, client):
         raise RuntimeError("Remote API is unavailable. Start it on the remote host; auto-start only supports http://127.0.0.1:PORT.")
     port = urlparse(args.url).port or 80
     command = [sys.executable, "-m", "jukebokx.cli", "serve", "--host", "127.0.0.1", "--port", str(port)]
-    for name in ["device", "model", "quantization", "dtype"]:
+    for name in ["device", "model", "quantization", "dtype", "threads"]:
         value = getattr(args, name)
         if value is not None:
-            command.extend([f"--{name}", value])
+            command.extend([f"--{name}", str(value)])
     process = subprocess.Popen(command, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
                                stderr=subprocess.DEVNULL, start_new_session=True)
     deadline = time.monotonic() + 15
@@ -226,8 +231,8 @@ def start_server(args, client):
 
 
 def match_config(args, status):
-    for option, key in [("quantization", "quantization"), ("dtype", "dtype"), ("model", "model"), ("device", "device")]:
-        requested = getattr(args, option)
+    for option, key in [("quantization", "quantization"), ("dtype", "dtype"), ("model", "model"), ("device", "device"), ("threads", "threads")]:
+        requested = getattr(args, option, None)
         # An automatic device resolves to a concrete device after loading.
         if requested is not None and not (option == "device" and requested == "auto") and requested != status.get(key):
             raise RuntimeError(f"Running API has {option}={status.get(key)}, requested {requested}. Use --restart with the new startup options.")
@@ -296,11 +301,11 @@ def server_main(argv=None):
     parser.add_argument("--port", type=int, default=8765)
     runtime_options(parser)
     args = parser.parse_args(argv)
-    quiet_loading(args.model)
+    quiet_loading(args.model, args.device)
     import uvicorn
     from jukebokx.api import create_app
     engine = VoiceEngine(model_id=args.model, device=args.device,
-                         quantization=args.quantization, dtype=args.dtype)
+                         quantization=args.quantization, dtype=args.dtype, threads=args.threads)
     server = None
     app = create_app(engine, shutdown_callback=lambda: setattr(server, "should_exit", True))
     server = uvicorn.Server(uvicorn.Config(app, host=args.host, port=args.port, workers=1, access_log=False))

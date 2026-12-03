@@ -35,7 +35,7 @@ class BusyError(RuntimeError):
 
 
 class VoiceEngine:
-    def __init__(self, model_id=None, device=None, loader=None, quantization=None, dtype=None):
+    def __init__(self, model_id=None, device=None, loader=None, quantization=None, dtype=None, threads=None):
         self.model_id = model_id or os.getenv("JUKEBOKX_MODEL", "k2-fsa/OmniVoice")
         self.device = device or os.getenv("JUKEBOKX_DEVICE", "auto")
         self.quantization = quantization or os.getenv("JUKEBOKX_QUANTIZATION", "none")
@@ -45,6 +45,12 @@ class VoiceEngine:
         if self.dtype not in {"auto", "float16", "bfloat16", "float32"}:
             raise ValueError("dtype must be auto, float16, bfloat16 or float32")
         self.resolved_dtype = None
+        configured_threads = threads if threads is not None else os.getenv("JUKEBOKX_THREADS")
+        self.threads = int(configured_threads) if configured_threads is not None else None
+        if self.threads is not None and self.threads < 1:
+            raise ValueError("threads must be a positive integer")
+        self.quantization_backend = None
+        self.quantized_embeddings = 0
         self.quantized_linear_layers = 0
         self._voice_prompts = {}
         self._model = None
@@ -56,6 +62,8 @@ class VoiceEngine:
                 "quantization": self.quantization, "dtype": self.dtype,
                 "resolved_dtype": self.resolved_dtype,
                 "quantized_linear_layers": self.quantized_linear_layers,
+                "quantized_embeddings": self.quantized_embeddings,
+                "quantization_backend": self.quantization_backend, "threads": self.threads,
                 "cached_voice_references": len(self._voice_prompts),
                 "loaded": self._model is not None, "busy": self._lock.locked()}
 
@@ -66,21 +74,33 @@ class VoiceEngine:
             self._model = self._loader()
             return
         import torch
-        from omnivoice import OmniVoice
 
         device = self.device
         if device == "auto":
             device = "cuda:0" if torch.cuda.is_available() else "cpu"
         if device.startswith("cuda") and not torch.cuda.is_available():
             raise RuntimeError("CUDA unavailable. Check PyTorch and the NVIDIA driver.")
+        if device == "cpu":
+            os.environ.setdefault("USE_HUB_KERNELS", "0")
+        from omnivoice import OmniVoice
         dtype_name = self.dtype
         if dtype_name == "auto":
             dtype_name = "float16" if device.startswith("cuda") else "float32"
         dtype = getattr(torch, dtype_name)
+        if device == "cpu":
+            import platform
+            if self.threads is None and platform.machine() == "aarch64":
+                self.threads = 2
+            if self.threads is not None:
+                torch.set_num_threads(self.threads)
+            if self.quantization == "int4":
+                raise ValueError("CPU INT4 is not implemented. Use --quantization int8 or none on CPU.")
+            if self.quantization == "int8" and dtype_name != "float32":
+                raise ValueError("CPU INT8 requires --dtype auto or float32.")
         kwargs = {}
-        if self.quantization != "none":
-            if not device.startswith("cuda"):
-                raise ValueError("This int8/int4 backend requires NVIDIA CUDA. Use --quantization none on CPU.")
+        if device == "cpu":
+            kwargs["use_kernels"] = False
+        if self.quantization != "none" and device.startswith("cuda"):
             import importlib.util
             if importlib.util.find_spec("bitsandbytes") is None:
                 raise RuntimeError("bitsandbytes is missing. Run uv sync --group inference.")
@@ -96,13 +116,22 @@ class VoiceEngine:
             self.model_id, device_map=device,
             dtype=dtype, load_asr=False, **kwargs,
         ).eval()
-        if self.quantization != "none":
+        if self.quantization == "int8" and device == "cpu":
+            from jukebokx.cpu_quantization import quantize_transformer
+            try:
+                self._model.llm, backend, self.quantized_linear_layers, self.quantized_embeddings = quantize_transformer(self._model.llm)
+                self.quantization_backend = "torch-" + backend
+            except Exception:
+                self._model = None
+                raise
+        elif self.quantization != "none":
             from bitsandbytes.nn import Linear4bit, Linear8bitLt
             layer_type = Linear4bit if self.quantization == "int4" else Linear8bitLt
             self.quantized_linear_layers = sum(isinstance(module, layer_type) for module in self._model.modules())
             if not self.quantized_linear_layers:
                 self._model = None
                 raise RuntimeError("Requested quantization was not applied: no quantized Linear layers found.")
+            self.quantization_backend = "bitsandbytes"
         self.device = device
         self.resolved_dtype = dtype_name
 
@@ -122,6 +151,8 @@ class VoiceEngine:
             self._model = None
             self._voice_prompts.clear()
             self.quantized_linear_layers = 0
+            self.quantized_embeddings = 0
+            self.quantization_backend = None
             gc.collect()
             # Não importa torch apenas para consultar/liberar um modelo ainda não usado.
             import sys

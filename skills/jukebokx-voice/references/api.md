@@ -94,7 +94,7 @@ ipywidgets rendering, which was not available in the user's editor.
 
 | Request | Effect |
 | --- | --- |
-| `GET /health` | `model`, `device`, `quantization`, requested `dtype`, `resolved_dtype`, `quantized_linear_layers`, `cached_voice_references`, `loaded`, `busy`; no loading |
+| `GET /health` | `model`, `device`, `quantization`, requested `dtype`, `resolved_dtype`, `quantized_linear_layers`, `quantized_embeddings`, `quantization_backend`, `threads`, `cached_voice_references`, `loaded`, `busy`; no loading |
 | `POST /model/load` | Load using startup configuration |
 | `POST /model/unload` | Release model and unused CUDA cache; retain configuration |
 | `POST /server/shutdown` | Gracefully stop managed voice-server/auto-start API; not present in bare app |
@@ -112,3 +112,8 @@ if a server lacks the shutdown endpoint, stop its foreground process with Ctrl+C
 
 For Orange Pi as a remote client, use an SSH tunnel or an already reachable authorized API.
 The client plays sound on the Orange Pi. Model changes happen on the server, not the client.
+
+CPU startup flags `--device cpu --quantization int8 --threads 2` select Torch dynamic
+quantization, with oneDNN on ARM64, with QNNPACK fallback. These are not request fields. CPU INT8 uses FP32
+activations/non-quantized components; INT4 remains CUDA-only. For slow board measurements,
+`voice-online --timeout 900` allows a longer request but does not cancel work on timeout.

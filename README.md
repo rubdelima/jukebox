@@ -81,12 +81,15 @@ Available options:
 | `--quantization` | `none` (default), `int8`, `int4` |
 | `--dtype` | `auto` (default), `float16`, `bfloat16`, `float32` |
 | `--device` | `auto` (default), `cuda:0`, `cpu` |
+| `--threads` | CPU thread count; default 2 on ARM64 |
 | `--model` | Official `k2-fsa/OmniVoice` by default, or compatible local directory |
 
-INT8/INT4 use bitsandbytes on CUDA. INT4 is NF4 with double quantization. Eligible Linear
-weights in the speech model are quantized; the separate audio tokenizer is not converted.
+On CUDA, INT8/INT4 use bitsandbytes. On CPU, INT8 uses Torch dynamic quantization
+(oneDNN on ARM64, with QNNPACK fallback), including the language-model embeddings; CPU INT4 is not implemented. INT4 is NF4 with double quantization. Eligible Linear
+weights are quantized; CPU INT8 additionally quantizes the language-model embeddings.
+The separate audio tokenizer is not converted.
 `none` means floating-point weights; `auto` dtype uses FP16 on CUDA and FP32 on CPU.
-These modes are not an ARM/NPU quantization implementation for Orange Pi.
+CPU INT8 is an ARM CPU implementation, not NPU/RKNN acceleration.
 The API does not accept a quantization change in a speech payload. See
 [quantization details](skills/jukebokx-voice/references/quantization.md).
 
@@ -109,7 +112,7 @@ loaded API on a constrained GPU. A client timeout does not cancel server work.
 
 The default managed service listens on `127.0.0.1:8765`. An optional `--url` points the online
 client to an existing remote API; it is not necessary for normal tests. Startup environment
-variables: `JUKEBOKX_MODEL`, `JUKEBOKX_DEVICE`, `JUKEBOKX_QUANTIZATION`, `JUKEBOKX_DTYPE`.
+variables: `JUKEBOKX_MODEL`, `JUKEBOKX_DEVICE`, `JUKEBOKX_QUANTIZATION`, `JUKEBOKX_DTYPE`, `JUKEBOKX_THREADS`.
 `JUKEBOKX_API_KEY` enables Bearer authentication. `JUKEBOKX_API_URL` selects a client URL.
 CLI help, errors, flags and JSON field names are English.
 
@@ -128,12 +131,43 @@ of another provider's API. User-supplied reference-audio cloning is not exposed;
 
 `uv run` installs the project from `uv.lock` automatically. This project's default dependency
 groups include inference and development/notebook tools. On Linux x86_64, torch and torchaudio
-are pinned to 2.8.0 from the CUDA 12.8 wheel index. Model weights and the audio tokenizer are
+are pinned to 2.8.0 from the CUDA 12.8 wheel index. On Linux ARM64 they come from the
+official CPU wheel index. `.python-version` selects Python 3.12; Python 3.14 is excluded.
+The source archive pins the same OmniVoice commit while preventing its development-only
+CUDA source configuration from overriding this project's ARM64 CPU selection. Model weights and the audio tokenizer are
 cached separately on first use. For a complete cached official checkpoint and optional kernels,
 the CLI prefers offline loading to avoid repeated Hub checks and HTTP 429 waits. Explicitly
 set `HF_HUB_OFFLINE=0` to refresh/download, or `HF_HUB_OFFLINE=1` to force offline loading. Ensure the NVIDIA driver supports the installed build.
 
-For an Orange Pi used only as a client, skip the inference/dev groups:
+### Run locally on Orange Pi (ARM64)
+
+```bash
+git pull --ff-only
+uv sync --python 3.12
+taskset -c 6,7 uv run voice-server --device cpu --quantization int8 --threads 2
+```
+
+On the tested Orange Pi 4 Pro/A733, CPUs 6–7 are the faster Cortex-A76 cores;
+`taskset` confines this server to those cores. Check topology before copying that affinity
+to another board. Keep the server terminal open. In another terminal on the Orange Pi:
+
+```bash
+uv run voice-online "Olá! Estou rodando na Orange Pi." --instruct "female, low pitch" --timeout 900
+```
+
+The API and model both run on the board. On a 4 GB board, CPU INT8 reduces the transformer
+weights and embeddings; the audio tokenizer remains floating point. The first Portuguese
+request also prepares the in-memory voice reference. This CPU path is materially slower
+than NVIDIA inference; measure cold and warm requests independently. No NPU backend is used.
+`--timeout 900` allows a long CPU test and does not make inference faster.
+
+The built-in `aplay` player uses the board's default ALSA output. Connect a speaker/headphones
+to that output to hear the result. `--no-play` runs inference without playback or audio files.
+No sudo package installation was needed for the Python setup or the existing aplay player.
+
+### Orange Pi as an HTTP client (alternative)
+
+For inference on an existing NVIDIA service instead of local inference:
 
 ```bash
 uv run --no-default-groups voice-online "Olá pela Orange Pi." --url http://127.0.0.1:8765 --instruct "female"
@@ -145,8 +179,7 @@ This example expects a pre-existing SSH tunnel on the Orange Pi:
 ssh -N -L 8765:127.0.0.1:8765 USER@NVIDIA_NOTEBOOK_IP
 ```
 
-Playback happens on the client machine. The CUDA model stays on the NVIDIA notebook.
-Local Orange Pi inference/quantization still needs a separately validated ARM backend.
+Playback happens on the client machine. Only this alternative uses the NVIDIA notebook.
 
 ## Notebook (optional)
 

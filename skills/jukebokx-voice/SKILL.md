@@ -71,7 +71,7 @@ ASR checks words, not naturalness or successful laughter realization. Listening 
 
 ## Initialization versus inference
 
-`--quantization none|int8|int4`, `--dtype`, `--device`, and `--model` initialize the model.
+`--quantization none|int8|int4`, `--dtype`, `--device`, `--threads`, and `--model` initialize the model.
 They are not fields of the speech request. To change a running local API configuration:
 
 ```bash
@@ -80,10 +80,10 @@ uv run voice-online --status
 ```
 
 A mismatch without `--restart` is an error, not permission to silently use the old mode.
-INT4 uses NF4 with double quantization. INT8/INT4 in this project use bitsandbytes on NVIDIA
-CUDA and quantize the speech transformer's eligible Linear weights, not the separate audio
-tokenizer. They are not RKNN/GGUF/Orange Pi quantization. `none` still uses a floating-point
-dtype. See [references/quantization.md](references/quantization.md) before configuring or
+INT4 uses NF4 with double quantization on CUDA. CUDA INT8/INT4 use bitsandbytes; CPU INT8
+uses Torch dynamic quantization (oneDNN on ARM64, with QNNPACK fallback), including language-model embeddings.
+The audio tokenizer remains floating point. CPU INT4 is not implemented. Neither backend
+is RKNN/NPU acceleration. `none` still uses a floating-point dtype. See [references/quantization.md](references/quantization.md) before configuring or
 comparing memory/precision modes.
 
 For API payloads, all exposed generation fields and defaults, authentication, status/error
@@ -119,3 +119,10 @@ not a promise to securely erase RAM, swap, or browser caches.
 
 Implementation is pinned to upstream commit `4d5ed0f0621507e8aebd4560bde316549e85c553`.
 The official model ID resolves its own current weight revision; these are separate versions.
+
+For local Orange Pi inference, use Python 3.12 and the ARM64 CPU lockfile branch:
+`uv sync --python 3.12`, then `uv run voice-server --device cpu --quantization int8 --threads 2`.
+The board can then call `voice-online` locally. A 4 GB board needs a small memory footprint;
+prefer CPU INT8 for that test, and allow a long timeout. Do not describe a local CPU run as
+a remote NVIDIA run or promise NVIDIA latency. The HTTP-client-only setup is an alternative,
+not a prerequisite for using the board.
