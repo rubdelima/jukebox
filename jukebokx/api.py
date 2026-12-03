@@ -61,6 +61,8 @@ def create_app(engine=None, api_key=None, shutdown_callback=None):
             "X-Audio-Duration": f'{metrics["duration_s"]:.4f}',
             "X-Generation-Seconds": f'{metrics["elapsed_s"]:.4f}',
             "X-RTF": f'{metrics["rtf"]:.4f}',
+            "X-Voice-Mode": metrics["voice_mode"],
+            "X-Reference-Seconds": f'{metrics["reference_preparation_s"]:.4f}',
         })
 
     return app

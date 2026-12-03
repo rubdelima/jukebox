@@ -19,7 +19,7 @@ provides a foreground server. HTTP JSON uses the following English field names.
 | `language` | `--language` | `pt` | 2–40 characters; valid native language code/name |
 | `instruct` | `--instruct` | null | Up to 300 characters; see controls.md |
 | `speed` | `--speed` | 1.0 | 0.5–2.0 |
-| `num_step` | `--num-step` (or `--num_step`) | 32 | Integer 4–64 |
+| `num_step` | `--num-step` (or `--num_step`) | 16 | Integer 4–64 |
 | `duration` | `--duration` | null | >0, ≤60 seconds; overrides speed |
 | `guidance_scale` | `--guidance-scale` | 2.0 | 0–10 |
 | `t_shift` | `--t-shift` | 0.1 | >0, ≤1 |
@@ -28,6 +28,20 @@ provides a foreground server. HTTP JSON uses the following English field names.
 | `layer_penalty_factor` | `--layer-penalty-factor` | 5.0 | 0–100 |
 | `position_temperature` | `--position-temperature` | 5.0 | 0–100 |
 | `class_temperature` | `--class-temperature` | 0.0 | 0–10 |
+
+Two additional **wrapper** controls (not native generation keywords):
+
+| Field | CLI | Default | Behavior |
+| --- | --- | --- | --- |
+| `seed` | `--seed` | 42 | Torch RNG seed, 0–4294967295; null disables seeding. CLI -1 maps to null. |
+| `stabilize_voice` | `--stabilize-voice` / `--no-stabilize-voice` | true | For Portuguese, generate and reuse a RAM-only encoded reference instead of direct Voice Design. |
+
+The reference sentence is generated with 32 steps and eager attention; target steps use the
+requested `num_step` (default 16) and the original attention backend. References are keyed
+by language/instruct/seed, bounded to eight entries, and cleared on unload. They are generated
+only once per cache entry. This avoids the unstable short-form Portuguese Voice Design path
+seen in the user's noise report, but does not guarantee every possible voice/style. Disabling
+stabilization restores native Voice Design. User-provided reference files are not exposed.
 
 Ranges are wrapper validation bounds, not claims about the upstream model's whole domain.
 The CLI rejects unknown English instruct attributes, conflicts within an attribute category,
@@ -45,7 +59,7 @@ change one input at a time and preserve the returned timings.
 
 These are real native generation parameters; see
 [upstream parameter reference](https://github.com/k2-fsa/OmniVoice/blob/4d5ed0f0621507e8aebd4560bde316549e85c553/docs/generation-parameters.md).
-The wrapper does not expose reference-audio cloning, `voice_clone_prompt`, text normalization,
+The wrapper does not accept user-supplied reference-audio cloning, `voice_clone_prompt`, text normalization,
 batch lists, LoRA, chunk duration, pad/fade timing, FlashInfer configuration, or streaming.
 Those upstream capabilities must not be presented as implemented HTTP/CLI options.
 There is no `voice` ID, `quality` preset, `emotion` field, `output` path or `response_format`.
@@ -54,7 +68,8 @@ There is no `voice` ID, `quality` preset, `emotion` field, `output` path or `res
 
 Success is `audio/wav`, PCM16 mono. `Cache-Control: no-store` requests no response caching.
 Headers: `X-Sample-Rate`, `X-Audio-Duration` (seconds), `X-Generation-Seconds`, `X-RTF`.
-RTF = generation time / output duration; a cold call includes model loading/downloads.
+`X-Voice-Mode` is `generated_reference` or `voice_design`; `X-Reference-Seconds` isolates
+reference preparation (0 when cached). RTF = generation time / output duration; a cold call includes model loading/downloads.
 Do not assume a fixed sample rate. No retrieval ID, saved URL, or audio history is created.
 
 ```python
@@ -79,7 +94,7 @@ ipywidgets rendering, which was not available in the user's editor.
 
 | Request | Effect |
 | --- | --- |
-| `GET /health` | `model`, `device`, `quantization`, requested `dtype`, `resolved_dtype`, `quantized_linear_layers`, `loaded`, `busy`; no loading |
+| `GET /health` | `model`, `device`, `quantization`, requested `dtype`, `resolved_dtype`, `quantized_linear_layers`, `cached_voice_references`, `loaded`, `busy`; no loading |
 | `POST /model/load` | Load using startup configuration |
 | `POST /model/unload` | Release model and unused CUDA cache; retain configuration |
 | `POST /server/shutdown` | Gracefully stop managed voice-server/auto-start API; not present in bare app |

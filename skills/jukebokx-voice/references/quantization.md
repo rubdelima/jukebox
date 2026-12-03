@@ -72,3 +72,8 @@ establish support on Orange Pi. For Orange Pi as a client, use
 service (prefer an SSH tunnel). Local ARM quantization requires a separate tested backend;
 no RKNN/NPU or GGUF backend is implemented here. Never silently substitute CPU FP32 for a
 requested unsupported quantization mode.
+
+Portuguese reference stabilization is independent of quantization. Earlier INT8/INT4 runs
+verified structural quantization and valid audio, not universal speech quality. Intelligibility
+regression checks after the stability fix used `none` + CUDA FP16. Compare other modes by
+listening and checking content; do not infer quality from the quantized layer count.

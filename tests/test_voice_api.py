@@ -14,6 +14,9 @@ from jukebokx.widget import VoiceLab
 class FakeModel:
     sampling_rate = 24000
 
+    def create_voice_clone_prompt(self, **kwargs):
+        return {"ref_text": kwargs["ref_text"]}
+
     def generate(self, **kwargs):
         return [np.zeros(2400, dtype=np.float32)]
 
@@ -146,3 +149,47 @@ def test_managed_shutdown_is_optional_and_authenticated():
         assert calls == ["stop"]
     with TestClient(create_app(engine, api_key="")) as client:
         assert client.post("/server/shutdown").status_code == 404
+
+
+def test_reference_is_reused_per_voice_and_released_on_unload():
+    class RecordingModel(FakeModel):
+        def __init__(self):
+            self.generated = []
+            self.prompts = []
+        def generate(self, **kwargs):
+            self.generated.append(kwargs)
+            assert "seed" not in kwargs and "stabilize_voice" not in kwargs
+            return super().generate(**kwargs)
+        def create_voice_clone_prompt(self, **kwargs):
+            prompt = object()
+            self.prompts.append(prompt)
+            return prompt
+    model = RecordingModel()
+    engine = VoiceEngine(loader=lambda: model)
+    _, first = engine.synthesize(SpeechRequest(text="Olá!", instruct="female, low pitch"))
+    _, second = engine.synthesize(SpeechRequest(text="Outra frase.", instruct="female, low pitch"))
+    assert len(model.prompts) == 1
+    assert first["voice_mode"] == second["voice_mode"] == "generated_reference"
+    assert second["reference_preparation_s"] == 0
+    assert model.generated[-1]["voice_clone_prompt"] is model.prompts[0]
+    assert engine.status()["cached_voice_references"] == 1
+    engine.synthesize(SpeechRequest(text="Outra voz.", instruct="male"))
+    assert len(model.prompts) == 2
+    engine.unload()
+    assert engine.status()["cached_voice_references"] == 0
+
+
+def test_native_voice_design_can_be_requested_without_reference():
+    class RecordingModel(FakeModel):
+        def __init__(self): self.calls = []
+        def generate(self, **kwargs):
+            self.calls.append(kwargs)
+            return super().generate(**kwargs)
+        def create_voice_clone_prompt(self, **kwargs):
+            pytest.fail("Reference should not be built in raw Voice Design mode")
+    model = RecordingModel()
+    engine = VoiceEngine(loader=lambda: model)
+    _, metrics = engine.synthesize(SpeechRequest(text="Olá!", stabilize_voice=False))
+    assert len(model.calls) == 1
+    assert "voice_clone_prompt" not in model.calls[0]
+    assert metrics["voice_mode"] == "voice_design"

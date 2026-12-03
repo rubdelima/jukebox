@@ -8,6 +8,7 @@ import subprocess
 import sys
 import time
 from urllib.parse import urlparse
+from pathlib import Path
 
 import httpx
 
@@ -38,7 +39,10 @@ def speech_parser(prog, online=False):
     parser.add_argument("--language", default="pt", help="Language code or name.")
     parser.add_argument("--instruct", help='Comma-separated speaker attributes, e.g. "female, young adult, low pitch".')
     parser.add_argument("--speed", type=float, default=1.0, help="Speaking rate: >1 faster; <1 slower (0.5–2.0).")
-    parser.add_argument("--num-step", "--num_step", type=int, default=32, help="Diffusion steps (4–64). Upstream default: 32.")
+    parser.add_argument("--num-step", "--num_step", type=int, default=16, help="Diffusion steps (4–64). Service default: 16 for latency; upstream default: 32.")
+    parser.add_argument("--seed", type=int, default=42, help="Torch sampling seed; -1 uses random sampling. Wrapper control.")
+    parser.add_argument("--stabilize-voice", action=argparse.BooleanOptionalAction, default=True,
+                        help="Reuse a generated in-memory voice reference for Portuguese. Wrapper control; first call prepares it.")
     advanced = parser.add_argument_group("native generation controls")
     advanced.add_argument("--duration", type=float, help="Target audio duration in seconds; overrides --speed (0–60).")
     advanced.add_argument("--guidance-scale", type=float, default=2.0, help="Classifier-free guidance scale (0–10).")
@@ -66,6 +70,7 @@ def speech_parser(prog, online=False):
 def prepare(args):
     instruct = validate_instruct(args.instruct)
     return SpeechRequest(text=validate_text(args.text), language=args.language, instruct=instruct,
+                         seed=None if args.seed == -1 else args.seed, stabilize_voice=args.stabilize_voice,
                          **{name: getattr(args, name) for name in (
                              "speed", "num_step", "duration", "guidance_scale", "t_shift", "denoise",
                              "postprocess_output", "layer_penalty_factor", "position_temperature", "class_temperature")})
@@ -91,10 +96,33 @@ def play(wav, player):
         raise RuntimeError(f"Playback failed: {result.stderr.decode(errors='replace').strip()}")
 
 
-def quiet_loading():
+def prefer_cached_hub(model_id):
+    """Avoid remote optional-kernel checks for a fully cached official installation."""
+    if "HF_HUB_OFFLINE" in os.environ or model_id != "k2-fsa/OmniVoice":
+        return
+    home = Path(os.getenv("HF_HOME", str(Path.home() / ".cache/huggingface")))
+    hub = Path(os.getenv("HF_HUB_CACHE", str(home / "hub")))
+    repository = hub / "models--k2-fsa--OmniVoice"
+    ref = repository / "refs/main"
+    if not ref.is_file():
+        return
+    snapshot = repository / "snapshots" / ref.read_text().strip()
+    required = ["config.json", "model.safetensors", "tokenizer.json", "audio_tokenizer/model.safetensors"]
+    if not all((snapshot / name).is_file() for name in required):
+        return
+    import importlib.util
+    if importlib.util.find_spec("kernels") is not None:
+        if not all((hub / ("kernels--kernels-community--" + name)).is_dir()
+                   for name in ["activation", "rotary", "liger-kernels"]):
+            return
+    os.environ["HF_HUB_OFFLINE"] = "1"
+
+
+def quiet_loading(model_id=None):
     os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
     os.environ.setdefault("TRANSFORMERS_VERBOSITY", "error")
     logging.getLogger("kernels").setLevel(logging.ERROR)
+    prefer_cached_hub(model_id or os.getenv("JUKEBOKX_MODEL", "k2-fsa/OmniVoice"))
 
 
 def print_request(request):
@@ -113,7 +141,7 @@ def local_main(argv=None):
     try:
         request = prepare(args)
         player = find_player(args)
-        quiet_loading()
+        quiet_loading(args.model)
         engine = VoiceEngine(model_id=args.model, device=args.device,
                              quantization=args.quantization, dtype=args.dtype)
         print(f"Loading model (quantization={engine.quantization}, dtype={engine.dtype}, device={engine.device})…", flush=True)
@@ -250,7 +278,8 @@ def online_main(argv=None):
             if not response.headers.get("content-type", "").startswith("audio/wav") or response.content[:4] != b"RIFF":
                 raise RuntimeError("API returned an invalid WAV response.")
             print(json.dumps({key: response.headers.get(key) for key in (
-                "x-audio-duration", "x-generation-seconds", "x-rtf", "x-sample-rate")}), flush=True)
+                "x-audio-duration", "x-generation-seconds", "x-rtf", "x-sample-rate",
+                "x-voice-mode", "x-reference-seconds")}), flush=True)
             play(response.content, player)
         return 0
     except KeyboardInterrupt:
@@ -267,7 +296,7 @@ def server_main(argv=None):
     parser.add_argument("--port", type=int, default=8765)
     runtime_options(parser)
     args = parser.parse_args(argv)
-    quiet_loading()
+    quiet_loading(args.model)
     import uvicorn
     from jukebokx.api import create_app
     engine = VoiceEngine(model_id=args.model, device=args.device,

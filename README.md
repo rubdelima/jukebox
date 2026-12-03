@@ -25,6 +25,21 @@ uv run voice "Olá! Este é um teste." --instruct "male, low pitch"
 Playback uses `ffplay` (from ffmpeg) or `aplay` (alsa-utils), both available on this machine.
 No audio file is created. `--no-play` is available for inference-only timing tests.
 
+## Portuguese speech stability
+
+Direct Voice Design sometimes returned noise instead of Portuguese speech, despite a valid
+WAV. The default now creates a longer Portuguese reference sentence once with eager attention
+and a fixed Torch seed, encodes it into a voice-clone prompt, and reuses that prompt in RAM.
+The requested text still uses SDPA decoding. The first request for a new voice includes
+reference preparation; later requests reuse it. Up to eight voice references are kept in RAM
+and all are released by `--unload` or `--stop`. No reference waveform or prompt is saved.
+
+The service default is **16 steps** for latency (the upstream model default is 32). `--seed 42`
+is the reproducible wrapper default. `--seed -1` requests random sampling. These seeds do not
+guarantee identical output across hardware or versions. For original unanchored Voice Design,
+use `--no-stabilize-voice`; this recreates the unstable path and is intended for comparisons.
+Stabilization currently applies to Portuguese requests, not every supported model language.
+
 ## Real speaker controls and text tags
 
 ```bash
@@ -42,7 +57,7 @@ of named voice IDs. `instruct` accepts comma-separated values such as `female`, 
 All speaker attributes, all supported vocalization tags and pronunciation guidance:
 [controls reference](skills/jukebokx-voice/references/controls.md).
 There are no `automatic` voice or `balanced` quality model parameters. `--num-step` is the
-actual number of generation iterations: default **32**, or try **16** for fewer iterations.
+actual number of generation iterations: service default **16**, upstream default **32**.
 `--speed 1.0` is normal; `0.8` is slower; `1.2` is faster. Use a decimal point.
 
 ## Quantization at startup
@@ -107,14 +122,16 @@ uv run voice-server --help
 HTTP endpoints, every exposed generation field, defaults, validation and examples:
 [API reference](skills/jukebokx-voice/references/api.md). OpenAPI: `http://127.0.0.1:8765/docs`.
 This is a project-specific API, not the complete upstream OmniVoice API or an exact clone
-of another provider's API. Reference-audio cloning is not exposed yet.
+of another provider's API. User-supplied reference-audio cloning is not exposed; the automatic Portuguese reference is internal.
 
 ## Installation and Orange Pi
 
 `uv run` installs the project from `uv.lock` automatically. This project's default dependency
 groups include inference and development/notebook tools. On Linux x86_64, torch and torchaudio
 are pinned to 2.8.0 from the CUDA 12.8 wheel index. Model weights and the audio tokenizer are
-cached separately on first use. Ensure the NVIDIA driver supports the installed build.
+cached separately on first use. For a complete cached official checkpoint and optional kernels,
+the CLI prefers offline loading to avoid repeated Hub checks and HTTP 429 waits. Explicitly
+set `HF_HUB_OFFLINE=0` to refresh/download, or `HF_HUB_OFFLINE=1` to force offline loading. Ensure the NVIDIA driver supports the installed build.
 
 For an Orange Pi used only as a client, skip the inference/dev groups:
 
@@ -165,3 +182,23 @@ Validation on December 3, 2026: both INT8 and INT4 reported **196 quantized Line
 after actual inference. Local CLI and online CLI playback both completed with the installed
 ffplay player. The mode change was tested through `--restart`, and model release through
 `--unload`/`--stop`. No audio from those tests was saved.
+
+## Intelligibility regression check
+
+The original WAV/HTTP tests did not establish intelligible speech. After the Portuguese fix,
+real API outputs for the reported Pedrinho sentence, “Olá!”, and “Bom dia. Como você está hoje?”
+were checked against a cached Whisper large-v3-turbo recognizer; the expected words were recovered.
+Warm generation with CUDA FP16, no quantization, and 16 steps took approximately 0.78–0.99 s
+in this small check. The user also confirmed that the corrected Pedrinho utterance sounded good.
+This is not a general MOS/quality benchmark, a guarantee for all attributes, or validation of
+every quantization mode's intelligibility. The first cold call took about 7 s including model
+loading and reference preparation.
+
+An optional content check, using a separately cached ASR checkpoint without saving audio:
+
+```bash
+uv run --with faster-whisper python scripts/verify_speech.py --asr-device cuda
+```
+
+This checker is a diagnostic, not a dependency loaded by normal inference. `--asr-device cpu`
+avoids sharing CUDA memory when validating larger precision configurations.

@@ -14,7 +14,7 @@ claim that every upstream feature is exposed by this wrapper.
 Run from the Jukebokx project directory. For repeated tests, use:
 
 ```bash
-uv run voice-online "Olá! Vamos ouvir uma música?" --instruct "female, young adult, low pitch" --num-step 32
+uv run voice-online "Olá! Vamos ouvir uma música?" --instruct "female, young adult, low pitch" --num-step 16
 ```
 
 The first call starts a persistent loopback API if absent. It loads weights on first inference,
@@ -34,8 +34,8 @@ and reports timing without playing or saving. Do not use it when the user wants 
 There are no installed named voice IDs. `instruct` describes a speaker; omitted attributes
 are filled by the model. With no `instruct`, it chooses a random speaker. Do not invent labels
 such as `voice="automatic"` or `quality="balanced"` as if they were model parameters.
-`num_step=32` is the upstream generation default; the CLI uses it too. `16` is a faster
-alternative, not a distinct quality mode. More steps do not guarantee a better sample.
+`num_step=32` is the upstream generation default; this service defaults to `16` for latency.
+These are iteration counts, not distinct quality modes. More steps do not guarantee a better sample.
 
 For the full speaker list, valid text tags, pronunciation, examples, and conflicts, read
 [references/controls.md](references/controls.md). This reference is required before adding
@@ -48,6 +48,26 @@ expressive tags to user text. Use `uv run voice --list-attributes` for a termina
 - Preserve the user's spoken language in `text`; English CLI names do not require English speech.
 - Voice Design does not provide a stable identity guarantee. Listen before judging accent,
   emotion, or successful realization of a tag. No perceptual evaluation is implied by HTTP 200.
+
+## Portuguese reference stabilization
+
+For Portuguese, default `stabilize_voice=true` creates a longer synthetic reference sentence
+once using eager attention and seed 42, encodes it, and reuses the in-memory clone prompt for
+subsequent requests with the same instruct/language/seed. Target decoding uses the original
+attention backend. This replaced a confirmed failure where direct short-form Voice Design
+returned non-speech noise for valid requests. No reference file is written or supplied by the user.
+Up to eight encoded prompts are retained in RAM and cleared on unload. A new voice costs one
+reference preparation; warm calls reuse it. This does not promise stability for every attribute.
+
+`seed` and `stabilize_voice` are explicitly **wrapper controls**, not native `generate()` keywords.
+The wrapper removes them before calling upstream. CLI `--seed -1` maps to JSON `seed=null`;
+`--no-stabilize-voice` selects the original, unstable Voice Design path for comparisons.
+Other languages currently keep their native generation path. Do not silently switch them to an
+English reference. Use `X-Voice-Mode` / `X-Reference-Seconds` to identify what ran.
+
+Never call WAV validity, HTTP 200, or exit code 0 a speech-quality check. A content regression
+check is available as `uv run --with faster-whisper python scripts/verify_speech.py --asr-device cuda`.
+ASR checks words, not naturalness or successful laughter realization. Listening is still needed.
 
 ## Initialization versus inference
 

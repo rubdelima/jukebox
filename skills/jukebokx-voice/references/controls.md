@@ -32,7 +32,8 @@ uv run voice-online "Hello, welcome back." --language en --instruct "female, bri
 Invalid combinations include `male, female` or `low pitch, high pitch`. `happy`, `angry`,
 `sad`, and `Brazilian accent` are not supported attributes in this version. Do not invent an
 emotion argument or translate tags. Omitting attributes lets the model fill the gaps; it is
-not a named preset. Identical attributes do not guarantee the same speaker every time.
+not a named preset. The Portuguese wrapper now reuses a generated reference in RAM for the
+same attributes/seed; native Voice Design does not guarantee the same speaker every time.
 
 ## `text`: recognized non-verbal tags
 

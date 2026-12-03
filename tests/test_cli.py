@@ -78,7 +78,7 @@ def test_online_reuses_api_without_loading_local_model(monkeypatch):
     import json
     payload = json.loads(requests[-1].content)
     assert payload["text"] == "[sigh] Olá!"
-    assert payload["num_step"] == 32
+    assert payload["num_step"] == 16
 
 
 def test_startup_mismatch_requires_restart():
@@ -99,7 +99,28 @@ def test_failed_synthesis_still_unloads(monkeypatch):
     assert calls == ["unloaded"]
 
 
-def test_upstream_default_and_startup_validation():
-    assert SpeechRequest(text="Olá").num_step == 32
+def test_service_default_and_startup_validation():
+    assert SpeechRequest(text="Olá").num_step == 16
     with pytest.raises(ValueError): VoiceEngine(quantization="pretend-int2")
     with pytest.raises(ValueError): VoiceEngine(dtype="pretend-float8")
+
+
+def test_complete_cached_installation_uses_offline_mode(monkeypatch, tmp_path):
+    monkeypatch.delenv("HF_HUB_OFFLINE", raising=False)
+    monkeypatch.setenv("HF_HOME", str(tmp_path))
+    monkeypatch.delenv("HF_HUB_CACHE", raising=False)
+    repository = tmp_path / "hub/models--k2-fsa--OmniVoice"
+    (repository / "refs").mkdir(parents=True)
+    (repository / "refs/main").write_text("revision")
+    root = repository / "snapshots/revision"
+    (root / "audio_tokenizer").mkdir(parents=True)
+    for name in ["config.json", "model.safetensors", "tokenizer.json", "audio_tokenizer/model.safetensors"]:
+        (root / name).write_bytes(b"test metadata")
+    for name in ["activation", "rotary", "liger-kernels"]:
+        (tmp_path / ("hub/kernels--kernels-community--" + name)).mkdir()
+    cli.prefer_cached_hub("k2-fsa/OmniVoice")
+    import os
+    assert os.environ["HF_HUB_OFFLINE"] == "1"
+    monkeypatch.setenv("HF_HUB_OFFLINE", "0")
+    cli.prefer_cached_hub("k2-fsa/OmniVoice")
+    assert os.environ["HF_HUB_OFFLINE"] == "0"

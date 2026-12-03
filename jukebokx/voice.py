@@ -4,6 +4,7 @@ import io
 import os
 import threading
 import time
+from contextlib import contextmanager
 
 import numpy as np
 import soundfile as sf
@@ -16,7 +17,7 @@ class SpeechRequest(BaseModel):
     language: str = Field(default="pt", min_length=2, max_length=40)
     instruct: str | None = Field(default=None, max_length=300)
     speed: float = Field(default=1.0, ge=0.5, le=2.0)
-    num_step: int = Field(default=32, ge=4, le=64)
+    num_step: int = Field(default=16, ge=4, le=64)
     duration: float | None = Field(default=None, gt=0, le=60)
     guidance_scale: float = Field(default=2.0, ge=0, le=10)
     t_shift: float = Field(default=0.1, gt=0, le=1)
@@ -25,6 +26,8 @@ class SpeechRequest(BaseModel):
     layer_penalty_factor: float = Field(default=5.0, ge=0, le=100)
     position_temperature: float = Field(default=5.0, ge=0, le=100)
     class_temperature: float = Field(default=0.0, ge=0, le=10)
+    seed: int | None = Field(default=42, ge=0, le=4294967295)
+    stabilize_voice: bool = True
 
 
 class BusyError(RuntimeError):
@@ -43,6 +46,7 @@ class VoiceEngine:
             raise ValueError("dtype must be auto, float16, bfloat16 or float32")
         self.resolved_dtype = None
         self.quantized_linear_layers = 0
+        self._voice_prompts = {}
         self._model = None
         self._loader = loader
         self._lock = threading.Lock()
@@ -52,6 +56,7 @@ class VoiceEngine:
                 "quantization": self.quantization, "dtype": self.dtype,
                 "resolved_dtype": self.resolved_dtype,
                 "quantized_linear_layers": self.quantized_linear_layers,
+                "cached_voice_references": len(self._voice_prompts),
                 "loaded": self._model is not None, "busy": self._lock.locked()}
 
     def _load(self):
@@ -115,6 +120,7 @@ class VoiceEngine:
             raise BusyError("Model busy; wait for the current operation.")
         try:
             self._model = None
+            self._voice_prompts.clear()
             self.quantized_linear_layers = 0
             gc.collect()
             # Não importa torch apenas para consultar/liberar um modelo ainda não usado.
@@ -125,6 +131,54 @@ class VoiceEngine:
             return self.status() | {"busy": False}
         finally:
             self._lock.release()
+
+    @contextmanager
+    def _seeded(self, seed):
+        import sys
+        torch = sys.modules.get("torch")
+        if seed is None or torch is None:
+            yield
+            return
+        devices = list(range(torch.cuda.device_count())) if torch.cuda.is_available() else []
+        with torch.random.fork_rng(devices=devices):
+            torch.manual_seed(seed)
+            yield
+
+    def _reference(self, request):
+        """Bootstrap a Portuguese voice once; retain only its encoded prompt in RAM."""
+        if not request.stabilize_voice or request.language.lower() not in {"pt", "portuguese", "português"}:
+            return None, 0.0
+        key = (request.language.lower(), request.instruct, request.seed)
+        if key in self._voice_prompts:
+            return self._voice_prompts[key], 0.0
+        started = time.perf_counter()
+        ref_text = ("Olá! Eu sou a voz do Jukebokx. Estou aqui para conversar com você "
+                    "e ajudar no que precisar.")
+        llm = getattr(self._model, "llm", None)
+        attention = llm.config._attn_implementation if llm is not None else None
+        # A fixed reference sentence and eager attention avoid the failing short-form
+        # Portuguese Voice Design path observed with SDPA. Target decoding still uses SDPA.
+        try:
+            if llm is not None:
+                llm.set_attn_implementation("eager")
+            with self._seeded(request.seed):
+                ref_audio = self._model.generate(text=ref_text, language="pt",
+                                                 instruct=request.instruct, num_step=32)[0]
+        finally:
+            if llm is not None:
+                llm.set_attn_implementation(attention)
+        import sys
+        torch = sys.modules.get("torch")
+        ref_audio = np.asarray(ref_audio, dtype=np.float32)
+        if not ref_audio.size or not np.isfinite(ref_audio).all():
+            raise RuntimeError("Could not create the in-memory voice reference.")
+        waveform = torch.from_numpy(ref_audio).unsqueeze(0) if torch is not None else ref_audio
+        prompt = self._model.create_voice_clone_prompt(
+            ref_audio=(waveform, int(self._model.sampling_rate)), ref_text=ref_text)
+        if len(self._voice_prompts) >= 8:
+            self._voice_prompts.pop(next(iter(self._voice_prompts)))
+        self._voice_prompts[key] = prompt
+        return prompt, time.perf_counter() - started
 
     def synthesize(self, request: SpeechRequest):
         if not self._lock.acquire(blocking=False):
@@ -138,7 +192,12 @@ class VoiceEngine:
             torch = sys.modules.get("torch")
             context = torch.inference_mode() if torch is not None else contextlib.nullcontext()
             with context:
-                audio = self._model.generate(**request.model_dump())[0]
+                prompt, reference_s = self._reference(request)
+                arguments = request.model_dump(exclude={"seed", "stabilize_voice"})
+                if prompt is not None:
+                    arguments["voice_clone_prompt"] = prompt
+                with self._seeded(request.seed):
+                    audio = self._model.generate(**arguments)[0]
             if hasattr(audio, "detach"):
                 audio = audio.detach().float().cpu().numpy()
             audio = np.asarray(audio, dtype=np.float32).squeeze()
@@ -151,6 +210,8 @@ class VoiceEngine:
             duration = len(audio) / rate
             elapsed = time.perf_counter() - started
             return wav, {"sample_rate": rate, "duration_s": duration,
-                         "elapsed_s": elapsed, "rtf": elapsed / duration}
+                         "elapsed_s": elapsed, "rtf": elapsed / duration,
+                         "voice_mode": "generated_reference" if prompt is not None else "voice_design",
+                         "reference_preparation_s": reference_s}
         finally:
             self._lock.release()
