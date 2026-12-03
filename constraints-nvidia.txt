@@ -1,0 +1,13 @@
+# Versões usadas na validação NVIDIA desta entrega.
+# Não é uma receita ARM64; a implementação OmniVoice vem do commit no pyproject.toml.
+torch==2.8.0+cu128
+torchaudio==2.8.0+cu128
+transformers==5.25.1
+fastapi==0.165.1
+uvicorn==0.55.0
+numpy==2.5.5
+soundfile==0.14.0
+httpx==0.29.0
+ipywidgets==8.1.9
+jupyterlab==4.6.6
+bitsandbytes==0.50.2

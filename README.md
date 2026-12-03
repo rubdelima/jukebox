@@ -1,0 +1,167 @@
+# Jukebokx Voice — official OmniVoice
+
+Uses the official **`k2-fsa/OmniVoice`** checkpoint and the upstream implementation pinned at
+`4d5ed0f0621507e8aebd4560bde316549e85c553`. Generated audio stays in RAM and stdin pipes.
+
+## Speak from the terminal
+
+From this project directory:
+
+```bash
+uv run voice-online "Olá! Vamos ouvir uma música?" --instruct "female, young adult, low pitch"
+```
+
+This starts a local API automatically, generates the speech, plays it, and keeps the model
+loaded for more tests. Run the command again with different text or parameters. No notebook,
+manual URL, or separate server command is required. The API remains available after the
+client exits. It does not retry failed synthesis automatically.
+
+For a single process that releases the model and exits after playback:
+
+```bash
+uv run voice "Olá! Este é um teste." --instruct "male, low pitch"
+```
+
+Playback uses `ffplay` (from ffmpeg) or `aplay` (alsa-utils), both available on this machine.
+No audio file is created. `--no-play` is available for inference-only timing tests.
+
+## Real speaker controls and text tags
+
+```bash
+uv run voice --list-attributes
+uv run voice-online "Vou falar baixinho." --instruct "female, whisper"
+uv run voice-online "[laughter] Essa foi boa!" --instruct "male, young adult" --speed 1.1 --num-step 32
+uv run voice-online "[sigh] Vamos tentar novamente." --instruct "female, low pitch"
+```
+
+`--list-voices` is an alias for `--list-attributes`; these are speaker attributes, not a bank
+of named voice IDs. `instruct` accepts comma-separated values such as `female`, `young adult`,
+`low pitch`, and `whisper`. Without it, the model chooses a random speaker.
+`[laughter]` belongs in text; `[laugh]`, `[laugth]`, and `[whisper]` are not defined text tags.
+
+All speaker attributes, all supported vocalization tags and pronunciation guidance:
+[controls reference](skills/jukebokx-voice/references/controls.md).
+There are no `automatic` voice or `balanced` quality model parameters. `--num-step` is the
+actual number of generation iterations: default **32**, or try **16** for fewer iterations.
+`--speed 1.0` is normal; `0.8` is slower; `1.2` is faster. Use a decimal point.
+
+## Quantization at startup
+
+```bash
+uv run voice-online "Teste em quatro bits." --instruct "female, low pitch" --quantization int4
+uv run voice-online "Outro teste na mesma API." --instruct "male, whisper"
+```
+
+If an API is already running with another configuration, explicitly restart it:
+
+```bash
+uv run voice-online "Agora em oito bits." --quantization int8 --dtype float16 --restart
+uv run voice-online --status
+```
+
+Available options:
+
+| Flag | Values / default |
+| --- | --- |
+| `--quantization` | `none` (default), `int8`, `int4` |
+| `--dtype` | `auto` (default), `float16`, `bfloat16`, `float32` |
+| `--device` | `auto` (default), `cuda:0`, `cpu` |
+| `--model` | Official `k2-fsa/OmniVoice` by default, or compatible local directory |
+
+INT8/INT4 use bitsandbytes on CUDA. INT4 is NF4 with double quantization. Eligible Linear
+weights in the speech model are quantized; the separate audio tokenizer is not converted.
+`none` means floating-point weights; `auto` dtype uses FP16 on CUDA and FP32 on CPU.
+These modes are not an ARM/NPU quantization implementation for Orange Pi.
+The API does not accept a quantization change in a speech payload. See
+[quantization details](skills/jukebokx-voice/references/quantization.md).
+
+## API lifecycle
+
+```bash
+uv run voice-online --unload  # Release weights; API stays alive.
+uv run voice-online --stop    # Shut down the managed API and release weights.
+```
+
+For visible server diagnostics, instead of auto-starting:
+
+```bash
+uv run voice-server --quantization int4 --dtype float16 --device cuda:0
+```
+
+Stop this foreground server with Ctrl+C or `uv run voice-online --stop`. One model operation
+runs at a time; a second request gets HTTP 409. Do not run a local `voice` model alongside a
+loaded API on a constrained GPU. A client timeout does not cancel server work.
+
+The default managed service listens on `127.0.0.1:8765`. An optional `--url` points the online
+client to an existing remote API; it is not necessary for normal tests. Startup environment
+variables: `JUKEBOKX_MODEL`, `JUKEBOKX_DEVICE`, `JUKEBOKX_QUANTIZATION`, `JUKEBOKX_DTYPE`.
+`JUKEBOKX_API_KEY` enables Bearer authentication. `JUKEBOKX_API_URL` selects a client URL.
+CLI help, errors, flags and JSON field names are English.
+
+```bash
+uv run voice --help
+uv run voice-online --help
+uv run voice-server --help
+```
+
+HTTP endpoints, every exposed generation field, defaults, validation and examples:
+[API reference](skills/jukebokx-voice/references/api.md). OpenAPI: `http://127.0.0.1:8765/docs`.
+This is a project-specific API, not the complete upstream OmniVoice API or an exact clone
+of another provider's API. Reference-audio cloning is not exposed yet.
+
+## Installation and Orange Pi
+
+`uv run` installs the project from `uv.lock` automatically. This project's default dependency
+groups include inference and development/notebook tools. On Linux x86_64, torch and torchaudio
+are pinned to 2.8.0 from the CUDA 12.8 wheel index. Model weights and the audio tokenizer are
+cached separately on first use. Ensure the NVIDIA driver supports the installed build.
+
+For an Orange Pi used only as a client, skip the inference/dev groups:
+
+```bash
+uv run --no-default-groups voice-online "Olá pela Orange Pi." --url http://127.0.0.1:8765 --instruct "female"
+```
+
+This example expects a pre-existing SSH tunnel on the Orange Pi:
+
+```bash
+ssh -N -L 8765:127.0.0.1:8765 USER@NVIDIA_NOTEBOOK_IP
+```
+
+Playback happens on the client machine. The CUDA model stays on the NVIDIA notebook.
+Local Orange Pi inference/quantization still needs a separately validated ARM backend.
+
+## Notebook (optional)
+
+```bash
+uv run python -m ipykernel install --user --name jukebokx --display-name 'Python (Jukebokx)'
+uv run jupyter lab --config=.jupyter/jupyter_server_config.py
+```
+
+Open `notebooks/01_omnivoice_lab.ipynb`. It calls the model directly and renders a native audio
+output, without ipywidgets. Controls use the real English parameter names.
+The configured Jupyter save hook removes outputs and widget state before saving. In another
+editor, clear outputs before saving: a native notebook player embeds audio bytes in its output.
+CLI use avoids that embedding. No audio export, temporary audio file, or history is created.
+Weights and software stay in disk cache; RAM/swap is not securely erased by releasing objects.
+
+## Agent skill and verification
+
+[skills/jukebokx-voice/SKILL.md](skills/jukebokx-voice/SKILL.md) teaches agents speaker selection,
+inline tags, pronunciation, generation controls, quantization, CLI/API calls and lifecycle.
+Its references distinguish implemented wrapper features from native capabilities not exposed
+here. The skill is linked in this machine's Codex skills directory and is readable by any agent.
+
+```bash
+uv run pytest -q
+```
+
+Tests use simulated audio to check request forwarding, validation, API reuse, playback through
+stdin, no audio files, cleanup and lifecycle. Real synthesis has also been exercised on the
+RTX 3050 Laptop 6 GB, including CUDA FP16, bitsandbytes INT8/INT4, and CLI playback. That is
+functional validation, not an audio-quality comparison or an Orange Pi benchmark.
+
+Validation on December 3, 2026: both INT8 and INT4 reported **196 quantized Linear layers**
+after actual inference. Local CLI and online CLI playback both completed with the installed
+ffplay player. The mode change was tested through `--restart`, and model release through
+`--unload`/`--stop`. No audio from those tests was saved.
