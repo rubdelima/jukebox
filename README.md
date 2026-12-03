@@ -250,3 +250,33 @@ heatsink or fan was installed. No completed board audio or intelligibility score
 obtained, and no audio was saved. The prolonged times must not be presented as a normal
 performance benchmark of a cooled board. The voice process was stopped instead of
 continuing heavy inference. Resume the local audio benchmark after cooling is addressed.
+
+### Cooled Orange Pi retest — December 3, 2026
+
+The user added an external fan. Starting CPU sensors were approximately 45–46 °C;
+the observed test peak was about 65 °C, below the temporary watchdog's 80 °C cutoff.
+The INT8 oneDNN server used two threads on CPUs 6–7. A complete 24 kHz WAV was returned
+and playback via the board's default `aplay` device exited successfully. No audio was saved.
+
+This was deliberately a **lightweight raw Voice Design test**, not the normal reference
+stabilization path: `num_step=8`, `position_temperature=0`, `stabilize_voice=false`, `seed=42`,
+`instruct="female, low pitch"`, CPU FP32 compute with INT8 transformer weights/embeddings.
+For “Olá, Pedrinho. Como você está hoje?” the output duration was 2.28 s:
+
+| Call | Reported generation time |
+| --- | --- |
+| First (includes model loading) | 46.6187 s |
+| Second, model already loaded | 18.5454 s |
+
+A cached Whisper recognizer on the notebook transcribed both board-generated outputs as
+“Olá Pedrinho, como vocês estão hoje?”. This confirms recognizable speech, not exact
+word-for-word fidelity or a perceptual quality score. Generation itself ran on the Orange Pi;
+only the diagnostic recognition ran on NVIDIA. The normal 16-step/reference path has not
+yet been timed to completion on the cooled board. Keep these limited results separate
+from the earlier throttled run and from NVIDIA timings.
+
+To reproduce this lightweight test while the fan is running:
+
+```bash
+uv run voice-online "Olá, Pedrinho. Como você está hoje?" --instruct "female, low pitch" --device cpu --quantization int8 --num-step 8 --position-temperature 0 --no-stabilize-voice
+```

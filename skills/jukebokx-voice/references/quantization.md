@@ -100,3 +100,12 @@ user confirmed that the board had no heatsink or fan. The voice server was stopp
 resume a sustained benchmark on that board until the cooling issue is addressed. Python
 and the CPU checkpoint are installed, but no completed board speech-quality result was
 obtained. Do not generalize the throttled timings to normal cooled-board performance.
+
+Subsequent retest: the user added an external fan, so the previous thermal block was
+resolved for a monitored lightweight test. CPU sensors began around 45–46 °C and peaked
+around 65 °C. CPU INT8/oneDNN, two fast cores and two threads produced 2.28 s of audio in
+46.6187 s cold and 18.5454 s warm. Controls were 8 steps, position temperature 0, seed 42
+and stabilization disabled. ASR found recognizable speech with a singular/plural difference;
+board ALSA playback exited successfully. This does not validate the reference-stabilized
+path or guarantee the same quality for other text/tags. Do not describe the current setup
+as never having generated audio: it has now returned complete board-generated WAVs.
