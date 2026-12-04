@@ -1,0 +1,304 @@
+{
+  "checked_at": "2026-12-03",
+  "scope": "Notebook only; no Orange Pi/Artemis access. Documentation eligibility is separate from measured quality/performance.",
+  "status_legend": {
+    "PASS": "documented or completed check, explicitly scoped",
+    "UNSUPPORTED": "no native documented control in chosen runtime",
+    "BLOCKED": "requires unavailable permission/assets",
+    "NOT_TESTED": "not measured by this research/adapters task"
+  },
+  "sources": {
+    "super_card": "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/README.md",
+    "super_archive": "https://github.com/supertone-oss-archive/supertonic/blob/1e9799e964ea4c0dad7cde993b65c3c813a7b373/README.md",
+    "super_assets": "https://huggingface.co/supertone-oss-archive/supertonic-3/tree/aafc6e32416a594460b32413efc49d7fe4ce6d46",
+    "super_sdk": "https://pypi.org/project/supertonic/1.3.1/",
+    "pocket_readme": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/README.md",
+    "pocket_api": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/models/tts_model.py",
+    "pocket_config_pt": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/config/portuguese.yaml",
+    "pocket_config_en": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/config/english.yaml",
+    "pocket_config_24l": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/config/portuguese_24l.yaml",
+    "pocket_assets": "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/tree/0fc18535ef60b43603130f82832a2b6dbbe6b04b",
+    "pocket_sdk": "https://pypi.org/project/pocket-tts/4.0.1/",
+    "pt_br_voice": "https://developers.google.com/edge/mediapipe/solutions/audio/text_to_speech",
+    "pocket_announcement": "https://kyutai.org/blog/2026-05-04-pocket-tts-multilingual/",
+    "voice_attribution": "https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/README.md"
+  },
+  "models": [
+    {
+      "id": "supertonic3",
+      "name": "Supertonic 3",
+      "adapter": "benchmarks.tts.adapters.supertonic3:Adapter",
+      "release_date": "2026-04-29",
+      "sdk": "supertonic==1.3.1",
+      "weights_repo": "supertone-oss-archive/supertonic-3",
+      "revision": "aafc6e32416a594460b32413efc49d7fe4ce6d46",
+      "eligibility": "PASS",
+      "inference_status": "NOT_TESTED",
+      "install_import_status": "PASS",
+      "languages": {
+        "en": "PASS",
+        "pt": "PASS",
+        "pt-BR": "NOT_TESTED"
+      },
+      "language_note": "pt is explicitly supported; regional Brazilian Portuguese is not promised in the official model card.",
+      "voice": {
+        "en": "M1",
+        "pt": "M1",
+        "male": "PASS",
+        "adult_age": "NOT_TESTED",
+        "note": "Fixed M1 identity in both languages. M/F preset naming identifies gender; chronological age not stated, needs listening."
+      },
+      "parameters": {
+        "published_approx": 99000000,
+        "measured": null
+      },
+      "weights_bytes": {
+        "onnx/duration_predictor.onnx": 3700147,
+        "onnx/text_encoder.onnx": 36416150,
+        "onnx/vector_estimator.onnx": 256534781,
+        "onnx/vocoder.onnx": 101424195,
+        "onnx/tts.json": 8253,
+        "onnx/unicode_indexer.json": 277676,
+        "voice_styles/M1.json": 291748
+      },
+      "download_bytes": 398652950,
+      "native_conditions": {
+        "neutral": "PASS",
+        "calm": "UNSUPPORTED",
+        "happy": "UNSUPPORTED",
+        "excited": "UNSUPPORTED",
+        "sad": "UNSUPPORTED",
+        "angry": "UNSUPPORTED",
+        "anxious": "UNSUPPORTED",
+        "surprised": "UNSUPPORTED",
+        "whisper": "UNSUPPORTED",
+        "sleepy": "UNSUPPORTED",
+        "sarcastic": "UNSUPPORTED",
+        "serious": "UNSUPPORTED"
+      },
+      "native_events": {
+        "laughter": "<laugh>",
+        "breath": "<breath>",
+        "sigh": "<sigh>"
+      },
+      "unsupported_events": [
+        "intense_laughter",
+        "hesitation",
+        "yawn",
+        "cough",
+        "whisper"
+      ],
+      "event_validation": "NOT_TESTED",
+      "native_controls": {
+        "speed": {
+          "default": 1.05,
+          "min": 0.7,
+          "max": 2.0
+        },
+        "total_steps": {
+          "default": 8
+        },
+        "max_chunk_length": {
+          "default": "language dependent"
+        },
+        "silence_duration": {
+          "default": 0.3
+        }
+      },
+      "streaming": {
+        "status": "UNSUPPORTED",
+        "note": "Selected SDK synthesize returns complete array. No TTFA claim for full-buffer generation."
+      },
+      "cpu": "PASS",
+      "cuda": {
+        "status": "UNSUPPORTED",
+        "note": "SDK1.3.1 configured CPUExecutionProvider; do not label CPU results as CUDA."
+      },
+      "arm": {
+        "status": "NOT_TESTED",
+        "note": "Official source includes iOS/Flutter and ONNX on-device examples; Linux aarch64 runtime availability is distinct from Orange Pi inference verification."
+      },
+      "precision": "float32 ONNX assets; no official quantized variant selected",
+      "license": {
+        "code": "MIT",
+        "weights": "OpenRAIL-M"
+      },
+      "caveats": [
+        "Official source archive says no future updates or support. Explicit archive snapshot and auto_download=False avoid old namespace lookup.",
+        "Expressions are insertion tags, not emotion instructions. No speed/pitch surrogate for emotions.",
+        "SDK applies native normalization/chunking. Returned raw waveform receives no external effects."
+      ],
+      "citations": [
+        "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/README.md",
+        "https://github.com/supertone-oss-archive/supertonic/blob/1e9799e964ea4c0dad7cde993b65c3c813a7b373/README.md",
+        "https://huggingface.co/supertone-oss-archive/supertonic-3/tree/aafc6e32416a594460b32413efc49d7fe4ce6d46",
+        "https://pypi.org/project/supertonic/1.3.1/"
+      ]
+    },
+    {
+      "id": "pocket",
+      "name": "Pocket TTS Multilingual",
+      "sdk": "pocket-tts==4.0.1",
+      "adapter": "benchmarks.tts.adapters.pocket:Adapter",
+      "release_note": "Multilingual announced 2026-05-04; PyPI4.0.1 current on checked date; default English config is english_2026-10.",
+      "eligibility": "PASS",
+      "install_import_status": "PASS",
+      "inference_status": "NOT_TESTED",
+      "languages": {
+        "en": "PASS",
+        "pt": "PASS",
+        "pt-BR": "PASS"
+      },
+      "language_note": "Kyutai catalog rafael is Portuguese; Google official MediaPipe Pocket bundle labels same rafael pt-BR. Accent quality still requires user listening.",
+      "voices": {
+        "pt": "rafael",
+        "en": "charles",
+        "male": "NOT_TESTED",
+        "adult_age": "NOT_TESTED",
+        "note": "Rafael and Charles/VCTK p254 are fixed male-target candidates. Official catalog identifies voice/source but not gender/age; confirm by listening before claiming adult-male eligibility."
+      },
+      "variants": [
+        {
+          "id": "portuguese+english",
+          "status": "PASS",
+          "portuguese_layers": 6,
+          "english_alias": "english_2026-10",
+          "weights_bytes_each": 219029196,
+          "download_bytes_with_selected_voice_tokenizer": 450989578
+        },
+        {
+          "id": "portuguese_24l+english",
+          "status": "PASS",
+          "portuguese_layers": 24,
+          "portuguese_weights_bytes": 672178676,
+          "portuguese_assets_bytes": 697402418,
+          "download_bytes_with_english": 922871634,
+          "note": "Higher quality/slower claim from official docs, no quality judgment assigned."
+        },
+        {
+          "id": "english-only tiny/other dated English checkpoints",
+          "status": "NOT_TESTED",
+          "note": "Official4.0.1 contains multiple English-only releases; not substituted silently for the default English baseline."
+        }
+      ],
+      "native_conditions": {
+        "neutral": "PASS",
+        "calm": "UNSUPPORTED",
+        "happy": "UNSUPPORTED",
+        "excited": "UNSUPPORTED",
+        "sad": "UNSUPPORTED",
+        "angry": "UNSUPPORTED",
+        "anxious": "UNSUPPORTED",
+        "surprised": "UNSUPPORTED",
+        "whisper": "UNSUPPORTED",
+        "sleepy": "UNSUPPORTED",
+        "sarcastic": "UNSUPPORTED",
+        "serious": "UNSUPPORTED"
+      },
+      "native_events": {},
+      "unsupported_events": [
+        "laughter",
+        "intense_laughter",
+        "sigh",
+        "breath",
+        "hesitation",
+        "yawn",
+        "cough",
+        "whisper"
+      ],
+      "native_controls": {
+        "load": [
+          "temp",
+          "sampler_decode_steps",
+          "noise_clamp",
+          "eos_threshold",
+          "quantize"
+        ],
+        "synthesis": [
+          "max_tokens",
+          "frames_after_eos",
+          "teacher_force_previous_chunk"
+        ],
+        "not_supported": [
+          "instruct",
+          "emotion",
+          "pitch",
+          "speed",
+          "vocalization tags",
+          "SSML pause"
+        ]
+      },
+      "streaming": {
+        "status": "PASS",
+        "method": "generate_audio_stream",
+        "ttfa_measurement": "Adapter measures first nonempty chunk transferred to CPU; published ~200ms is not a local result."
+      },
+      "cpu": "PASS",
+      "cuda": {
+        "status": "NOT_TESTED",
+        "note": "Official docs describe model.to(cuda) as experimental, no device argument to load_model; int8 cannot run on CUDA."
+      },
+      "arm": {
+        "status": "NOT_TESTED",
+        "note": "Official performance reports Apple Silicon M4 (ARM64) and official repo links sherpa-onnx RK3588 implementation. Neither proves this PyTorch backend on Orange Pi."
+      },
+      "precision": "BF16 checkpoint storage, float32 runtime per official config; optional native dynamic int8 at initialization",
+      "quantization": {
+        "none": "PASS",
+        "int8_cpu": "PASS",
+        "int8_cuda": "UNSUPPORTED",
+        "note": "Native quantize=True dynamic int8 documented for x86 FBGEMM; speed/quality claims are upstream, not locally measured. No ARM quantization promise."
+      },
+      "parameters": {
+        "published_approx": 100000000,
+        "measured": null,
+        "note": "Current no-voice-cloning bundle differs from historical100M claim; adapter reports actual module parameter count after load per language. Do not present100M as measured.",
+        "checkpoint_tensor_scalars": {
+          "portuguese": 109502146,
+          "english": 109502146,
+          "portuguese_24l": 336068290
+        },
+        "checkpoint_storage_dtype": "BF16",
+        "count_method": "Read Safetensors JSON header only, sum products of all tensor shapes; this is checkpoint tensor count, not yet nn.Module trainable-parameter count."
+      },
+      "gating": {
+        "clone_repository": "BLOCKED",
+        "selected_without_voice_cloning_repository": "PASS",
+        "note": "Selected official ungated bundles with precomputed voice states require no HF consent/token. Gated clone checkpoint intentionally not needed."
+      },
+      "license": {
+        "code": "MIT",
+        "weights": "CC-BY-4.0",
+        "voice_reference": "Voice licenses differ; retain upstream voice attribution links."
+      },
+      "caveats": [
+        "Every language loads a separate model; options.languages=[pt] or [en] isolates load/RAM measurement; default loads both.",
+        "Original adapter input text is unchanged; upstream model performs native formatting.",
+        "Do not insert undocumented [laugh]/[whisper] tags: may become spoken words.",
+        "Configs copied from exact PyPI4.0.1 and rewritten only to pinned local asset paths.",
+        "Optional Portuguese24l needs distinct matching embedding; do not reuse6-layer voice state."
+      ],
+      "citations": [
+        "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/README.md",
+        "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/models/tts_model.py",
+        "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/config/portuguese.yaml",
+        "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/config/english.yaml",
+        "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/config/portuguese_24l.yaml",
+        "https://pypi.org/project/pocket-tts/4.0.1/",
+        "https://developers.google.com/edge/mediapipe/solutions/audio/text_to_speech",
+        "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/tree/0fc18535ef60b43603130f82832a2b6dbbe6b04b",
+        "https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/README.md"
+      ]
+    }
+  ],
+  "commands": {
+    "setup": "bash benchmarks/tts/scripts/setup_supertonic_pocket.sh",
+    "supertonic_python": "benchmarks/tts/envs/supertonic3/bin/python",
+    "pocket_python": "benchmarks/tts/envs/pocket/bin/python",
+    "download_only": "benchmarks/tts/envs/pocket/bin/python benchmarks/tts/scripts/prepare_supertonic_pocket.py --include-24l"
+  },
+  "verification": "Only imports/source/config examined by this task; no model load, speech synthesis, timing or subjective quality claim.",
+  "download_status": "PASS",
+  "download_total_bytes": 1547044946,
+  "download_manifest": "benchmarks/tts/models/all-download-manifest.json"
+}

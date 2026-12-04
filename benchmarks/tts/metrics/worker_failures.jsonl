@@ -1,0 +1,15 @@
+{"kind": "worker", "model": "supertonic3", "status": "FAIL", "phase": "smoke", "device": "cpu", "threads": 4, "exit_code": 1, "log": "logs/supertonic3_cpu_t4_smoke.log", "timestamp": 1796343198.4773128}
+{"kind": "worker", "model": "pocket", "status": "FAIL", "phase": "smoke", "device": "cpu", "threads": 4, "exit_code": 1, "log": "logs/pocket_cpu_t4_smoke.log", "timestamp": 1796343198.6297681}
+{"kind": "worker", "model": "kitten-2-pico", "status": "FAIL", "phase": "smoke", "device": "cpu", "threads": 4, "exit_code": 1, "log": "logs/kitten-2-pico_cpu_t4_smoke.log", "timestamp": 1796343201.3278544}
+{"kind": "worker", "model": "kitten-2-nano", "status": "FAIL", "phase": "smoke", "device": "cpu", "threads": 4, "exit_code": 1, "log": "logs/kitten-2-nano_cpu_t4_smoke.log", "timestamp": 1796343203.170728}
+{"kind": "worker", "model": "kitten-2-mini", "status": "FAIL", "phase": "smoke", "device": "cpu", "threads": 4, "exit_code": 1, "log": "logs/kitten-2-mini_cpu_t4_smoke.log", "timestamp": 1796343206.3776555}
+{"kind": "worker", "model": "kokoro", "status": "FAIL", "phase": "smoke", "device": "cpu", "threads": 4, "exit_code": 1, "log": "logs/kokoro_cpu_t4_smoke.log", "timestamp": 1796343211.5284138}
+{"kind": "worker", "model": "piper", "status": "FAIL", "phase": "smoke", "device": "cpu", "threads": 4, "exit_code": 1, "log": "logs/piper_cpu_t4_smoke.log", "timestamp": 1796343213.0723696}
+{"kind": "worker", "model": "kitten-2-pico-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 1, "log": "logs/kitten-2-pico-cuda_cuda-0_t4_smoke.log", "timestamp": 1796343805.7752516}
+{"kind": "worker", "model": "kitten-2-nano-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 1, "log": "logs/kitten-2-nano-cuda_cuda-0_t4_smoke.log", "timestamp": 1796343817.567329}
+{"kind": "worker", "model": "kitten-2-mini-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 1, "log": "logs/kitten-2-mini-cuda_cuda-0_t4_smoke.log", "timestamp": 1796343818.1797602}
+{"kind": "worker", "model": "piper-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 1, "log": "logs/piper-cuda_cuda-0_t4_smoke.log", "timestamp": 1796343826.8120642}
+{"kind": "worker", "model": "kokoro-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 1, "log": "logs/kokoro-cuda_cuda-0_t4_smoke.log", "timestamp": 1796343827.8797455}
+{"kind": "worker", "model": "chatterbox-v3-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 1, "log": "logs/chatterbox-v3-cuda_cuda-0_t4_smoke.log", "timestamp": 1796343955.4783244}
+{"kind": "worker", "model": "kitten-2-pico-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 1, "log": "logs/kitten-2-pico-cuda_cuda-0_t4_smoke.log", "timestamp": 1796344546.2716343}
+{"kind": "worker", "model": "kitten-2-mini-cuda", "status": "FAIL", "phase": "smoke", "device": "cuda:0", "threads": 4, "exit_code": 124, "log": "logs/kitten-2-mini-cuda_cuda-0_t4_smoke.log", "timestamp": 1796345338.957883}

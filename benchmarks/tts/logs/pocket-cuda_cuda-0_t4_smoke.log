@@ -1,0 +1,4 @@
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 0.7457253700013098}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 0, "generation_s": 0.5120030939979188}
+RESULTS=/home/rublima/Jukebokx/benchmarks/tts/metrics/pocket_cuda-0_t4_smoke_43529164.jsonl

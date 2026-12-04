@@ -1,0 +1,4 @@
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 0.1969790390030539}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 0, "generation_s": 0.16992234300050768}
+RESULTS=/home/rublima/Jukebokx/benchmarks/tts/metrics/piper_cpu_t4_smoke_a6238735.jsonl

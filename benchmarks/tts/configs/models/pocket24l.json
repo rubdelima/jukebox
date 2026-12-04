@@ -1,0 +1,9 @@
+{
+  "id": "pocket24l",
+  "adapter": "benchmarks.tts.adapters.pocket",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/pocket",
+  "options": {
+    "portuguese_variant": "portuguese_24l"
+  },
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/pocket/bin/python"
+}

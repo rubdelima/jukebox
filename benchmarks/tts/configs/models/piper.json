@@ -1,0 +1,7 @@
+{
+  "id": "piper",
+  "adapter": "benchmarks.tts.adapters.piper",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/piper-medium",
+  "options": {},
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/small-onnx/bin/python"
+}

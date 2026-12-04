@@ -1,0 +1,71 @@
+{"status": "PASS"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S01", "repeat": 0, "generation_s": 1.8525828539968643}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S02", "repeat": 0, "generation_s": 1.720847885000694}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "S03", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "S04", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "S05", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S06", "repeat": 0, "generation_s": 1.6431308869978238}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S07", "repeat": 0, "generation_s": 1.6036928659996192}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S08", "repeat": 0, "generation_s": 1.7108811090001836}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S09", "repeat": 0, "generation_s": 1.5995092619996285}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S10", "repeat": 0, "generation_s": 1.7556201010011137}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-laughter", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-intense_laughter", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-sigh", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-breath", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-hesitation", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-yawn", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-cough", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "pt-br", "scenario_id": "NV-whisper", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "CTRL-speed-0.85", "repeat": 0, "generation_s": 1.9989617989995168}
+{"status": "PASS", "language": "pt-br", "scenario_id": "CTRL-speed-1.0", "repeat": 0, "generation_s": 1.8161045169981662}
+{"status": "PASS", "language": "pt-br", "scenario_id": "CTRL-speed-1.15", "repeat": 0, "generation_s": 1.6629744419988128}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "BASE", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "PASS", "language": "en", "scenario_id": "S01", "repeat": 0, "generation_s": 4.591708839001512}
+{"status": "PASS", "language": "en", "scenario_id": "S02", "repeat": 0, "generation_s": 1.5614974880008958}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "S03", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "S04", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "S05", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "PASS", "language": "en", "scenario_id": "S06", "repeat": 0, "generation_s": 1.4692475690026185}
+{"status": "PASS", "language": "en", "scenario_id": "S07", "repeat": 0, "generation_s": 1.6312331120025192}
+{"status": "PASS", "language": "en", "scenario_id": "S08", "repeat": 0, "generation_s": 1.5846527929970762}
+{"status": "PASS", "language": "en", "scenario_id": "S09", "repeat": 0, "generation_s": 1.3522242429971811}
+{"status": "PASS", "language": "en", "scenario_id": "S10", "repeat": 0, "generation_s": 1.3624039030000858}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-laughter", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-intense_laughter", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-sigh", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-breath", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-hesitation", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-yawn", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-cough", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "UNSUPPORTED", "language": "en", "scenario_id": "NV-whisper", "repeat": 0, "error": "Tiny supports PT/EN neutral speech; no documented emotions or vocal events"}
+{"status": "PASS", "language": "en", "scenario_id": "CTRL-speed-0.85", "repeat": 0, "generation_s": 1.899892371999158}
+{"status": "PASS", "language": "en", "scenario_id": "CTRL-speed-1.0", "repeat": 0, "generation_s": 1.7478779070006567}
+{"status": "PASS", "language": "en", "scenario_id": "CTRL-speed-1.15", "repeat": 0, "generation_s": 1.6122021809969738}
+{"status": "PASS", "language": "pt-br", "scenario_id": "S12", "repeat": 0, "generation_s": 1.831088915001601}
+{"status": "PASS", "language": "pt-br", "scenario_id": "CTRL-speed-slow", "repeat": 0, "generation_s": 2.3816620180004975}
+{"status": "PASS", "language": "en", "scenario_id": "CTRL-speed-slow", "repeat": 0, "generation_s": 2.116569220001111}
+{"status": "PASS", "language": "pt-br", "scenario_id": "CTRL-speed-fast", "repeat": 0, "generation_s": 1.6698760199979006}
+{"status": "PASS", "language": "en", "scenario_id": "CTRL-speed-fast", "repeat": 0, "generation_s": 1.5250263159978203}
+RESULTS=/home/rublima/Jukebokx/benchmarks/tts/metrics/kitten-2-mini_cpu_t4_scenarios_80de9517.jsonl

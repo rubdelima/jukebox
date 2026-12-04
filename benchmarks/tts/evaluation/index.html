@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jukebox · Escolha uma voz</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#10151c;color:#edf1f5}body{max-width:1050px;margin:auto;padding:32px}h1{font-size:30px;margin-bottom:8px}p{color:#bdc9d6;line-height:1.5}#text{padding:20px;background:#1b2532;border-radius:10px;color:#edf1f5}nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:24px 0}button{font:inherit;background:#294c56;color:#fff;padding:10px 16px;border:0;border-radius:8px;cursor:pointer}label{display:flex;gap:8px;align-items:center}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}article{padding:20px;background:#1b2532;border:1px solid #344256;border-radius:12px}h2{font-size:18px;margin:0 0 15px}audio{width:100%;margin-bottom:16px}a{color:#9fd4e2}small{color:#9eacbd}#picked{margin:24px 0;font-size:17px}
+</style>
+<h1>Primeiro, escolha as vozes que você gosta.</h1>
+<p id="count">Uma frase em português por modelo.</p>
+<p id="text"></p>
+<nav><label><input id="blind" type="checkbox">Ocultar nomes</label><label><input id="loop" type="checkbox">Repetir áudio</label><button id="export">Exportar minha seleção</button></nav>
+<main id="samples"></main><p id="picked"></p>
+<p>Marque as vozes que quiser explorar. Depois comparamos inglês, emoções e outros textos apenas com as escolhidas.</p>
+<p><small>Inferência exclui a carga do modelo. RAM é o pico do processo inteiro, incluindo a carga. Estes resultados são do notebook; a Orange Pi será medida separadamente.</small></p><small>As repetições de desempenho ficam separadas. <a href="/evaluation/advanced.html">Abrir avaliação técnica completa</a></small>
+<script>
+const $=id=>document.getElementById(id);
+let samples=[],selected=JSON.parse(localStorage.getItem('jukebox-voice-shortlist')||'[]');
+function selection(){return samples.filter(s=>selected.includes(s.id))}
+function status(){$('picked').textContent=$('blind').checked?`${selection().length} vozes selecionadas`:'Selecionadas: '+(selection().map(s=>s.label).join(', ')||'nenhuma ainda')}
+function render(){
+ $('samples').replaceChildren();samples.forEach((s,i)=>{const card=document.createElement('article');const title=document.createElement('h2');title.textContent=$('blind').checked?'Voz '+String.fromCharCode(65+i):s.label;const player=document.createElement('audio');player.controls=true;player.preload='metadata';player.loop=$('loop').checked;player.src='/media/'+s.id;player.onplay=()=>document.querySelectorAll('audio').forEach(a=>{if(a!==player)a.pause()});const label=document.createElement('label');const check=document.createElement('input');check.type='checkbox';check.checked=selected.includes(s.id);check.onchange=()=>{selected=check.checked?[...new Set([...selected,s.id])]:selected.filter(x=>x!==s.id);localStorage.setItem('jukebox-voice-shortlist',JSON.stringify(selected));status()};label.append(check,document.createTextNode('Quero testar mais esta voz'));const info=document.createElement('p');const m=s.metrics;if(m&&!$('blind').checked){info.style.fontSize='13px';info.textContent=`${m.device.startsWith('cuda')?'GPU':'CPU'} · inferência ${m.generation_s.toFixed(2)} s · RAM máx. ${(m.process_peak_rss_bytes/1e9).toFixed(2)} GB · pesos ${(m.weights_bytes/1e6).toFixed(0)} MB${m.peak_vram_bytes?' · VRAM '+(m.peak_vram_bytes/1e9).toFixed(2)+' GB':''} · ${m.warm?'mediana de '+m.measurements+' medições aquecidas':'teste inicial, '+m.measurements+' medição'}`}card.append(title,player,info,label);$('samples').append(card)});status()
+}
+for(const id of ['blind','loop'])$(id).onchange=render;
+$('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({selected:selection().map(s=>({model:s.model,label:s.label,sample_id:s.id}))},null,2)],{type:'application/json'}));a.download='vozes-escolhidas.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+fetch('/evaluation/shortlist.json').then(r=>r.json()).then(data=>{samples=data.samples;$('count').textContent=`${samples.length} áudios · cerca de ${Math.round(data.total_duration_s)} segundos no total · todos com a mesma frase`;$('text').textContent=samples[0]?.text||'';render()}).catch(e=>{$('samples').textContent='Não foi possível carregar as amostras: '+e.message});
+</script></html>

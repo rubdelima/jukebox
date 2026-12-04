@@ -1,0 +1,27 @@
+/home/rublima/Jukebokx/benchmarks/tts/.venvs/chatterbox-cuda/lib/python3.12/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+WARNING:chatterbox.models.tokenizers.tokenizer:Could not load Cangjie mapping: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+{"status": "PASS"}
+WARNING:root:Reference mel length is not equal to 2 * reference token length.
+
+/home/rublima/.local/share/uv/python/cpython-3.12.7-linux-x86_64-gnu/lib/python3.12/contextlib.py:105: FutureWarning: `torch.backends.cuda.sdp_kernel()` is deprecated. In the future, this context manager will be removed. Please see `torch.nn.attention.sdpa_kernel()` for the new context manager, with updated signature.
+  self.gen = func(*args, **kwds)
+Sampling:   0%|          | 0/1000 [00:00<?, ?it/s]Sampling:   0%|          | 1/1000 [00:00<02:00,  8.29it/s]Sampling:   1%|          | 6/1000 [00:00<00:32, 30.87it/s]Sampling:   1%|          | 11/1000 [00:00<00:25, 39.05it/s]Sampling:   2%|▏         | 16/1000 [00:00<00:23, 42.20it/s]Sampling:   2%|▏         | 22/1000 [00:00<00:21, 45.34it/s]Sampling:   3%|▎         | 28/1000 [00:00<00:20, 46.59it/s]Sampling:   3%|▎         | 34/1000 [00:00<00:20, 47.67it/s]Sampling:   4%|▍         | 40/1000 [00:00<00:19, 48.08it/s]Sampling:   5%|▍         | 46/1000 [00:01<00:19, 48.33it/s]Sampling:   5%|▌         | 52/1000 [00:01<00:19, 47.89it/s]Sampling:   6%|▌         | 58/1000 [00:01<00:19, 48.36it/s]Sampling:   6%|▋         | 64/1000 [00:01<00:19, 48.55it/s]Sampling:   7%|▋         | 69/1000 [00:01<00:19, 48.48it/s]Sampling:   7%|▋         | 74/1000 [00:01<00:19, 48.17it/s]Sampling:   8%|▊         | 79/1000 [00:01<00:19, 47.74it/s]Sampling:   8%|▊         | 84/1000 [00:01<00:19, 47.59it/s]Sampling:   9%|▉         | 89/1000 [00:01<00:19, 47.24it/s]Sampling:   9%|▉         | 94/1000 [00:02<00:19, 47.50it/s]Sampling:  10%|▉         | 99/1000 [00:02<00:19, 46.97it/s]Sampling:  10%|█         | 104/1000 [00:02<00:19, 46.74it/s]Sampling:  11%|█         | 109/1000 [00:02<00:19, 46.70it/s]Sampling:  11%|█▏        | 114/1000 [00:02<00:19, 45.91it/s]Sampling:  12%|█▏        | 119/1000 [00:02<00:19, 46.36it/s]Sampling:  12%|█▏        | 124/1000 [00:02<00:18, 46.31it/s]Sampling:  13%|█▎        | 129/1000 [00:02<00:18, 46.23it/s]Sampling:  13%|█▎        | 134/1000 [00:02<00:18, 45.78it/s]Sampling:  14%|█▍        | 139/1000 [00:03<00:18, 45.48it/s]Sampling:  14%|█▍        | 144/1000 [00:03<00:18, 45.44it/s]Sampling:  15%|█▍        | 149/1000 [00:03<00:18, 45.26it/s]Sampling:  15%|█▌        | 154/1000 [00:03<00:18, 44.95it/s]Sampling:  16%|█▌        | 159/1000 [00:03<00:18, 44.65it/s]Sampling:  16%|█▋        | 164/1000 [00:03<00:18, 44.82it/s]Sampling:  17%|█▋        | 169/1000 [00:03<00:18, 44.81it/s]Sampling:  17%|█▋        | 174/1000 [00:03<00:18, 44.68it/s]Sampling:  18%|█▊        | 179/1000 [00:03<00:18, 44.34it/s]Sampling:  18%|█▊        | 184/1000 [00:04<00:18, 44.22it/s]Sampling:  19%|█▉        | 189/1000 [00:04<00:18, 44.07it/s]Sampling:  19%|█▉        | 191/1000 [00:04<00:17, 45.35it/s]
+Traceback (most recent call last):
+  File "/home/rublima/Jukebokx/benchmarks/tts/scripts/worker.py", line 145, in main
+    append(dict(kind='audio', status='PASS', **payload, repeat=rep, warmup=rep == -1, generation_s=elapsed, synthesis_excluding_reference_s=max(0, elapsed-result.reference_preparation_s), reference_preparation_s=result.reference_preparation_s, audio_duration_s=duration, rtf=elapsed/duration, first_audio_s=result.first_audio_s, first_audio_kind='native_chunk' if result.first_audio_s is not None else 'not_measured_nonstreaming', load_s=load_s, cold_start_s=load_s+elapsed if first_synthesis else None, process_peak_rss_bytes=memory.peak, peak_vram_bytes=memory.vram_peak if args.device.startswith('cuda') else None, torch_peak_allocated_bytes=torch.cuda.max_memory_allocated() if torch is not None and args.device.startswith('cuda') else None, sample_rate=result.sample_rate, audio=str(dest.relative_to(BENCH)), metadata=meta, extra=result.extra))
+  File "/home/rublima/Jukebokx/benchmarks/tts/scripts/worker.py", line 100, in append
+    f.write(json.dumps({**common, **row}, ensure_ascii=False, default=str) + '\n')
+UnicodeEncodeError: 'ascii' codec can't encode character '\xe1' in position 879: ordinal not in range(128)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/rublima/Jukebokx/benchmarks/tts/scripts/worker.py", line 159, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/rublima/Jukebokx/benchmarks/tts/scripts/worker.py", line 151, in main
+    append(dict(kind='audio', status='FAIL', **payload, repeat=rep, generation_s=time.perf_counter()-started, error=f'{type(e).__name__}: {e}', traceback=traceback.format_exc()))
+  File "/home/rublima/Jukebokx/benchmarks/tts/scripts/worker.py", line 100, in append
+    f.write(json.dumps({**common, **row}, ensure_ascii=False, default=str) + '\n')
+UnicodeEncodeError: 'ascii' codec can't encode character '\xe1' in position 879: ordinal not in range(128)

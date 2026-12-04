@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/313 [00:00<?, ?it/s]Loading weights:   1%|▏         | 4/313 [00:00<00:28, 10.77it/s]Loading weights: 100%|██████████| 313/313 [00:00<00:00, 831.59it/s]
+Loading weights:   0%|          | 0/527 [00:00<?, ?it/s]Loading weights:  45%|████▍     | 235/527 [00:00<00:00, 2313.70it/s]Loading weights:  89%|████████▊ | 467/527 [00:00<00:00, 1323.49it/s]Loading weights: 100%|██████████| 527/527 [00:00<00:00, 1284.54it/s]
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 4.9868391750023875}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 0, "generation_s": 3.925772753998899}
+RESULTS=/home/rublima/Jukebokx/benchmarks/tts/metrics/omnivoice-cuda_cuda-0_t4_smoke_29d539c7.jsonl

@@ -1,0 +1,36 @@
+{
+  "source": "User checkboxes read from the local listening UI",
+  "selected": [
+    {
+      "label": "Supertonic 3",
+      "model": "supertonic3",
+      "sample_id": "f99f2337cb7903e03a6c"
+    },
+    {
+      "label": "Pocket TTS",
+      "model": "pocket",
+      "sample_id": "78d817ddaf21963b5918"
+    },
+    {
+      "label": "Kitten TTS 2 Mini",
+      "model": "kitten-2-mini",
+      "sample_id": "04121aa5902431083e60"
+    },
+    {
+      "label": "Kitten TTS 2 Ternary",
+      "model": "kitten-2-ternary-cpp",
+      "sample_id": "498a630838cb8c1bac61"
+    },
+    {
+      "label": "Chatterbox Multilingual V3",
+      "model": "chatterbox-v3",
+      "sample_id": "42f219e8c0b42e4daa21"
+    },
+    {
+      "label": "OmniVoice",
+      "model": "omnivoice-cuda",
+      "sample_id": "81ede07d1fe2b90d2014"
+    }
+  ],
+  "next_benchmark": "Orange Pi local CPU, resident model, warmup excluded, three measured PT base inferences"
+}

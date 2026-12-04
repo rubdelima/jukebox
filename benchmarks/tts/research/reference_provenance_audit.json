@@ -1,0 +1,148 @@
+{
+  "checked_at": "2026-12-04",
+  "scope": "Read-only documentary provenance review; no inference, experiments, installation, model loading, or benchmark voice/config changes. Only small HTTP metadata/text/range requests; no source voice recordings downloaded.",
+  "status_legend": {
+    "PASS": "Specific documentary or technical fact verified",
+    "NOT_TESTED": "Not independently established from the inspected primary material",
+    "BLOCKED": "An attempted read required authorization; does not establish absence of rights",
+    "UNSUPPORTED": "Not provided by inspected metadata"
+  },
+  "sources": {
+    "official_pinned_embedding_card": "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/blob/a7056f505a4a8ca72d8b5fb1440071d6f1a35739/README.md",
+    "official_embedding_metadata_api": "https://huggingface.co/api/models/kyutai/pocket-tts-without-voice-cloning/revision/a7056f505a4a8ca72d8b5fb1440071d6f1a35739",
+    "official_voice_source_mapping": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/utils/utils.py",
+    "official_precomputed_voice_loading": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/models/tts_model.py",
+    "official_voice_license_catalog": "https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/README.md",
+    "vctk_record": "https://datashare.ed.ac.uk/handle/10283/3443",
+    "vctk_readme": "https://datashare.ed.ac.uk/server/api/core/bitstreams/bb7edd96-5d96-4c0e-8989-1e45597e7b72/content",
+    "vctk_license": "https://datashare.ed.ac.uk/server/api/core/bitstreams/956a1688-0b59-428c-8a2f-10837433dde3/content",
+    "vctk_archive": "https://datashare.ed.ac.uk/server/api/core/bitstreams/535f4286-e54c-4038-838c-a02285e32cb2/content",
+    "vctk_archive_file_metadata": "https://datashare.ed.ac.uk/server/api/core/bitstreams/535f4286-e54c-4038-838c-a02285e32cb2",
+    "secondary_caution": "https://huggingface.co/MacEpic/pocket-tts-pt-coreml/blob/b6453dc437367bd1dc6b6cc663db51b1cc07e188/README.md"
+  },
+  "technical_path": {
+    "status": "PASS",
+    "description": "Benchmark loads official precomputed Safetensors speaker states from the ungated without-voice-cloning repository. It does not fetch/encode the underlying human voice WAV at runtime or perform a new user-supplied human-reference cloning operation.",
+    "scope_caveat": "Precomputed states still represent third-party speaker identities. The implementation distinction does not itself establish source-recording consent or identity rights.",
+    "assets": [
+      {
+        "path": "/home/rublima/Jukebokx/benchmarks/tts/models/pocket/portuguese/rafael.safetensors",
+        "url": "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/resolve/a7056f505a4a8ca72d8b5fb1440071d6f1a35739/languages/portuguese/embeddings/rafael.safetensors",
+        "bytes": 6244152,
+        "sha256": "5aadaa0adf8d4c095f8c90cd2ece0006bbd5c66325ed01af9f955ddc8a2b5236"
+      },
+      {
+        "path": "/home/rublima/Jukebokx/benchmarks/tts/models/pocket/english/charles.safetensors",
+        "url": "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/resolve/a7056f505a4a8ca72d8b5fb1440071d6f1a35739/languages/english/embeddings/charles.safetensors",
+        "bytes": 6195000,
+        "sha256": "007c66f069aa3a564139974e5d4e1e1902ae95d91e76963bee64f4309a75cf8f"
+      },
+      {
+        "path": "/home/rublima/Jukebokx/benchmarks/tts/models/pocket/portuguese_24l/rafael.safetensors",
+        "url": "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/resolve/a7056f505a4a8ca72d8b5fb1440071d6f1a35739/languages/portuguese_24l/embeddings/rafael.safetensors",
+        "bytes": 24976728,
+        "sha256": "a786e0035e6dd6655259164172e7feeb58a519bf072db83dd034a0d39c85433f"
+      }
+    ],
+    "headers": {
+      "__metadata__": "Absent in all three selected Safetensors states inspected"
+    },
+    "citations": [
+      "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/utils/utils.py",
+      "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/models/tts_model.py",
+      "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/blob/a7056f505a4a8ca72d8b5fb1440071d6f1a35739/README.md"
+    ]
+  },
+  "rafael": {
+    "official_catalog_distribution": "PASS",
+    "selected_embedded_voice": "rafael",
+    "selected_languages": [
+      "portuguese",
+      "portuguese_24l"
+    ],
+    "repository_license_declaration": {
+      "status": "PASS",
+      "value": "CC-BY-4.0",
+      "scope": "Model-card front matter at the exact selected embedding revision; API cardData agrees. No per-file license exception was found in the inspected repository file list."
+    },
+    "underlying_recording_mapping": {
+      "status": "PASS",
+      "value": "hf://kyutai/pocket-tts/g-Vi8PgmSY0-enhanced-v2.wav@64ab7d24c479d736a83b8cc666c4a776fca30fda",
+      "basis": "Official Kyutai source map and official model-card Rafael link."
+    },
+    "recording_specific_license_and_consent": {
+      "status": "NOT_TESTED",
+      "finding": "The official model card directs readers to tts-voices for voice licenses. That primary catalog has no Rafael or g-Vi8PgmSY0 entry in the inspected pinned README. No speaker consent/provenance statement specific to that recording was located in these inspected primary documents.",
+      "limits": "This is an evidence gap in the inspected documentation, not a finding that consent is absent, that distribution is unauthorized, or that repository CC-BY terms are invalid."
+    },
+    "raw_recording_access": {
+      "status": "BLOCKED",
+      "finding": "A read of the currently gated kyutai/pocket-tts README returned HTTP401 without credentials. Public ungated card and pinned source map suffice to establish the catalog mapping; no attempt was made to bypass gating or download audio."
+    },
+    "secondary_caution": {
+      "source": "https://huggingface.co/MacEpic/pocket-tts-pt-coreml/blob/b6453dc437367bd1dc6b6cc663db51b1cc07e188/README.md",
+      "status": "NOT_TESTED",
+      "attribution": "MacEpic describes licensing of its own exported Rafael voice as not specified by Kyutai and says removed on request. This is a third-party converter statement, not a Kyutai consent finding or evidence of a completed takedown.",
+      "use": "Prompt for checking primary provenance only; not treated as uncontested fact."
+    },
+    "gender_age": "NOT_TESTED: official catalog/source metadata inspected here does not establish Rafael age or gender. No listening test was performed.",
+    "citations": [
+      "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning/blob/a7056f505a4a8ca72d8b5fb1440071d6f1a35739/README.md",
+      "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/utils/utils.py",
+      "https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/README.md"
+    ]
+  },
+  "charles": {
+    "official_catalog_mapping": {
+      "status": "PASS",
+      "value": "charles -> kyutai/tts-voices/vctk/p254_023_enhanced.wav",
+      "basis": "Official Kyutai source map and model card."
+    },
+    "recording_license": {
+      "status": "PASS",
+      "value": "CC-BY-4.0",
+      "basis": "Kyutai vctk catalog section and official Edinburgh VCTK0.92 license_text.txt/README agree."
+    },
+    "demographic_metadata": {
+      "status": "PASS",
+      "dataset": "CSTR VCTK Corpus0.92",
+      "speaker": "p254",
+      "age_at_corpus_recording": 21,
+      "gender_field": "M",
+      "accent": "English",
+      "region": "Surrey",
+      "exact_header": "ID  AGE  GENDER  ACCENTS  REGION COMMENTS",
+      "exact_row": "p254  21  M    English    Surrey",
+      "interpretation": "Adult male per original dataset demographic metadata. This establishes corpus metadata, not subjective generated-voice age/identity quality."
+    },
+    "primary_extraction": {
+      "archive": "https://datashare.ed.ac.uk/server/api/core/bitstreams/535f4286-e54c-4038-838c-a02285e32cb2/content",
+      "archive_member": "speaker-info.txt",
+      "archive_bytes": 11747302977,
+      "method": "HTTP Range: final65536bytes for ZIP64 locator, first262144bytes of central directory, then bytes0-1255 for the first compressed member. No full archive or audio fetched.",
+      "uncompressed_member_bytes": 4028,
+      "compressed_member_bytes": 1197,
+      "compression": "deflate",
+      "crc32_decimal": 2306477652,
+      "crc_verified": true,
+      "member_sha256": "ee6447edab776828e0c2e726c04a4965c4602c32047b14fac2f5294d18728eee",
+      "local_documentary_snapshot": "research/vctk-speaker-info-primary.txt"
+    },
+    "recording_specific_individual_consent_document": "NOT_TESTED: dataset license/provenance verified; no separate signed individual consent document inspected.",
+    "citations": [
+      "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/utils/utils.py",
+      "https://huggingface.co/kyutai/tts-voices/blob/323332d33f997de8394f24a193e1a76df720e01a/README.md",
+      "https://datashare.ed.ac.uk/handle/10283/3443",
+      "https://datashare.ed.ac.uk/server/api/core/bitstreams/bb7edd96-5d96-4c0e-8989-1e45597e7b72/content",
+      "https://datashare.ed.ac.uk/server/api/core/bitstreams/956a1688-0b59-428c-8a2f-10837433dde3/content",
+      "https://datashare.ed.ac.uk/server/api/core/bitstreams/535f4286-e54c-4038-838c-a02285e32cb2/content"
+    ]
+  },
+  "benchmark_authorization_interpretation": {
+    "observed_configuration": "Official catalog embeddings for Pocket; locally generated Supertonic M1 synthetic reference for Chatterbox/OmniVoice as declared in their existing provenance. No arbitrary external human reference introduced by this audit.",
+    "rafael_limit": "Do not describe the original Rafael recording as independently consent-verified, CC0, a voice donation, or a verified CommonVoice recording based on its filename or third-party catalogs. Report official repository CC-BY declaration separately from recording-specific documentation gap.",
+    "charles_limit": "Charles has a documented VCTK source and CC-BY license, plus verified age21/M metadata. Preserve attribution to Kyutai and VCTK authors; no claim of separately inspecting an individual consent form.",
+    "result_handling": "Current voices/configs/results unchanged. Preserve exact asset revisions/hashes and this uncertainty with results rather than silently changing speaker mid-comparison.",
+    "scope": "Evidence inventory, not a legal conclusion or advice."
+  }
+}

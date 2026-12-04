@@ -1,0 +1,7 @@
+{
+  "id": "kokoro",
+  "adapter": "benchmarks.tts.adapters.kokoro",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/kokoro-82m-int8",
+  "options": {},
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/small-onnx/bin/python"
+}

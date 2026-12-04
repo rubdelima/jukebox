@@ -1,0 +1,84 @@
+{
+  "checked_utc": "2026-12-03",
+  "scope": "Documentation and package-index feasibility only; no Orange Pi or Artemis connection and no hardware experiments",
+  "target": "Orange Pi4Pro4GB ARM64 Linux; OS/glibc/Python compatibility not probed in this stage",
+  "sources": {
+    "torch_cpu_index": "https://download.pytorch.org/whl/cpu/torch/",
+    "torch26_release": "https://pytorch.org/blog/pytorch2-6/",
+    "chatterbox_source": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/src/chatterbox/mtl_tts.py",
+    "chatterbox_deps": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/pyproject.toml",
+    "omni_source": "https://github.com/k2-fsa/OmniVoice/blob/4d5ed0f0621507e8aebd4560bde316549e85c553/omnivoice/models/omnivoice.py",
+    "omni_weights": "https://huggingface.co/api/models/k2-fsa/OmniVoice?blobs=true",
+    "chatterbox_weights": "https://huggingface.co/api/models/ResembleAI/chatterbox?blobs=true",
+    "mms_pt": "https://huggingface.co/facebook/mms-tts-por",
+    "mms_en": "https://huggingface.co/facebook/mms-tts-eng"
+  },
+  "verified_package_artifacts": [
+    "torch-2.6.0+cpu-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "torch-2.8.0+cpu-cp312-cp312-manylinux_2_28_aarch64.whl"
+  ],
+  "package_note": "These filenames are present in the official CPU wheel index. This establishes ARM64 Python3.12 wheel availability, not successful installation of every model dependency or usable Orange Pi latency. manylinux_2_28 requires compatible glibc.",
+  "models": [
+    {
+      "id": "chatterbox-v3",
+      "arm_status": "DOCUMENTED_CPU_PATH_ARM_NOT_TESTED",
+      "native_runtime": "PyTorch CPU; official from_local explicitly maps CPU-saved/CUDA-saved checkpoints to CPU then transfers modules",
+      "precision": "FP32 reference adapter; no official quantization or ONNX variant selected",
+      "model_files_bytes": 3208951924,
+      "memory_feasibility": "HIGH_RISK_ON_4GB: required checkpoint files approach3.21GB before Python, OS, intermediate tensors and loading copies. Disk bytes are not a measured peak-RAM estimate; no fit claim is made.",
+      "dependency_risks": [
+        "Pinned Torch2.6/torchaudio2.6 and Transformers5.2 require isolated environment",
+        "spacy-pkuseg, s3tokenizer and Perth transitive ARM64 dependencies not installed or tested on ARM",
+        "Installed CPU environment in this benchmark is x86_64 only"
+      ],
+      "hardware_acceleration": "No verified official RKNN/NPU, Mali GPU or ARM-specific acceleration in selected path",
+      "streaming": "Current Multilingual V3 API returns full audio; cannot claim actual streaming TTFA",
+      "suitability": "Quality reference on notebook first; low priority for4GB ARM deployment until peakRAM/latency measured"
+    },
+    {
+      "id": "omnivoice",
+      "arm_status": "DOCUMENTED_CPU_PATH_ARM_NOT_TESTED_IN_THIS_STAGE",
+      "native_runtime": "PyTorch CPU with Hub kernels explicitly disabled; use ARM64 CPU wheel, not cu128 CUDA wheel",
+      "precision": "Benchmark CPU FP32, CUDA FP16 through dtypeauto; no quantization silently enabled",
+      "model_files_bytes": 3256009740,
+      "memory_feasibility": "HIGH_RISK_ON_4GB: main FP32 weights2.45GB plus audio-tokenizer805.7MB before runtime/OS/activations. This is a storage observation, not a measured peak-RAM or failure claim.",
+      "quantization": "Dedicated omnivoice-int8 CPU benchmark configuration now available. Uses existing project quantize_transformer: dynamic INT8 Linear plus byte weight-only Embedding, leaves codec and remaining floating ops FP32. aarch64 selects available onednn then qnnpack; reports actual backend/counts at runtime. No ARM experiment performed in this stage.",
+      "hardware_acceleration": "No verified native RKNN/NPU or Mali path selected",
+      "streaming": "Current generate API returns list of complete waveforms; do not report whole-audio completion as TTFA",
+      "suitability": "Reference quality baseline; no Orange Pi speed projected from notebook",
+      "quantized_cpu_prospects": {
+        "likely_advantage": "Transformer packed weights may reduce steady-state storage and accelerate CPU matmuls; hypothesis until measured",
+        "load_memory_limit": "FP32 model loads before quantization;4GB target can still exceed peak memory during conversion",
+        "quality_limit": "INT8 acoustic fidelity must be rated on generated files, not assumed equivalent to FP32",
+        "evidence_kind": "Source inspection only",
+        "source_files": [
+          "jukebokx/cpu_quantization.py",
+          "benchmarks/tts/adapters/omnivoice.py"
+        ],
+        "official_quantization_api": "https://docs.pytorch.org/docs/stable/generated/torch.ao.quantization.quantize_dynamic.html",
+        "codec": "unquantized FP32"
+      }
+    },
+    {
+      "id": "mms-tts",
+      "arm_status": "POTENTIAL_CPU_REFERENCE_NOT_TESTED",
+      "native_runtime": "Transformers VitsModel on PyTorch CPU; separate English/Portuguese checkpoint, load one at a time",
+      "parameter_counts": {
+        "pt": 36285552,
+        "en": 36284592
+      },
+      "model_files_bytes": {
+        "pt": 145231352,
+        "en": 145227512
+      },
+      "memory_feasibility": "Much smaller weight storage than0.5B/0.6B references; actual peakRAM and latency unmeasured",
+      "constraints": [
+        "Named emotion, paralinguistic events and voice cloning not documented in selected checkpoints",
+        "Male voice identity and Brazilian accent not established by official cards; require listening",
+        "CC-BY-NC4.0 license"
+      ],
+      "suitability": "Possible second efficiency baseline after requested candidates, not an expressive-model recommendation"
+    }
+  ],
+  "benchmark_projection_policy": "No Orange Pi runtime, temperature, latency or audio-quality result can be inferred from the x86 notebook measurements. These are future test hypotheses only."
+}

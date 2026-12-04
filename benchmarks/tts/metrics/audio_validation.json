@@ -1,0 +1,3821 @@
+{
+  "files": [
+    {
+      "path": "audio/chatterbox-v3/en/chatterbox-v3_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 155520,
+      "sample_rate": 24000,
+      "sha256": "a34cce792460364d8a68a99278e4e8aa8cf69e137f4b336a2289c91ad2a7c2a0"
+    },
+    {
+      "path": "audio/chatterbox-v3/pt-br/chatterbox-v3_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 181440,
+      "sample_rate": 24000,
+      "sha256": "b126f74f9a6e268acc821d621bce9abb84061ed7091e708e51eb870c2f227d97"
+    },
+    {
+      "path": "audio/kitten-2-mini/en/kitten-2-mini_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 162600,
+      "sample_rate": 24000,
+      "sha256": "56144c2e94a35bc78c0aea58362c9f107717f48086153d3808ba61d114365473"
+    },
+    {
+      "path": "audio/kitten-2-mini/pt-br/kitten-2-mini_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 186000,
+      "sample_rate": 24000,
+      "sha256": "19510f970e560083e53d24df0fda4844fc3b6cdbecb9f55009c1357294814b43"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "43b508d1bd150d326af200798a1e47e5a724b4e6003a606721a053467e92d189"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "182da3df043a4dac0e7d4d674e6fa168398bcf6d8693bf86c3f311ddaa845e51"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "cbb7a3144d0f5b5891c5d7046012bc68a4b0985796e7f7f38a775010a0439444"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "bd5b4d6c7a2258b979215184c47ca20cce30138857c010bfbeb0c4688188f5ac"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "9d9bf8468fad8d704c63172477083371bdaa257816e480bcb6dbc6a214ae06a8"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "f7a8546a2dc312d7f9135a31ac3c542b1c5a8508c1f0e236b02f2801df1681a3"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "556ac9716dd0229d5bbaad8bee4242e4b3069cab89a4f9dd866c44a2ad0b3e10"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "cff49bd3ed33feadeb20a70306e0e8205a8245318787ac4cdbff80b7ec33e392"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "2241d8464715063f0c10c70608c18aee6f39822cdd41df825e9fbeea027e03eb"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "3b5a65272f142919035f18b06fa264f395101ea233e1f23035ff6375c97768db"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "1111337dcbc0c57605819c4ca1135fb217d5891b7db267557a2c22b865a39a1d"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "4d95a975adf63c43b71c3c04e11888a5aa2e300fcc871a79b67fb251442b4a85"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_BASE_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "9d9b19c018a662e65a8183ad310772308fbf4e944117a88e93dd69de844be8d9"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "cefa5fe2013eb95263b52eb8ade35712932385e0261993e6171522f4ff12fe95"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "89149faabee1afe90343be85d01fb699ca5f5cf7ccd0218ffcce41d73e6f8989"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "af8e24c7feb3c20bcfca877fedad6a7c35c77789b51789e25e6edbfca405af2f"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "6269cbbd74e88e39a1ab87c1c3083f867330fbba56cf99f682bd8913c487317d"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "271be7b29cb4c3fd26c9da0ceeab6f309b5e922c177d5aa55f7b768e3bb930a2"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "cb050e96890b64d2485604b6a2ae675c1158b0acf6f210124ee07a09a01f6ce3"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "e254bae8df0f894ca0a9991deed9aa671a1a9f275bfda5e6223eaaf746930889"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "e062cf2453d9cbfaa167d97a0f9fbf942681d3d0098394f2d09840f5b59d0f2d"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "fb9857fb90091f01038a96b3c2f6f8ec6123d321cdbe5fa1a2c9a88a639f9d4b"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "5f3405d62f01b0a9a9489f60082fb7ff305ec8c23d3bedff76043f975a7bd0d6"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "59189291749c949b57ca1efa75f51026785412198baa530ded6ede0ea4ac47e5"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-01_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "9f460003f1ba713cdbcaf1c555bcfe48d88d1b2e9c7eaf5b88e0077be84d116b"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "73d7b65d5f21791a0b8407093d5432b48bae336501a0ee99976593a97a990865"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "420f989b061ba65273447d7b1b8a3b9acd8c8d099e3a32c2816344e99efcd1ad"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "3d704dd54f63d1c7a0cf89f04241dc7ec75209c131afbb595401d574edd5f0f6"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "c8ba1e4b4b22541f9076dbbfe04ce5053dc529e67edfc07fe140cc4d322e9abd"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "fc63c9750518dfa07d48a5c77e0d4140f0db3e4b886dec9168147becfc78cc01"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "22ba52d2aaff23bdc02d8d44ff244b0f26a5be198598b03881005ef7cc89f4e0"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "a15ed4a787bed04ac8aed36f40992f6082b84628d29fc4d419c30663ab520d1a"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-02_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "948cdc36790e3353dcc10920bac0eae6bd78a682c9c586bf67acde826541b667"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "25622b3bf318927a255d29393d93adf3c9d44eec85c54b235beffc7f26e06003"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "ddd26841d90ee3f6b577db80a38cf3eb0aab172c01064e7ba5e3e86a8b811716"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "17710011d026887c0f1c7dd483592fd0a493720e8230a8c4d4b707ccf5639177"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "1f0890651f621571650f50988e1bc8919ecd21bf0f34163acad067fb16aa1eee"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "a3bcfe603c216681fe9b525f79ab4f2a435d8e63e399d005569696c50e7af72a"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "6d0beb412b42a05a9e5861da27d1c1291971cd50cd93cae41df59e4368b27e6d"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "b9351fae6dda798714cbbb91040c2efd95bb3ecd0ed6cfa3b26aaa5ab01d2b5e"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-03_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 27000,
+      "sample_rate": 24000,
+      "sha256": "15fa4da4a424dd6c64359d88923206be78a88898e4a57ebc50e45289b0b6a643"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "3e570308bfd6498f108c108812a0852a5e4298bcbb25a7a588b6ce8d744b45c2"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "041e9b8bdf81931df9635801f0a9a99185fcfefd88218658da864a1411deb39d"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "8495abb62d6613cb4c6fd0f7c8cf393d0684c72e5cc16ea5e1f8eaeebefdf3c0"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "a0408ee13a664933aae96e413e7404fe62c9c936c37bd98a7073ab5af73df44a"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "1aee4063fd563d1babe598bd0a3925f54871c82f9f47d1cc078b081d6f9bb64c"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "11e5b46f63fbd19dd66b0dc9725af4bc6b51a8db411af290e336872d8634ccc6"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "5ab10d3a0590468450958be2055aadd304ab25dddb31977d142ac5e037393e8a"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-04_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 25800,
+      "sample_rate": 24000,
+      "sha256": "155dd84e7a04b4329b646367e4f76fde530c69104098994dc16debdbc9fa3cb6"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "fe6b3dfacaf6db9af036113c4890a6dcb3390b110e1fe2c895c9057c0e3a8213"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "e99143852793dfe2e0be946adac993c4bf4d94ba27d0cdc1cbc64d7bb4f1a730"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "5eac00572d54a66a10fcca2305d158bc65dc2c76a04473fef17b89196a6961c7"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "73af2480230944f2f450bc6e5d02474d555925163c77baffaf0e903a05b1f173"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "ac262d654b523e98d40decc7857e6088344dd4d11c746fbeabc1151c0d0f2b83"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "ff4a2b8d5681539ad001e849d2472837d6d3dc69c5b593da4bd1107d57d8f822"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "4f3a1e7cec8a7ed639dd64cbe8c256f6dc32b381020539aa947dcade18efd84f"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-05_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "4aeaad8b72baa6f4db89bc9d3981f717e5a9aae34b49fa8c6a5142bc392bbc3e"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "7a621c41eb8f7a74d12cfb6806067e6209de3e0b054da0c662f54ca0fd6e1074"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "ae12535ee784fe05701299e6c681dbde59c08d406b742bd3c23759969aadb5ae"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "269bad3d399595132dbefa6f56a857f6f506274ea017636acc50e296620dcc7b"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "45af74030d80003b89fe196196ae4875a555c641ea26066e09eeaf1d073c3df1"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "7a2e5538688a0241e3aaf6212a5a28715f8b273047dc6314e44a9ff4e04b8c59"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "899a477f8a1008610d1f59016b7c7aae271b54bdf0f124101479a3a2a601f124"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "8498a09d76af334d142c300afd6d0a85362dc74ad49acf7035a26b332bde3070"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-06_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 30000,
+      "sample_rate": 24000,
+      "sha256": "d4b67cae9cd938d69170386cbd1f0a7ea00342562bc5b4d9ca489a7064216a1c"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "df7da749370ff5aa6330d20446599cdbd6eb9b11565697a8422ca6956b0a5e87"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "6f8d6f15f3d07a3afabeb166cc0b4d5a9c1e7b04efd01cf0f7a8211f39aa0072"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "631c88535f48a92d89185a4d5effadd88c4a7348247f942e7076cff24281250e"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "35e4c8273b4b93641ba3685238bc8f1a322a3e7c531386c4d4299a12403c59d1"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "e439b009ad7e01464c3fad3d0c853f7ed47b06a647dad143b43dd4d7d62a00cd"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "6458d862369943863152fa544c46c06f44ace0dae7d5859e4a483517c17e116b"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "c26e786e29763f93cbdfc17bcb415c27dd0552c3c11df55e44302c38014dc043"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-07_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "bde5bceff8bed80d7495b59b53ce4bc530ef920051b84366dff6a54a8fa6177b"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "637bf53fc4dad29a882298a426808b912d6b79e02e03a42f87d7bf630460f111"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "90d45d777c0efad401cf466363b060d29098ee9bb6ebc1077ce2c07b13f87d85"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "6e72a387536ea61af6ae165c58110e91c9b0116a99058f23caf341155367a898"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "8b91633e86b54f41820a5af2881ac8e2b53559aa19c290a1effedbb531200a74"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "c38f98298f14ee351cb3737e52c3471010d901e4f7091c30989419e3edd6cda8"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "449febea2dd836042dbafedf4eef6d6186dc5d29f4265a3752cae83b704657fe"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "f0b598e6fd42ffd4624652d9cb4f5d34bab1ec7a1cccdecc270085a491624bdc"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-08_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 29400,
+      "sample_rate": 24000,
+      "sha256": "d037c2e37e9d224ecc9fcf9955be7bf6d83a092994754b460c87328572b3fc8b"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "0691c9f9ff1f24dd21249b328578031a92e637be8bd5bbb1c38803ac08cbea73"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "75d2cf9ce12ec44d3f6312e55cb826c959338e6cb7fd44a86aa69fa1c1841be8"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "b76ae4110e6455ef12af33bfa92cad9d1c4c5997a29d94f9f80736fb4959deec"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "b6db92b1344e52aae80790daaf77a3ad877182801688e34f9e064e96436eb275"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "aa15056e105c814fea38d39fab5299a69d314caf14f31dd52c458d01abe1bd1b"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "87e1242e8226ffcfb5585952a8eb22a1ebd387e9e28822a19de805ed57ccc717"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "9324b6cf6080f4461b5c8ecb9f089b03b089b08016c2fcba229c353ba6effb79"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-09_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "6859b7d5de8e72671b29f49c0ee7f5fe03cf9465bc5302edbdcd8b5520f641a4"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "c7f0277b8551dcd484926d139c3f63e0650e2ebd9447b571fb9def744466935c"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "03329b0a8cd48577fcc96f00da6276cdd006d86ef205efafab446e5077a208fe"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "cf4c80d65b7ba8c0d358e7d6b67952f498d3406912eab679215836b57a794f30"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "1a9a57d1a0cc7c86e5cbc2a5af8f9a1a7e4597fd14fccca6cae5568b849012d5"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "029fb17f337efb0a3cfa3578cfafd5c56850eada0765dfe74a23885470357af6"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "bb5e0d8a620d917eeaae68ec3246e8d78d743b831ed4d2ea66b5d63e304110cc"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "35a057377e65dc1566167632511c762b38b4872d004a12a40281dd6f2ed4cfff"
+    },
+    {
+      "path": "audio/kitten-2-nano/en/kitten-2-nano_en_S11-10_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33000,
+      "sample_rate": 24000,
+      "sha256": "00da0abd3944039bd9a52cb59bd27282d518069c44abe90265cabdcd0e3dd326"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "aa035dd6c5b7b7d30e8e24b689fa41e90ec0b4378ca1dca4946d6202560638e7"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "c132548adfe51cd1ad39043296e042031041f2cda885c4d7f71cdfe3ceaff3f1"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "ad1ee7dd977408ff03ab21abfd5a8eb7c456f35b4ac40ac85eecb054e77e8db6"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "d40b03920cca1e0b2969fd45d4b01f38b95268b1009cdb9562edbd1a40547967"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "7450d86770b6ec2bfc171773eb301dcbac88c44c39823cb68aad44243e8a31d7"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "94359dbca736c651e6dc9dabccf19aacb405c3cc8535f255932925314233ffa3"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "a8a6734d4dd102beb08228ebd527448bd52e34d883942d4eb03b53ed823bb40f"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "6f1544e40f55ba7879eefa2b6d8f73771cc0fa1eb1f7c9fd2cd4e980e94e6a08"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "d61fefdc66a19bdaee8b221ffdd8a2702bfb93f2b462475730d0fc2d4da2a874"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "0eaef5348cb5538d4200459048e6cc508613c760ec5ac53027f5cc6cc3bd3fac"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "26ca7b4131aeac6092e0a949e9ef44636d48d5c2a2c9d1fdfe258a6b132d4bca"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "6b1d7fce9ffccae54ef958ad5d333fb8b880a8056583bf879d1172defd64aefb"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 209400,
+      "sample_rate": 24000,
+      "sha256": "fcfc5c7ad1801f8c9283879751cd12f8c0c0a7b741d6286e3db12bf2537b8362"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "1acc0a68e21964280725152f814334aaaee7bc7e764c4dad0a0a6303beb20c0d"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "dbc97153b9187543dd76d418383c706981051211164e64e2e9443df589215d38"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "f1938c5e9b65e853e52b21793dd02a292cda75272bea92c9c860cc47d50a3296"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "bb9d15bf8806fd4e186bda37fb5e374a37e2eed8c6432be740c12fd4a51deead"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "caaf2d61450ab01512677cf1f32eb241631ffa8db5d2461d3460693e9b6c49df"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "38815940d991739cc67e1c54129a88ed62147740bc4bc87a7fc0c0bd09f022c6"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "33580741902d340a2383fce8a58dd62c2c0177f4e40dff20839893edc03ba2aa"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "d944899c115dca74d66ff962175fd4e673e8569f36110e2ffde380066148f02b"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "82fb6f78d7bf83e92d4d54786152c9ca58ac38b3dab69c40306a593d854c0ef7"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "9a3a1ac2848a1877eecc18c569c086bedd6ddd4a87b85ef8f64af745f4564171"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "5f857868fd2e3fca91195292df760c146d75d2a43571b433e585074e81f46c0e"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-01_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 33600,
+      "sample_rate": 24000,
+      "sha256": "bbc58e1d9c1c183ca28a82d688a6f42c81b04ea4e8c8302c9f06aafd8aa4e60e"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "890816cb1857274c1b4134011bba2b5dbecf5f9585d14d9b9bf38d555071e3ad"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "03eb01662577f2406483da35adc7e1f3d8a8aa480afe34f6495292a84faef7a9"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "59bd1b9f7d72ce7b2866b6b1738fb65c9161aeccb63e7612f1ec7a5c1378effa"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "5e3539d3273ae24a9dfa75ed0d7e70bba9464ec40748ba91a462a0c65bae4c74"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "9ec04ba38c00aaa4d54db8832b58f71e8cc01746b8cc13b6762cf80696600118"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "ee2026b726e939974f82cb915a1ada0027825ad07acc2489ef1a36961f841ece"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "c45101411a20c7977436a7b14eedcce9bf217bc2ffbcb551af1e97590c914567"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "a858defc56909caa64550ecca2a0b888bc323e0ff5887faab25ca2375448d35d"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "948e3242eaa2f1ca2b3974a1bd88d82e487d301df0670b82e816d6148b65bdee"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "00f14f3f953fc081a8e55bdcbae7f327a9349abb30c008abffd566f95a87aac0"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "0d2e970c07eabb08ae6a5b674a1f29b542108a083ad7cc9b0e36f75ef7a97fb2"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-02_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 50400,
+      "sample_rate": 24000,
+      "sha256": "258dca76139e8810f56a5a44d2dace7deac234cc72455ab470217a61b5928d6d"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "7220462dd39a46b370243996d96d572f01eef70b7388abda3b50d49a435f8e14"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "82ddea3c8c842ddfac31482cf387727a5fce3fe3d843432620b16b3acc1476aa"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "dea7ac27c2e96d6c14b37b1b17487bfc6b775cc030b9316f6863125251802aee"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "d079e639cab92c690dfb3aae8c5966616675c29839a80a71f4b605d67746ad82"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "86256732c3cde47d415feb46b9667930aa94594671186e842073489d4a2d38d1"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "e7a969834abd78a18874b41ef680af291d00dffd7c47719ff664602510875501"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "2471923d907846a8ba9e4a46c1ae290e2b502da194afb761e53edea71f83adc1"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "c030b06a74365f9cfc4c639708d9fa57dec2efedee959b3f0f87017aa3a5ed2e"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "976a90f889f3c2c8106c6bacce5f5fec4577ff5702ca872eb30df23e26dfc941"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "ba324838248312b9f56aa95eec1217118bc9f37b441ac39840028a99edb42394"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "4d16c2f43c6bc119ab233b02a07da7b9457c54aceb3f46db6007f206a48cb0a9"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-03_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 34200,
+      "sample_rate": 24000,
+      "sha256": "dec9cb58b0e93e4a3510ea07d847ff5b141158414d325029e75a0eebf443e954"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "bdf6527462033be6c313487b1de5121b0f773e0bf96eb3a989abbc472a12e938"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "22ed13c39b521f46b1ce2bb029732aeb6f0d087d3da6f4ea718c1bd7a491d7e4"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "015948552aeae2a78e30d6f28bcc6e4b1948a45e88b02ccecfb45847fcb387c7"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "e7bc7f56b2893debda810e9f63bf1ba242ca143ca3bdc046df4f4e5b1e73845a"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "d138a71beb981e14e9629879c78866ddd557a25542e49a81319027c863f6cb41"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "c955899f7d3665913ad2249b7ddae0e9175541208cbd23a4908055972e71bfd6"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "0bf51397ed2d37a64d7e8ab431a3932e7175582ee674da591f28d867391fbb78"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "46afbb8b2ccaaf095168d2e76043322723771c3bc6832216e8dd4c8651dafc59"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "287b876503e9ad561c87752895128aa30f114ce66365c760559fd70afc8d2c14"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "80c50732ef7a0f993b41d50fe89d64f7208979e2c82ef63da6b2c489ebaf6295"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "ffd80cf15e585e9433026177d44fcbdc58333b24813d85caf9b346e71f9e3d21"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-04_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "886780244601a22c8e231a0e6a81a7fd536a9e2dcb6215e2c9dd15012833f786"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "a2878058dd75f9d332fcb76c896df5a131bb7b9352bf5f4ec8c94c406f8e6dac"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "207ac2bc88acbe7a5027eaeebfe2bb4808d688e4ff7db97b638cdd10b7753c9c"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "03b7956673d33c7035a32e5ffa19cc4f0070b47bd2b12fba9f72db0e4ad11d85"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "07aebd8bc5b40a4e8529e0e106db670017a8f66c183b1ffa41eb3282c805b0df"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "5517267621e5762076e1debbf71d9ca34947c5d7c6efdcc426ca66a3fc6fa524"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "b30f67cf548d90b579cc01d7b44ae5115dc3854da9803a111b1f5e94a4199469"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "41df71cf16ce1c8f4c88addcd0b8df6fa3a4e894521d03e52e967e01125f0bcb"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "5d3974ba1f0def7fe722d40765299e1f235a90229d1f594106bfc70185ddbadd"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "538f0c69884bc5d3315305f6358147193273562cf0e5429de89efb7077a52b5f"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "c9076243458de3d746c731a67358c61fc5b05efcfb000bac66e9369de529003b"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "8f931f592295fda01da19a5996242cae3520dd9352e354b4fb57321f5b89b358"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-05_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 36000,
+      "sample_rate": 24000,
+      "sha256": "13873dff561fea542704ce57e292fdb4291b5aae4c077c89ffc8a14e19353799"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "11be85d20f7af31a2f2b02b84a3854ef62169c62f861cebe8350c1ac20635f6c"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "68773770afdd834c020d8f507f789efb8e3151b22d10f83c9ed7369b9497159c"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "5be5c527a6148adf6583f80362ae8749007e10469b349ab2b805fbfdc159e327"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "e3a076f02cbb8796e80495cf8923580b5faad595da33e53a2514a0aee6ceebee"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "f484175e96f082e964d087124adb19237b174e8d638aedc618b2bb0addc4b144"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "a2a0ef591abac79851f56d05ad9d72e1dbb4f229037ab7938ed9e5bb86d522bf"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "e6db2cbb1e846dccbed635e4c2493ec8b84397915b2be3d394e0979935b1159e"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "868fc019688c8e3646c2efd1f5df3d630442778abe1b3143dd795a91ef2dc516"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "40057c2f2152bc32ee5a1275b9472b5904bba5ec490b77a5082248ba3c6d5745"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "8382b4e0a4daf73b70dd2a48bc9ddbea2e40fbdbd68991fc43e5f23da9b28d0a"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "c0bd20ff8682c0b5924d60e3a3b662fe8f808b860e8455388e02f237add00fc3"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-06_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 35400,
+      "sample_rate": 24000,
+      "sha256": "cbdd222f9b7b22426ff8f79b3d12056c0913473968e25f80aab5b7607ccaf594"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "225c3bbf905fe6adb0bf4e5653ba96cc321327e9f29d6945bd62c4d4305ab6f6"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "3bc43377ad5db14ef867334c4083a8bf655b4c3ed8313fc0a9c19f05bbc2e595"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "916ff9aab9079045c75c7e60c583218459db39123caf433b9b9cc40d01bac472"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "680c97249207f4307bb5ac5a1aaedac95f3a1790ec8a3a78e5ca28e4406b2fe1"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "11ded643633c0ff99f4e7da9e4fa8c8645a18ab80838b8a8223649859bc26267"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "f5215b03d59943020458cd0ae505c85f6dfd8b2309c4daf1641b7c672e8860b0"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "295df3ce5c45fd1d296548ec6fb83a0806a8d5628b07b235439e55fab9adb2b4"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "9eac566868d37c6002b55788427ea66f993fd9c0ec822bbde020d9fb4f092348"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "154d68311a5cb63defaaed6a1fc86c9113901433b0590ec79b3be47ecb4f21f0"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "1a9f9900cc79272f939155239b4c113530a0d4db8e65e53c6092b0cb0874a9aa"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "d6b928801de9915616ab7be7e92d5e529535282baaa0270be2a754158823ce85"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-07_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 40200,
+      "sample_rate": 24000,
+      "sha256": "78a2bcddb8ece21cfca7865f593013fe32cf6ea2b17d93e174b0e8501d4e13fb"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "b5fde1681dcc1abd91a9af5f247c891f2d8dc4f7767d150c7edbdd6dd4682511"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "9f3cd6a1ceb343a6f7f2511a57c68ce9ed60f1b3b453fcf82b579a23c76f2e49"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "322193575ba0a3aa50d1ff4482bb9d29313e57ecfe0c1216bd55b7c9feb3edf4"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "f0ed2cf343c3eaf087d2f63d29a2559e20701fb96f5662908538b4cf43837d52"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "b58ef08f8add21a19f002f12ceb058eec407bea297a171851e854c33d5e4d0e9"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "5701d1c1fb94694d3e43bd497061cbdd27c44ba196aeb619071cf4fe2cc1adb4"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "570a942008025628c0548f8584e611c4f07db6706cc8238d4705e163217ec26b"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "347dbf70d7d7351436ed4a15f8c1cedfc7c0a8a62198c36328f103f0432a821e"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "c58ad6b1ba939b17668a9d3f5906a2571d6f6dc36b49c2ec83e8f3298c4b3bb3"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "58e5b0a0f66291f2b106795730a1872a6d4f72280016d03fb59aae74d4d835af"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "4c0e9f0ceaa3553c23ff01da8811d862498511102b7abeaf6b6c3d13a7bc02a2"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-08_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 44400,
+      "sample_rate": 24000,
+      "sha256": "0fbafb172241b0f3b1ab53cb9198aef440c9b07ea811ab21ea435725b3e0cbbe"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "693a4ca6ca05fb0e6492ee3d49b99113dfe9f25801e3bf05a431acb11986d802"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "cdc3961ed767de552a56ab1aa7081d06eac6cf8327ba73a2ba428451edacf42f"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "408f174e48bce91bf695255db3481b4564d3cbd1edb43589d8449d5cedfdac39"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "4c2126a7cf09a3d9760be155bc9b7b733423840fb750f281329980a24f5dee22"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "5ce29c33f28608d38fcc1c52f9be8bcc135bb889a9d492b6e6e000017dc89585"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "454b5f99db9190347262b791ddf25960cd9826f4bb38b070883cedc7c0f729a3"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "b4fd483e023b936633735819a6c78a5750c900292d37741dd0c9d753b52171d7"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "266c6e8c9b1a52af09381bee82a565c7ccd071977e954c63326bbe1c0bbec45b"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "8960b5dd2dddee5a4e09e5b4e66bd2bebb0f4885b33ab70383fb54556cbd8d18"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "4c2283ff31ba5316f64ca19a3ae8ccdfce6bd16717258471222d4de7beb241d4"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "970abdac44a8dd6c010279308825f09690e66054353107950b0f39e414cc7dd8"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-09_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 47400,
+      "sample_rate": 24000,
+      "sha256": "6b34f0c6b4af2e4248884e5df2dc63106aa1f948776fdc73353fcb35d938bd83"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t2-timing-r-1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "5ea153caa5ea7c22afa1af099b51c1d1af70ceb2af6c9698ac641ac55df24123"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t2-timing-r0-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "b527544d999df8c136dd19d40fc7652e004dc9d0349f18cbb2a583edd2d1d4dc"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t2-timing-r1-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "ad8089649d1a86d1fe74410b74f1f17bac835851c46e1de318ef9493d31ef766"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t2-timing-r2-e5e0a96a.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "639e6f27a77bb240073afbcc4edbc99c3fedf6551f6a6ac88dbbce951825462c"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t4-timing-r-1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "c23a32f8c7fe9072fc90b0243cada18b98071c8e1dd0cb7b332c8df441467668"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "53659e8afe49c57e182abd123f9b7ce99568fd007e99cfbf62019df615a1f0c8"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t4-timing-r1-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "c026bef1041ae110567157adccbaab679de97ccc2a6b679c981977294843adae"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t4-timing-r2-b3f49bc4.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "ec43ed292ac47e8d4734ccbf7aee3c1aa6c783bd1a0f00f9979fe8b63f029c28"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t8-timing-r-1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "451f7807dd4c37971a4d49f302e811ae69b8e703f72ac4ffb835add9f9d6e521"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t8-timing-r0-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "a12cca148249d2b5c329e5efa792d06de84ac1fd04c82a3aaec57fe698a4afc7"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t8-timing-r1-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "cfd80650f022891009127ecda857bf970e594e0503dd9d4435ce6bcd448e78b3"
+    },
+    {
+      "path": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_S11-10_E00_cpu-t8-timing-r2-bd4ecb94.wav",
+      "status": "PASS",
+      "frames": 52200,
+      "sample_rate": 24000,
+      "sha256": "6a323a71834dfb8dce610c76d783a5e743f65f8d2ec50b1ef0f761e0e6c98768"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "dbd72d7aa47c9a58a725a590df717e005e7a4af94d6158e7d224943ca8226c62"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "a79edc1e8db54e1053ee8a2a3fe4f78c4269d758ad0125a6c50a07d13a7ca92e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "11ae2b7258ab14ac2276a65d54e30ca97ad06eb4ab5dbe2ada01b7ce06ac0acc"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "4c425733258cb44c203ed440cbc403c86617e4d18483f85d99a4c9e797ade71d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "1dff83743181b1be9bf8c07a6fd3ee60ab3f376486406d9b13ecde1b84270a28"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "1eccfeda3d7fa5cf2b586a1678bd6cd74c755d8f651c795362f39b5bc6290bfd"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "e53cbcad9b55902a1e5f0d9ba70e6f174d7fb058ef1aaaa3553b5a65b78b220c"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "b5321af02c9d37fbe9e1116dda4fdb9ba9f25ca43d3393a58bf1abeff4bdf3ef"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "12addec1cab88289e95f3e2f6ff14e6d31230d18376c06725525cb2d4611883f"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "6e10ed8cafca18690b6f2b48931c061659367bfb7d39732b3dd5a14e1b38bd45"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "eb03d9eab474f53e4541828ec58d53bc68cafad5f2b2d69b4f816cf92fad039b"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "1a743fca73aebbd8101e5832a9b11ac7e7a1f88a54cb0b05ac0237339d5dde2b"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_BASE_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "07d09f6f17cfa9ee6fe4f73cc61b9067baf705565d712c71143b6f552a6e38f7"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_CTRL-speed-0.85_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 190200,
+      "sample_rate": 24000,
+      "sha256": "f716337949407d225b1f94c4da4fdaf86cd080b82b0845590ca8f95cf6554e0e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_CTRL-speed-1.0_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "1c29736c78ffafc17bbc1d00857281743c81b34d1a8e0b5c1926fd15940d070c"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_CTRL-speed-1.15_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 154800,
+      "sample_rate": 24000,
+      "sha256": "f172e47c45e354603b96030a1bd4c8e718eac908e7e95529591d219f18398236"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_CTRL-speed-fast_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 149400,
+      "sample_rate": 24000,
+      "sha256": "96d161e5bf29ee4420bcd42bc6225ef34a9ebf909f583aab8d6d937a557881c2"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_CTRL-speed-slow_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 207000,
+      "sample_rate": 24000,
+      "sha256": "78db6c4fff20e5d4e44bc473549c4123b5353d32601742fcc00fe51cd471c177"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S01_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 156000,
+      "sample_rate": 24000,
+      "sha256": "a8619e6b87becc5640a6b5d970971903b000bf2491ae266cf6789e8c06aa0a12"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S02_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 145800,
+      "sample_rate": 24000,
+      "sha256": "032b96f453297cb134c6e2e2b567fd4e29b568c30ce04cbdd544f49757c3f971"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S06_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 130800,
+      "sample_rate": 24000,
+      "sha256": "11444dc9b1183b63d9d08e3ae34d4c5fd86a27be32706a65636f5626cb6c7efc"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S07_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 148800,
+      "sample_rate": 24000,
+      "sha256": "78330dd27c68b13df6e6990bea5a48daf59a583ccf9d4cd33a686dc09ecb2bb6"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S08_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 150600,
+      "sample_rate": 24000,
+      "sha256": "3b1abbd64764decdfea771ff8a00a014692add2e04bd8dedd131a93b8ee295ba"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S09_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 129600,
+      "sample_rate": 24000,
+      "sha256": "da4651a7235aaf77274bfa37d90f39aa2f48f4bd336bf5a90b52dd1fc62b024d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S10_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 131400,
+      "sample_rate": 24000,
+      "sha256": "4d0f6773f08ca532c773268c74dd8840fdab13c43b0a898f566c0c7694f5de2d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "0dd765f26628307757c22d11e6072da9579384141358f9243af18daf7b930b86"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "2ef4130f9142dad115f1cdd98e12f72a663462a9ede3cc6bf2981b092c3088a2"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "6ca4cac7e7910101b77c36117ae95d1839ca8df433e1ac458f4dc1a4c2732541"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "6be3fd0c96087123904b27c3f3f171b1892636b06da6d88b6264436b0c32c196"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "498a1f74bbb6fc64f979f7c5eee8dd01304b52732cea93ebdd62524f595be654"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "2ff11605489fedd2b3b2f9e76efecfa8e9d0cea0fc1cee844b303c5e6763cf29"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "0b1fdb14845851332a566575e868a3f8ab58ed20ad3a436b1946437d29bc13c9"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "d4bbec37f8b51a52fd9fe050162d29ac12f2b53dc55d9b1c3b5b7b812313ce7c"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "be637cd116a48fe99217e63d6e27bdea4ad4d40b3de49970e1ee2de55c9546be"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "9d7836bcc023e742944ecd85b1e3c2c4bab1af91c2806bd7d1d18f2e95cd3e63"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "b4a45b316117334a462c75eb9125d3a09ad35ac095fbf712ebbcccb2a9db039c"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-01_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "618d237cec7ccdcf99c0abbe9c5df203fc5508d1e3ca6a743b68b224448d803a"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "613e56a7180aa5c69b34d4ca8cbc9f9bba8b05235a62a9cc76b5e8d83af62eed"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "27c1bd8abb153a77c53b32ad74fa75a15ec7cae2458903f0b9290e3009b3c970"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "e66ae3b4abc606c4a0ef7fe089e6e7a207ab5192ac53d095f703c46cd85a4bd9"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "e0d26595353acf94f0eceb6b86540ba200d8759087a645f8b32d717e5440df65"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "6ad82130788b42c1bc86ee8d10059eab3461f965d1c8a052827afa02df29a456"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "ba7f54ab421e9d5cc089a85c5a807bd4e3939fe36ab0e6634c566572301dbc73"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "812078c249097c4f44f54226c05e59a26b873276c3c4d643477839c6a5db2d29"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "2ac7372d1b01ec4da6ccf93b2ed9fcf1b0172ee5240e0abd5f37f82e91e61108"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "ef14a0f8b8dd9d5a3c151d3a4047663a89978e33e94e556a21621b145151d899"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "2f68c5750d7ab3405fbf0fc0b7eef91f64299715c5753d70aeab42fe8e46cd7d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "a62d06b68129409e606f68dfdfba59d0316a7ef44b9e536963bd33083e4a6352"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-02_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "50edb9b23c45486f4747dfaa223d23c119a088e647c7e64079655a6291d1afa9"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "52701d1f2fc020c086e345c18585e6f50acbee20f1a46c6cda34dc1c06e2b25a"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "2973921333407743c1d269b7c17b1bc32eb041c6ff98feb1814893707844b040"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "7731674b78bb6136397eeb5da2cd1037f988ed9fc8759c1165543c20588f3060"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "1bde9b206a1349f994c1eabaa7872ae8686af59ea5e483fae1f49c7f34e9bc1e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "65d974d2626eefb603b5d1b05bd72eea9b2e1dac52c3100d9206882657641e5b"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "cf45ce4553a948718bbbdd3292d59c72a28ae5e87a16ef5dd51df73149ac3544"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "037a3fac1e6898ecaa9b2bb3af1194f007b415e437b53e59dd5af2722bc6ff0f"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "59df6b599202eff731575334c9b7e10a509d4b02abfd8892c982d409f9d26945"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "f053cc486bc93b0e88dd0d7402ec77ca410430d9c66f1d422f8a216f6f987f42"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "749266907cab69fc9a6be90ebd3f925d4b0affc353fb0be0193f978daa5c1429"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "bf251cd4e741230f4eea972a75bcbd415209e5878e1067127184e874e57797af"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-03_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 21000,
+      "sample_rate": 24000,
+      "sha256": "3012913303f79ea0cfdd81ae6eb52cbee69592fda6a63dbf4ed04df2bdd893c6"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "8df16400df5a7a7d08d1e4d7a7d8d722c9724a23136fa2c0cb5f6fd3238c3a29"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "a81c6d666563d36d7dda249c1f91192d6fefedffd77e582f6ce8a324c645cf16"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "196b93b4f5045a5dd1fede2bc487db3746a1be06b81e1bafe76ac6883f2eef4b"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "8ba8c7fab7c235d7978e19404eda9b617a8982d12692642e0dca7b34a5430d0c"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "33e8275c450615e52964f0c5ea5584b96f9f553d6c35ed4f7f834d9cce9cff85"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "06e30758d4018a5c026fee37a06a80ea9ec09c27c3929210db93bb49591be135"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "d323d99fa13efffcd2c9aea797f7b237a6c5935481f94421ab30fa2f93cb2a96"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "98e314c8464ceb01a4b4e0f4c7e309b103527162f041cac8cfdad3555338368f"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "eef0175e1dec09343d71fec08defc4aa07f4f9743319be47814a581746392ebf"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "ebed1cc6c59ea5f02320ef05d295b8eb9a35b20256b4d47be81c5751ff60c4e5"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "7cad3de55948dc3273696ca7376009ca1f4c7fa3be320c3f6bba294a6a062c01"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-04_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 18600,
+      "sample_rate": 24000,
+      "sha256": "3e226efa4d49df5a865902286453c88db1449c1a0777da9c9436414aa5662854"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "64f4dbfcd4ca4adff64c7a023da8bc23836f3c3ef71be4203975fd5a9d9c24f2"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "069790cdd5cf80e899b2b49a853fa5baf9cfe8f2e39528d5308e760973fe36ea"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "41c2d31d6b86418a53c093cdc7728c2e277b05223ae14164a2aac6ab3a4a4968"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "a4fadab1429cc546eacefb2507cadb86b30feddda61df58af5ae29c2b41b2ff7"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "96147dc38966b0b251d3b77235d76c1eb7c059f13c2fec09cd933cd22cc309f6"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "596b6283e033a41c5f9a7aa35fda02b14b34022fb680df84a2f0edee271aac5b"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "6cdc0adafc1f71a1f846d99edb35acc043403aed27d0b5d217a633bb52b86e5f"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "306587ee9b41f6f2d57dc559bd89b64888b8f3ae09bdbe0afd37181f7838d384"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "dc71982d71b2c7406920a3d90d18dac8d6d876f658867e7bfd9bf202709772d4"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "3d788d6e512d090f7922392fee0302eca9233c669b309ea890fe8bd3476d1094"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "3660b09b6be11de62c543e9fe36df5c0932f5ab8e7a14aa9b5775de1ef090e96"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-05_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 19800,
+      "sample_rate": 24000,
+      "sha256": "c093294e8ead0dadbdd3b830159212386b578c9f0ce46cb6be94570fec2cfa93"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "10b559767ef0a3bde2201146b1c722bd97c93a375b035abdfe5502fc8b72c1d5"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "6e7d899d8cbd2207b335594681de31618d65bd1c64e1f3a6cc43e116238826e7"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "c288b20099a3d49b3dd600d32c390b537c3961a7f97b9f216beba4ec6467f863"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "89008d8dccfcc14f8dae45442b0d828c95dda3529eff8ab9c66541a4a3c2f34d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "2fa79bd858d8068fd5035ddf920bcf5d1711d8d3701bb671d53dee447791f58e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "e4feee181bd03c1e47895250aa7f8a6340e0dce7c5ad5acb32b11a6352bcfe95"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "a0fc1e8f066670afc5536957c9f4fc9a157ca2e60045e7dadcd6dd2824105729"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "9342392c72d6f8b85a814816e73ebd4d7750222c4248480fccedb7ca5d81858e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "53670597645f35a2c42058327cdb872a861556ebbfabbc20e5bbe41007ea22a2"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "8dec7e7120715b6e04355d1a04bcd8784c19c9a396f482b9cfe06144186cdeef"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "4f06fa8c3b17681cc382e6a02f792f841d7c75f052d45be929eda40fcdd90f70"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-06_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "3d4c0bcbee4028954c446e0d00bc0807ebfa864cab3daab8e2b8f27349c9e50a"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "0bb49bdbdc4bc9f567d3b221bf530bea9594a39341940d657d2e87960573695b"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "724f7495c52c7315f14a608585f5221c8fa8153b6b5be6c7528dc6f425988ffc"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "4b767096a15e9ffe1be6a28876098d32f3e949d1836b2bf8f53b76bb773ea312"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "39aae5d68472afad9833fe033400b4c5b9e79e4893efb0f62190ef93992ae3fa"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "b30501937d778002270700ed50d86aefdf4f947af95d3cbbade25b6aabd28bbf"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "7dce744e156695d89f38a524c2ddebd5a98453f1951268c81e5865fcd92a6bd5"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "18120dfbb1dc4b2858fedcf76b277a0b4f867c94ab5dea22b03c36569081f6d7"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "2b49b2be9d0c5e78110486a1e224ca3a878696fbefab7c9ae8dea75c7b189c5a"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "d54bfe6acdfec0ced1c22c031fbdb3a8c06d1ccd3f3ad5b288ca8bba13a18c5f"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "58e591142c0cca674836d8574a7a9d86633408e30a491b7d9099861a5cadae67"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "809344855bfccd93a8bc59a5cb627ac66639ae157b9b0fac9a569de00cba7ea7"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-07_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 26400,
+      "sample_rate": 24000,
+      "sha256": "41f6376cc4af689f68898c6a72f78e3aaace519f8f51f6b4a17daa8bcf6c019d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "1c6ae1d4e008611b0b2c10738f67f92cc0bb91cebc902206e8b81510d2eca294"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "e29fc2e91b95bb0c379961f09b62552231c8d64988fd8761e601a30b2ba6004c"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "45ce02f2509787875ae57359bb1205e3820ae4cbcfd79b2cb8bf650512ee481a"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "d7873c8c1f0d200c48e7a9e59b8a7f850abe0313e24e21cdcbde8dc2e284b1ec"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "74ad50897333d4b8c98f628c14d65046c0369d7a22660bc60d870dc5fbc74d5e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "f62bb53bbf2f275decbf81b71833b84389c231c44a5b8e88714a7a326ac1abec"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "97a119edb8ec81d0e5dc0d6fb7cc25790ee4894eda26a11e1bbab9796b97fa74"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "2c91c9e27ec6aeb051261219aa95efd9c1525891afc6aa40d86b97495a59219d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "e26660c15815c30064c14a282e3f07d91422089f933e4baaeccfbecd657781a1"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "d66563d44e1ba2a11c2f019ad9e73c17aa9e1f99c15ee47925e391c506bfacb6"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "3965f2a3d588afc4a581aefa0a9479f2ef0a11684fcffbf80699627e3b049cea"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-08_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 25200,
+      "sample_rate": 24000,
+      "sha256": "67abaf88ec7d88285c4dcde0b90ec3c2b9332cd94beba80aa754a4893e89076e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "6901a7ff5329a3016a9585cd7050e1f07d95d23b6e3af60f99bd9f4cc8fae413"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "a7aa26520496e9599428e3f2a9a262611d86130c9354155ef5b4c42755871fd8"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "505b18947470ab15477777e9f9febf9f36adc832d5bd86c521474b85115e2087"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "e60f2a0b8c40aa3b284e4c66fb98f7dd521ad76142c7169adbc990bb2d4cbaf0"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "3a90aad905f95a0a1b983507c0c20f0df40d36953ea3202248e6ee3bc88a0e29"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "0bda4fd9bd7cf421e77fc33c1db7772b9be3ab1a1bb94e991dfaa4939818b34b"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "2e9cb3785e47074a773edfc9e1a0a87e5da2d8f37c71226a9613592d6f0ca17d"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "57fedaa4bc4a5d1f0f6f3186f003c43607bfc0139109f60cb9dd715da294350e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "454f5ae0b6f8460b8f483cd2119082300dd8da9c60de20e39a72926827fed658"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "4c34f21f7967c4899e504825ef7dddf0a76e70be15ea2cf531f0ca9355424da4"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "8109c730a0908616335c60a17d6b471aa03995452d8c3d6e6778bdf0f18c5aae"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-09_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "d647a741329f504f19b011995161f35165764504c0bd25806d12fe33a0403585"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "bba8f06445bf8b3829de7d8272ef34ad498be9d7388356ab68504709bfa72f02"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "a52126546885ac1df03a50bd248c10d9e1b4644093429a8e2fad3ecb81b9f8ca"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "6a72505cd6c7d8baa31926afb19ba2ccd89e29e8a0a02c67af053c0116756671"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "6245ca0ace3977af3699d78dc7e3bf7cb2a05618686573ff7f8ed2ff78b88a0c"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "72ebecfbec99e40f051efa3ff75b21601e20972844ce4eeb0d745f00400e3a71"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "9dc4b10cc4951addd75089cd838b93d04a1ec2f232c82bf01f50c9ab83c2d64e"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "f59dad6b32fddd9d4e37ed5ee322e67382ab15dc48b52acae17663dd10b807ad"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "6abf58ee352e361c719573a24a9a8d5133c92f941feae4852d9adf03cd166583"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "4d4ce14866b6ef2c64cd57f5568030874fae16ddfccd574e2664411c22f62b6a"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "75b05aa4effbe6878ba7589a441757157c53079ec0aa24ffb160e34c8522a447"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "7e5e3fa68d42912be07f3d8d57cb8fb805f1907c96cc816fb0b51916d99cc5d8"
+    },
+    {
+      "path": "audio/kitten-2-pico/en/kitten-2-pico_en_S11-10_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "3d8187f7850edf16c9744a6079d3fe6dcc565446ead4925f36ea347f289657f9"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "22aaa4d9368bfa17f889f50d8d18c7f982cd03b56c0ad2cb79a41b229f0fb161"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "4aa6ad26a3a81806dd823b3e23853b7d27e9f97a318b72f1a9bc4e5092cbc021"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "8f0adeba3ee24bd71c8c6d3f073c68c6db7f344103e352de6537f0d332ca8501"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "ff4c4fc53598d443cacac74b8b182d87c75837f9704c47fc51583dcfd6aee55b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "a6fbacf3f5b59bc9a5012bfc65bb2888f4cddb1a97cfec082b95cb65845c3cae"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "25e1e1835442d976efe09ce979972bd24d8b80539ef54e3e015286389d7b5cac"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "bedb3e501b8cf0d52b8a894395519ada8908b78db4f2577df08f095d1d8665eb"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "c5bbd574f105586f2c01ae62fe7a69ba6021e30fff8689004c4dc20eb75a3787"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "8ad7251fd350f3010fdce22e84e67c9ba8ca853e999596e6695cffd9035ce196"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "9e72df27a043c500c482c09261c858d9360909f819bbd4a90dce433d0ee4b9c4"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "1f4181e2112c69eba27876537e5883b835713a21f3199ee7cd0689cde58a193d"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "5d609a3cff94f269cb8ab60cc963be6a1c7ae0f6fc9c6d2213a4e5adb0e52005"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "ccd55b76702c10697764e895e384fcde14a44be9925788e565dbd648c6bee895"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_CTRL-speed-0.85_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 218400,
+      "sample_rate": 24000,
+      "sha256": "5cf9736fdb66676bbef1e4b59997ba557e91462e6ed650867cf2511584c7d7fa"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_CTRL-speed-1.0_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 190800,
+      "sample_rate": 24000,
+      "sha256": "39a82d932ee74ce1de7427a42ce60d53ab7e5f9c2db5279b55a7851fa1e63f5f"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_CTRL-speed-1.15_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 171600,
+      "sample_rate": 24000,
+      "sha256": "8c912dd690b8d3f4d993e20f82b489926f794dcdfde63a973e76aa80f75a96b1"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_CTRL-speed-fast_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 164400,
+      "sample_rate": 24000,
+      "sha256": "4fba134a2328f91e3af08279a00f45b4bad7012f1a77a627b3424be901ab0f63"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_CTRL-speed-slow_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 232800,
+      "sample_rate": 24000,
+      "sha256": "d84eedac4ea0f03a56af820b81e106bf166edabf80fb000425ab67344450b11f"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S01_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 175800,
+      "sample_rate": 24000,
+      "sha256": "5819ce16d604cb4ce1105ded7e43cf2455f78a2305f946366455d205679fec6e"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S02_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 182400,
+      "sample_rate": 24000,
+      "sha256": "c0f64b8a8eb34e82459370862aaa40d1b02a571be9ae2393b40609946f78a9bc"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S06_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 169800,
+      "sample_rate": 24000,
+      "sha256": "d8a32abada5a985e451f9ac4adf8171f98a942f572488eccbdf0b8cf2961aea4"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S07_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 158400,
+      "sample_rate": 24000,
+      "sha256": "29b41aa682e79ea82e6a02ed346d86fafaaf72b8ba12c6c48bf11c24a1014e4d"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S08_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 176400,
+      "sample_rate": 24000,
+      "sha256": "6a33fc4255ff28d8c1ed85e7748945b932f66c07403b22fd6c77e88541647af0"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S09_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 166800,
+      "sample_rate": 24000,
+      "sha256": "aebc51cf380e6ab4fa2c18b9232e5377b5a7c5c074e916523a3beb0f54680837"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S10_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 166800,
+      "sample_rate": 24000,
+      "sha256": "52246b014549540a4acbe15930b7a497462f66754db238127b957068850c6985"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "d07b2d72cfcd96f0d3e06277c993443ee37266c46e188395c2c53bb41dcb4fa6"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "605598156bae7402d1a724be738194181852e98fbba424095dd8e9111e49d549"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "7b2e34c10cc1d605efc5759f917f6ea95a34c0ac76dcb351502b34ca048b1437"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "92c97b19a12e33c2abc774f60ff70ca2f3de10ea309daf86a9c5accb6b07cc76"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "f38c683e29fb05e0ad84f4a3aa54032c7052ad1713212fbddf8124b82952e0de"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "090de9a2a6d7da6a8160656b2c70fdc0c39211b9f81bb72a7cdd6f4fdd43234d"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "b30dbcc11d4e81649bd01f6ba8c700bab0ee57eb7c99a913ec9d498c54e83b80"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "66e987b7b553bde368d29cda47c7a2954b85754aacee66ad03873819416aec38"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "a69b690ee74fc2ec77bab722c6ffe37cbe3fc6380d04acd966f90cc40de01a24"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "873c6bf11b1b8d760b7275d85198ea46e248ae085a3376b1b08ee08cb061d6bd"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "a9f057ad849b8b583f9b6dc7ffd902280507e6b3ec0433476b1421a3e7751254"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-01_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 28800,
+      "sample_rate": 24000,
+      "sha256": "17ce2fe3b0f2b68a1668203d51d412256446b0b9892d07ac35f4eee9e9e81423"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "638e23298d0d9c9f3028dae79ae9c9d0733709bf9ecfcee2bbd56505dba9c934"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "2b555bf863390a7768c54683a1db5d1b6e3c777791301f04dc2fc297e2965e78"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "f4a35c2494c83bdb99f463aad31731e646eb3c0770863804a205ad65b0b1e06a"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "0fce4a17ac40082d5509199f11a28238c35c0a0cd5dd647faea4f1a163994ba6"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "2dcd198e56de219ca29b0d674ffd4e0b52c27b4819009f0e55d47f54dba4a9ed"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "dde86c0bbb79a4d1d786853e0683f1803ae7be1b6da66f0f90edf1f3011eb1ee"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "57a98ed8d481ca20490bd7345399cc19dee0684a305748f04a3cff7d8bbe785e"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "2f0d677e08060294b5e68706f8c0ceb2c38b172044362973da4066b4e2f490eb"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "ded749aabc3318e32cc3a78f4885470c3eb4fafa9dad13b9422148cb03ab3e07"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "1e21a7586f2d0879e1b4a35e5185eae04c0c1f1e386a8adbbeaea8a3a6e0128d"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "01d70c32feff51b2a2e848aba160f9f1b9b99a7896115cf4a6e96a9883a3092b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-02_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 42000,
+      "sample_rate": 24000,
+      "sha256": "a521a2ac52e6033ee94bd8126eecb5dc80e5533fcd388522216f3abd5fef8d6a"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "a044ec14fd5758be27daf031cea69188750df5a0dfb1d67599d757e8c5a0387a"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "cfaf8f7a9f9be655869fd61b67a3f854480f8fba6e8f81af4f43883db57aa590"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "2a3ea7908fb3666efc1465744bfd12c1d9d30c8070233e5aa803daba70399478"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "6d0a0596c93b2f426cc3ff362ed5aae6762ed1d30e66811453e6914c981a6e36"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "56d0380a9be64fa2ac1f88c8c6e9e959bd1f400aba316d87d50c9ddbdc38cfaf"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "087a7652b87b265ff93f9d8f6fb679ec00c982d56b46cd17cde047b869fcc1af"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "c3269d013a6dafc7e9f15c3a85af49a1af60a2bd48282a8c898c951b65f58ba3"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "d865edc036d148521e9a8ed35111c24da78534c71762772f365af433343b0771"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "2282b9a6c0eefce1fb25e8635604b41ccc9561487946e3407aadbed0e4ccab4d"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "b37d4e5dbfbfcc2eb573dbf316c05748df331ab9b51d53fa32b1dcb867e8a073"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "bdcc5517f6b5d6a8d0f93c960c17ce1f6007e7af023182449a37cd1eac8e8999"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-03_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31800,
+      "sample_rate": 24000,
+      "sha256": "11b96e9863cbc0bbf3d483403fb53bc5510ce26241442b5317492b131068fc7a"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "fcb62f808e1ec272b610643e46ff427f98e89110c03c5b794c005a4c2a2cd6e3"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "8cfca570777e0f057cd3d2fd5971727a37f06dd6eba8c71ea744ce0ad80eb73b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "0b8fd2c7c596fa556986d923a47d94c7fac65874bb2efcd3e3d9de568c552c3e"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "ab4db6b50d280a5843ce3fc7a9bdeed4ea41a57c98f79782d9b7bd54793be086"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "afee8f5421eac68529400c12699d316277e3bb3da5d44196313a8817db4cb938"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "6af5a55625e512b5d19a087164ec4287e7d3a15e96971954d1edd77fb7526b25"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "66c590276f4a7c57fbbf7d757db0350ae93035b13d8e791e24b3f57f30352018"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "c4440a6c0f6348202eb116ef78d28868258bdb37b80b2d3b4f4955b7e2af4bc9"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "a3d1d6e13534a7d6fd2c52391af8936cba3a5cf258f4f99e69ed6b742f0118d8"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "fec758e1de77a5a8aa9831806d68a875706b70e39478f29c6fb8c8865584af06"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "01eb12887fbb99a16a907e39c2bb6bee6f793e290f5abb47c0b71b413d9b1a06"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-04_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 30600,
+      "sample_rate": 24000,
+      "sha256": "a4e7b09d14d867a3eecdbcf2a2a95f09b6e22cf4066afe8655af3d217cae0a9b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "c598dc93d4e51a7ab2b53c320bb720fcccdc30fb795a13e8fffd6eaedb412eeb"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "974868b062a3ef9e87c85328a39e1cd6228b9337050bbba4abe76e1ab146e731"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "b965ed04ef49cc2b3eab3238a99a5f5267fe4b72f451cc015daf0bc9c0a1d65e"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "3125c011708bf7a119ca01fa07d6d3056054ad0bb2d2236457feea3ff11a3e94"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "23075932ef50c2d103659e58ff5f2ed827e5d05c746f70edbec0798c4d8b352b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "12be42bc2a132b4c4f5210b89e032294d15b90eb45e1e7119e73b682f59c7d29"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "05a0f37b894aa327be51a25031eebac4d45afc9fb1c9591f30d5cb68a9c75e68"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "781ee68ceb68dd70bf34cba1418beefeef6175d92e3c8e4cb5f7f8b864f2b116"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "1cc51661fabf544c8c270dd831281114f45b51d617dfc9689c345eaa83e27cc4"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "d10f9d308e2156aa7d8d998d2b8c846f3fe461a012018d0045a25dfdccba66ec"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "f7f88cc83686a31f23feeb7e4bda134d2ffd8f984af97c40071c598afe7767bf"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-05_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 32400,
+      "sample_rate": 24000,
+      "sha256": "904204b502303da7b5586b544a12f226663247c7241bafab3af5d54d8b36cdc0"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "df42152222dbbc15f4e7cbb822b7dd1daf52d8f709e2c539e3a091ce96e1645d"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "8f294775e574558b1186ec8ec706751b72299cd387144e6bbb51890bbad2a802"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "b9f4307d64c878987bd35d53df2bf5c72fe754debc779e846550346d8b9cc176"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "61cb464a6c696bc4d751b047cdcd1e3137d0f9a4b3ddcbbcc4c654dac885be5b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "4c2d828385741dff996505de450e1e01255167cb5bcd960ab15e54dfcad1bf89"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "0a644e2ab861bf50a0817761d7338080a05ce4c99b8b6545b12a36cdcd07393c"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "735198b08b12ba6fee94c4af3f5f6913cd3fdb237186d0c4860044196692f3b1"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "796c476f44fd984442f995face98e31571c68cfed51ddb10f81b5628eeb75f0e"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "5faecd5a39342a8473766062a10437f109094704ae76c8c238e97b457f9f598b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "7c648ce1ba71dd76b5d2a123de34504ccf34c7f3b801ec4bb7aff0b1a337a715"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "1115a9205fc3495dd59504cfe4b84178fd07fe31288b10cbc3ba6b1165746562"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-06_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 31200,
+      "sample_rate": 24000,
+      "sha256": "7039878bfc7932d03ee12dd23f7416647ad5a83348b24666a6af72d5057797c7"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "f81ea32f3a61f47f198f496cd79216e7a658d36fd9299a57bd266b29d9821ab1"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "d88a9b4051ffcd2d1cab0aa32af1bddc396092219eb6c704d3848520694a8e95"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "8b9c2da0f40ac193786b8d86818acc58a3fa89107780e2b8f06def6bfa510743"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "011867e52d95f1eb002023e186377afbbeebd59a561ec300a37ba19aa268689b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "028b34f2071abbe2f6603295ad61b6f95b919660e006525f929f6c71044e7ec8"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "d032d1b943990eed07a080a784755c978416dd676210f04e3db7a0f1123a139b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "6ae874ce7e7c51357846ac486fa4d3166d9a85975504ef258396fd113d219cbd"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "7764228409937a2adc3311d34cd3ffedda6fdd88c0366557e93eaf797514db91"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "0cec72340e69e11f02418c696dca639b5563c451c291c354f702f6e1eab3da80"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "d601e1701faaf050bb4829c598a88ac3087eba837c436e73a99b568b38761f75"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "b5ef4d226e82aea5d76bcbee3b0ebcd60f555b8cfee01975d9c0f13c9729a19f"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-07_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 36600,
+      "sample_rate": 24000,
+      "sha256": "8c5ecc988add24493a30193898b772be93e84445321abef737232f747df3acf8"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "43bbd6885cf95381cd353bd88a4d2f29f5d3adf068db0e177084d033638d42c6"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "45319bd502d8fc75d029879774b9b2b8361fc0aefcbcb9ff6c2aae7bb2572b2b"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "c0bdcf25ad64eb2a68be6c1dda5882669f3304cb599b06c4ec86cb3a3fb20e05"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "2d25d36e51302966ef481a4f804aa92856256064435c197d94a5eae2b7d532dd"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "edf60cabb13381fa46a8a2c371121b00c5d26847c9aa194611590f59b888d1ca"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "fe9f2552190777a371a2b37a04a3adea45739de1afdd34a9b243cdd2e3c41450"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "3f9929c82239377fd10cddbfb13757316313e9aff0d4db72404eec68a36f8722"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "2385abd528a20c07e6f3502eca0b471a8573d7a97b52949cbec90a9b6b078f39"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "68cb74b58ea5686b8b16560b1a2306dd8bc38797ae747ccc76a78806c0b31676"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "b33af6c3c2415cf2731565125e49af14639bb5a8fd42c58e73fbb49f190bf371"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "924aea765588ca60498aef47519b7b81f9620c9e702468d9f1666a6c3bca34ca"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-08_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 40800,
+      "sample_rate": 24000,
+      "sha256": "50c33545683cd0891eface3d8a2b8e2a24573c679c7ea1d5397e9adc596434ee"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "118f0aef7ee280c05beaed837641ec7b7b9a641b83ee416ddae456c52778cc3d"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "33926b133da5eff630903758a83914c24effd6d037548370acce9943c72796e9"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "0952135e4c16dbfae3987d75e42d49e08df59382fb15917ebd22743135dc1737"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "ad51afc0457c70f8452161c64dc6b8d913e34840a7f2804d60749f6d5a73ad99"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "0abeee6fa35837ffc4d382a124ed4068dbf0f756c46b534fd226a4b871c27636"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "5b0c7a62dc48e0c4b2c03e1be77eedf325a3f0f453c34506c923e076b4f8c389"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "275dcb49afdfce1ce0bb541a684994d5760c08bfbe861932dc7d1fad31cb3bb8"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "94863a738be183390c8e77361401c6504168112e2faae931d508029478e072c3"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "faab9c088c757d4dc0e5398de2c25fa6b024f3bc2111b3b6139fc95ef82b321f"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "69eb006adfebe2c3a3f63cc656830befe65acbc93d838bc091231121b0b1d8d1"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "6a936bdd632df292332d369ebd53b88fd4b7c0f53f2ec50226e487f83b2b73c3"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-09_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 41400,
+      "sample_rate": 24000,
+      "sha256": "e6feedbe5b598320a5c2b64c42a4efa340ca46f3c808b607e4115c1d6c6346c9"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t2-timing-r-1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "9ec25570b0818233826953ee8937a7b04f82892dea288b5c7d152b47a07f679f"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t2-timing-r0-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "c5c0caae0cd727e872d10a926ab721ae968b20e714880363883e22ae91d87df4"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t2-timing-r1-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "3e81a7f17d75f6f12244712b338115da7ab953d1a4eb1f3174733180edb928aa"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t2-timing-r2-a909ce1c.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "c06db8e39d86bb91a1ce93a8ac17447c1698c87ac8e763be84415a29fe283302"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t4-timing-r-1-19c18707.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "af4bc64666640999b8ff594afd1b8c85060a22b4ac75e2889c1368350352757f"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t4-timing-r0-19c18707.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "d63eba112ce5fbb00a3cfb8d528855310c1c885ff44acee7889fdbe09362a4fe"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t4-timing-r1-19c18707.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "8e507c9dad439917ab70fc16cf9ff38694c39311db53851fae5c94d532c9ef31"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t4-timing-r2-19c18707.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "f1327e189c9d1ff4f2be99ad48139696bb0e6a53d47db80e3ff6e4cfbc9dca0e"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t8-timing-r-1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "9e291ad8b7821b867b9b0f8b8e01a5506ac8b7d5c01d1278f23bb33fddd79509"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t8-timing-r0-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "5722b8cac34729a519de32c6f2423e5f2bdeaef1316e12d93e3e126cc8b5996a"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t8-timing-r1-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "8f8cca5243360164b30a8195490fb18e0196e91d50976600fc54260075d6bbd7"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S11-10_E00_cpu-t8-timing-r2-de6c8b80.wav",
+      "status": "PASS",
+      "frames": 45000,
+      "sample_rate": 24000,
+      "sha256": "74dbc2550d0e7da33d80bdee8b3ffa3e7d9ec4386af97a32fc088cdb26018167"
+    },
+    {
+      "path": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_S12_E00_cpu-t4-scenarios-r0-9955a46a.wav",
+      "status": "PASS",
+      "frames": 199200,
+      "sample_rate": 24000,
+      "sha256": "a5f4a54cf2e3fe605e8330c3cd33f9b76303ee3c69e84571b5c0e8a110668491"
+    },
+    {
+      "path": "audio/kitten-2-ternary/en/kitten-2-ternary_en_BASE_E00_cpu-t4-smoke-r0-70d741c2.wav",
+      "status": "PASS",
+      "frames": 202560,
+      "sample_rate": 24000,
+      "sha256": "53d50f6c28ee2187f8812678b69b153b042fefbd41f79c86337d2b807f0b78ff"
+    },
+    {
+      "path": "audio/kitten-2-ternary/en/kitten-2-ternary_en_BASE_E00_cuda-0-t4-smoke-r0-f5d1187c.wav",
+      "status": "PASS",
+      "frames": 187200,
+      "sample_rate": 24000,
+      "sha256": "bd4c3f96b12f62d98b209b57d326654b1754a17a5dbef3d0916db03349716c10"
+    },
+    {
+      "path": "audio/kitten-2-ternary/pt-br/kitten-2-ternary_pt-br_BASE_E00_cpu-t4-smoke-r0-70d741c2.wav",
+      "status": "PASS",
+      "frames": 231360,
+      "sample_rate": 24000,
+      "sha256": "e9667a7faa81e2b5e5691399ab9ed1182e45bfa26f11016242ebf93971a372e0"
+    },
+    {
+      "path": "audio/kitten-2-ternary/pt-br/kitten-2-ternary_pt-br_BASE_E00_cuda-0-t4-smoke-r0-f5d1187c.wav",
+      "status": "PASS",
+      "frames": 234240,
+      "sample_rate": 24000,
+      "sha256": "e8a2927105721c020812e7afa6e2ac78f5048704489b2fed8d583dd223e5f054"
+    },
+    {
+      "path": "audio/kokoro/en/kokoro_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 200040,
+      "sample_rate": 24000,
+      "sha256": "9c5e037513fe7490010a4d188a8cceae71356aa2a2c7d73c9e1984dff2aeea66"
+    },
+    {
+      "path": "audio/kokoro/pt-br/kokoro_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 180599,
+      "sample_rate": 24000,
+      "sha256": "21903b4c32bfcf167a2fcfed721c0f9fe6b013dc4f364401fec8ddac2a4c3d16"
+    },
+    {
+      "path": "audio/omnivoice/en/omnivoice_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 184320,
+      "sample_rate": 24000,
+      "sha256": "993ba14a526c6fc6a46fe551e78cf24ce5e07921c449291d728b65180bdc1d90"
+    },
+    {
+      "path": "audio/omnivoice/pt-br/omnivoice_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 209280,
+      "sample_rate": 24000,
+      "sha256": "82780f7621ae330404f940b24716312e346d72b438d25ed175a55dfb16225e6f"
+    },
+    {
+      "path": "audio/piper/en/piper_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 129792,
+      "sample_rate": 22050,
+      "sha256": "5e43610a07fe87a2387d6f4163f0274f9205abe950c61cfeb1c3009f97d06160"
+    },
+    {
+      "path": "audio/piper/pt-br/piper_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 175616,
+      "sample_rate": 22050,
+      "sha256": "361ab534745f07b4eed23cfc040913c8601966eefe569a288d2dfe69d1aa7cfd"
+    },
+    {
+      "path": "audio/pocket/en/pocket_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 144000,
+      "sample_rate": 24000,
+      "sha256": "bd5162fa183fcd5ac810759feaa2a1e6373486f614b4e729dcb8ea11e2144a12"
+    },
+    {
+      "path": "audio/pocket/en/pocket_en_BASE_E00_cuda-0-t4-smoke-r0-43529164.wav",
+      "status": "PASS",
+      "frames": 140160,
+      "sample_rate": 24000,
+      "sha256": "928a46357ac7823c989958b86d656453a649f2d9517705c6f11fda9a3514c46d"
+    },
+    {
+      "path": "audio/pocket/pt-br/pocket_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 180480,
+      "sample_rate": 24000,
+      "sha256": "f980e47f45a523687c41be51b1892dff63e6598b0de18dce145da1240ba445dc"
+    },
+    {
+      "path": "audio/pocket/pt-br/pocket_pt-br_BASE_E00_cuda-0-t4-smoke-r0-43529164.wav",
+      "status": "PASS",
+      "frames": 178560,
+      "sample_rate": 24000,
+      "sha256": "cd0b6c9588680d1f5808167e3de8b133cdf9556eff3481f15e5b57398e3c438b"
+    },
+    {
+      "path": "audio/pocket-int8/en/pocket-int8_en_BASE_E00_cpu-t4-smoke-r0-49e4f48f.wav",
+      "status": "PASS",
+      "frames": 138240,
+      "sample_rate": 24000,
+      "sha256": "69cbc7c7725407ea59bf4bad16de77618dba4603ae22fa3e3ed0eeb9c6448cc4"
+    },
+    {
+      "path": "audio/pocket-int8/pt-br/pocket-int8_pt-br_BASE_E00_cpu-t4-smoke-r0-49e4f48f.wav",
+      "status": "PASS",
+      "frames": 184320,
+      "sample_rate": 24000,
+      "sha256": "9b045bc392d5be0a66fc85b94b0a9e5f2f592fc79ef3770584850ee9cd72144a"
+    },
+    {
+      "path": "audio/pocket24l/en/pocket24l_en_BASE_E00_cpu-t4-smoke-r0-0021074a.wav",
+      "status": "PASS",
+      "frames": 140160,
+      "sample_rate": 24000,
+      "sha256": "a4ee1793549eab8a5cbb09cda27f84b7515960f61914969032e136cb13864d37"
+    },
+    {
+      "path": "audio/pocket24l/pt-br/pocket24l_pt-br_BASE_E00_cpu-t4-smoke-r0-0021074a.wav",
+      "status": "PASS",
+      "frames": 159360,
+      "sample_rate": 24000,
+      "sha256": "5d69cdca8250809cce7b1f1f5f6dab7ee5fbaa9d8f1a9a38bf8dc6532f4fb89a"
+    },
+    {
+      "path": "audio/supertonic3/en/supertonic3_en_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 334848,
+      "sample_rate": 44100,
+      "sha256": "23ec7c8973831abfbc246b47656461f062159426933930ee659258690ec4c9c6"
+    },
+    {
+      "path": "audio/supertonic3/pt-br/supertonic3_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "status": "PASS",
+      "frames": 417792,
+      "sample_rate": 44100,
+      "sha256": "1f0714b721c1573b1e75a1a9be475f050a0295b706df86a779e0eb8068dce834"
+    }
+  ],
+  "http_failures": [],
+  "scope": "decoding/transport only; no perceived-quality rating"
+}

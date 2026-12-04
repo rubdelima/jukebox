@@ -1,0 +1,11 @@
+{
+  "id": "kitten-2-ternary",
+  "adapter": "benchmarks.tts.adapters.kitten_ternary",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/kitten-2-ternary",
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/small-onnx/bin/python",
+  "options": {
+    "quantization": "emb4",
+    "decoder": "student_w4",
+    "preset": "stable"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "checked_at": "2026-12-03",
+  "task_scope": "Documentary feasibility only. No SSH, model loads, inference, installs, or new weight downloads performed for this document.",
+  "target": {
+    "board": "Orange Pi 4 Pro",
+    "soc": "Allwinner A733",
+    "cpu": "2x Cortex-A76 + 6x Cortex-A55, ARM64, up to2GHz",
+    "npu_advertised_tops": 3,
+    "hardware_source": "https://orangepi.net/wp-content/uploads/2026/01/OrangePi_4_Pro_A733_User-Manual_v1.4.pdf",
+    "actual_os_python_glibc_ram": "NOT_TESTED"
+  },
+  "cpu_rows": [
+    {
+      "model": "Supertonic3",
+      "runtime": "supertonic1.3.1 + onnxruntime1.32.0",
+      "documentary_status": "PASS",
+      "board_execution_status": "NOT_TESTED",
+      "linux_arm64_wheel": {
+        "filename": "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+        "bytes": 23196724,
+        "python": "CPython3.12",
+        "glibc_min": "2.28",
+        "source": "https://pypi.org/pypi/onnxruntime/1.32.0/json"
+      },
+      "backend": "CPUExecutionProvider",
+      "models_shared_between_languages": true,
+      "memory_estimate": {
+        "kind": "Lower bound for float32 weight payload only, not RSS or recommended systemRAM",
+        "bytes_approx": 396000000,
+        "basis": "Official approximately99M parameters *4bytes; ONNX assets on disk398,652,950bytes including config+M1 style. Runtime arenas, graph copies, text encodings, latent buffers and output waveform require more.",
+        "notebook_peak_rss_bytes": null,
+        "orange_pi_peak_rss_bytes": null
+      },
+      "risks": [
+        "SDK/source archived, no future support",
+        "Python ABI and glibc compatibility must be checked on actual board",
+        "No board latency or thermal estimate inferred from notebook"
+      ]
+    },
+    {
+      "model": "PocketTTS multilingual6l",
+      "runtime": "pocket-tts4.0.1 + torch2.8.0 CPU",
+      "documentary_status": "PASS",
+      "board_execution_status": "NOT_TESTED",
+      "linux_arm64_wheel": {
+        "filename": "torch-2.8.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+        "bytes": 101906089,
+        "python": "CPython3.12",
+        "glibc_min": "2.28",
+        "source": "https://pypi.org/pypi/torch/2.8.0/json"
+      },
+      "backend": "PyTorch CPU; no CUDA index on A733",
+      "models_shared_between_languages": false,
+      "memory_estimate": {
+        "kind": "Float32 checkpoint-tensor payload lower bound only; excludes runtime overhead",
+        "single_language_bytes": 438008584,
+        "both_languages_bytes": 876017168,
+        "basis": "109,502,146 tensor scalars per language *4bytes runtime float32; checkpoint storage BF16 is about half that. Model parameters are measured separately by harness after loading.",
+        "notebook_peak_rss_bytes": null,
+        "orange_pi_peak_rss_bytes": null
+      },
+      "dynamic_int8": {
+        "documentary_status": "PASS",
+        "board_execution_status": "NOT_TESTED",
+        "backend": "torch.ao QNNPACK explicitly selected for platform.machine() arm64/aarch64 in official4.0.1 source",
+        "coverage": "FlowLM transformer attention+FFN; flow matching net and Mimi decoder remain float32",
+        "speed_memory_prediction": null,
+        "note": "x86 upstream speed/memory improvements cannot be transferred numerically to A733; no extra torchao install required for torch2.8 fallback.",
+        "source": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/quantization.py"
+      },
+      "risks": [
+        "Load only the requested language to avoid holding2models simultaneously",
+        "Published M4 timing is a different ARM machine and not an OrangePi measurement"
+      ]
+    },
+    {
+      "model": "PocketTTS Portuguese24l + English6l",
+      "documentary_status": "PASS",
+      "board_execution_status": "NOT_TESTED",
+      "runtime": "same PyTorch ARM64 route",
+      "memory_estimate": {
+        "kind": "Float32 checkpoint-tensor payload lower bound only; excludes all runtime overhead",
+        "portuguese_only_bytes": 1344273160,
+        "with_english_bytes": 1782281744,
+        "basis": "336,068,290Portuguese tensor scalars *4bytes; plus109,502,146English scalars *4bytes if resident together",
+        "notebook_peak_rss_bytes": null,
+        "orange_pi_peak_rss_bytes": null
+      },
+      "risk": "Larger payload than6-layer baseline. Feasibility and preferred variant cannot be decided from lower bound alone."
+    }
+  ],
+  "npu_row": {
+    "documentary_status": "UNSUPPORTED",
+    "scope": "The selected stock SDK+runtime adapters, not an assertion that the A733 hardware can never execute TTS.",
+    "hardware_present": "PASS",
+    "selected_software_backend": "Neither supertonic1.3.1 CPUExecutionProvider nor pocket-tts4.0.1 PyTorch CPU adapter integrates an AllwinnerA733 execution backend.",
+    "onnxruntime_official_provider_list": "No Allwinner/VIP provider listed. RockchipRKNPU, QualcommQNN and HuaweiCANN are different vendor backends and cannot be selected interchangeably.",
+    "conversion_status": "NOT_TESTED",
+    "required_before_claiming_support": [
+      "An official/vendor-compatible Allwinner runtime/compiler and driver stack on the board",
+      "Model graph/operator/shape/precision support verified per submodel",
+      "Conversion plus numerical/audio quality validation and separate timing",
+      "Measured CPU fallback behavior for unsupported operators"
+    ],
+    "tops_interpretation": "3TOPS is advertised device capability; it does not predict TTS latency, parameter capacity, native emotion support, or automatic acceleration.",
+    "citations": [
+      "https://orangepi.net/wp-content/uploads/2026/01/OrangePi_4_Pro_A733_User-Manual_v1.4.pdf",
+      "https://onnxruntime.ai/docs/execution-providers/",
+      "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/models/tts_model.py",
+      "https://pypi.org/project/supertonic/1.3.1/"
+    ]
+  },
+  "native_controls": {
+    "method": "One factor at a time; preserve exact text, voice, language, seed policy and all other defaults. No timing or quality results have been invented.",
+    "supertonic3": {
+      "synthesis_tests": {
+        "total_steps": [
+          4,
+          8,
+          16
+        ],
+        "silence_duration": [
+          0.15,
+          0.3,
+          0.6
+        ]
+      },
+      "steps_supported_range": [
+        1,
+        100
+      ],
+      "pause_note": "silence_duration is a native SDK inter-chunk gap, not an in-text sentence pause. A single-chunk20-word utterance has no gap and should show no pause-control effect. Use S10 multi-chunk corpus without changing max_chunk_length between cases.",
+      "emotion_interpretation": "These parameters alter sampling compute/gaps, not an emotion label.",
+      "source": "https://pypi.org/project/supertonic/1.3.1/"
+    },
+    "pocket": {
+      "synthesis_native_control_tests": [],
+      "startup_temperature_tests": [
+        0.4,
+        0.7,
+        1.0
+      ],
+      "temperature_configs": [
+        "pocket-temp-04.json",
+        "pocket-temp-07.json",
+        "pocket-temp-10.json"
+      ],
+      "startup_int8_config": "pocket-int8.json",
+      "temperature_evidence": "Official load_model(temp:float) documents sampling-temperature control; accepts these positive floats with no documented closed range. These are exploratory values, not official named quality presets or emotions. Default English temperature is0.3 in pinned config.",
+      "requires_separate_load": true,
+      "source": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/models/tts_model.py"
+    }
+  },
+  "sources": {
+    "orange_pi_manual": "https://orangepi.net/wp-content/uploads/2026/01/OrangePi_4_Pro_A733_User-Manual_v1.4.pdf",
+    "ort_python_platforms": "https://onnxruntime.ai/docs/get-started/with-python.html",
+    "ort_providers": "https://onnxruntime.ai/docs/execution-providers/",
+    "ort_pypi": "https://pypi.org/pypi/onnxruntime/1.32.0/json",
+    "torch_pypi": "https://pypi.org/pypi/torch/2.8.0/json",
+    "pocket_quantization": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/quantization.py",
+    "pocket_api": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/models/tts_model.py",
+    "pocket_readme": "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/README.md",
+    "super_sdk": "https://pypi.org/project/supertonic/1.3.1/",
+    "super_archive": "https://github.com/supertone-oss-archive/supertonic/blob/1e9799e964ea4c0dad7cde993b65c3c813a7b373/README.md",
+    "super_card": "https://huggingface.co/Supertone/supertonic-3",
+    "torch_arm_quant": "https://pytorch.org/blog/quantization-in-practice/"
+  }
+}

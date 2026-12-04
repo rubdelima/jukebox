@@ -1,0 +1,10 @@
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": -1, "generation_s": 1.5243829970022489}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 1.7291913119988749}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 1, "generation_s": 1.5140396549977595}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 2, "generation_s": 1.7475670240019099}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": -1, "generation_s": 1.5036990939988755}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 0, "generation_s": 1.4626630489983654}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 1, "generation_s": 1.287234878000163}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 2, "generation_s": 1.4576890440002899}
+RESULTS=/home/rublima/Jukebokx/benchmarks/tts/metrics/pocket-temp-04_cpu_t4_base_75e71858.jsonl

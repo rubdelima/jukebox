@@ -1,0 +1,522 @@
+{
+  "researched_at": "2026-12-03",
+  "research_method": "official upstream source/model cards and PyPI metadata; no inference performed by research agent",
+  "models": [
+    {
+      "id": "kitten-2-pico",
+      "state": "NOT_TESTED",
+      "implementation_state": "adapter_and_download_recipe_created",
+      "repository": "KittenML/kitten-tts-2-pico",
+      "revision": "a5632deac7d92f6178db814d933eba746a97f2dc",
+      "parameters": 7200000,
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "pt_br_status": "Portuguese supported; Brazilian regional accent not explicitly promised. Human accent verification required.",
+      "main_candidate": true,
+      "runtime": "kittenml==0.9.9 at source commit c9b069436628a030165135e2d2570c210e3c74aa; ONNX Runtime1.32.0 CPU",
+      "quantization": "official int4 quantization-aware-distilled weights; ~1% sensitive weights int8; float32 arithmetic",
+      "model_graph_bytes_pt_en": 7937260,
+      "additional_assets": "voice packs+English CMUdict3,418,388B+BART3,011,692B+spaCy12.8MB+config/vocab; do not report graph bytes as total RSS",
+      "voices": {
+        "en": "Otis (Rumbling blues musician, male)",
+        "pt": "Gustavo (Male1)"
+      },
+      "identity": "fixed per language across all supported cases; no age claim in card",
+      "native_conditions": [
+        "neutral"
+      ],
+      "unsupported_conditions": [
+        "calm",
+        "happy",
+        "excited",
+        "sad",
+        "angry",
+        "anxious",
+        "surprised",
+        "whisper",
+        "sleepy",
+        "sarcastic",
+        "serious"
+      ],
+      "native_events": [],
+      "unsupported_events": [
+        "laughter",
+        "intense_laughter",
+        "sigh",
+        "breath",
+        "hesitation",
+        "yawn",
+        "cough",
+        "whisper"
+      ],
+      "native_controls": [
+        "speed",
+        "voice",
+        "language"
+      ],
+      "streaming": "native generate_stream phoneme chunks <=350 phonemes; not incremental waveform frames",
+      "license": "Apache-2.0 (official model card header)",
+      "sources": [
+        "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+        "https://huggingface.co/KittenML/kitten-tts-2-pico/blob/a5632deac7d92f6178db814d933eba746a97f2dc/config.json",
+        "https://huggingface.co/KittenML/kitten-tts-2-pico/blob/a5632deac7d92f6178db814d933eba746a97f2dc/README.md"
+      ],
+      "arm_feasibility": {
+        "status": "NOT_TESTED",
+        "assessment": "Strong small-memory candidate. Official int4 ONNX CPU graphs; no vendor-specific GPU required. Portuguese and English graphs+voice packs and frontend must fit together. Notebook timing cannot predict Orange Pi speed.",
+        "evidence": [
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+          "https://pypi.org/pypi/onnxruntime/1.32.0/json"
+        ],
+        "caveats": [
+          "ORT1.32 cp312 manylinux_2_28_aarch64 wheel exists: target glibc>=2.28; Python3.12 required by our recipe.",
+          "English spaCy/BART frontend adds dependencies and RAM beyond tiny graph sizes.",
+          "Official README smartphone performance is vendor claim, not our measurement.",
+          "Weight int4 dequantizes to float32 arithmetic; tiny disk footprint is not measured RSS."
+        ]
+      },
+      "cuda_variant": {
+        "adapter": "benchmarks.tts.adapters.kitten_torch",
+        "backend": "officialPyTorch",
+        "precision": "FP32 weights and arithmetic, noautocast",
+        "options": {
+          "backend": "torch",
+          "quantization": "fp32"
+        },
+        "sample_rate": 24000,
+        "streaming_unit": "officialgenerate_streamphonemechunks",
+        "reason": "OfficialINT4ONNXruntimeCUDAloadcanPASSbutDequantizeLinearfailsatinference:Unsupportedquantizationtype. NoofficialfloatingONNXgraphsinconfig; chooseofficialFP32safetensors+TorchModelratherthanclaimINT4CUDA.",
+        "inference_status": "NOT_TESTED_BY_RESEARCH_AGENT",
+        "comparison_caveat": "CPUINT4ONNXvsCUDAFP32PyTorch differprecision/runtime, notpuredeviceablation.",
+        "sources": [
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/kittenml/kittentts2_tiny/torch_model.py"
+        ]
+      }
+    },
+    {
+      "id": "kitten-2-nano",
+      "state": "NOT_TESTED",
+      "implementation_state": "adapter_and_download_recipe_created",
+      "repository": "KittenML/kitten-tts-2-nano",
+      "revision": "0843ae614780b04e4260c91b601e374c4b81250d",
+      "parameters": 17000000,
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "pt_br_status": "Portuguese supported; Brazilian regional accent not explicitly promised. Human accent verification required.",
+      "main_candidate": true,
+      "runtime": "kittenml==0.9.9 at source commit c9b069436628a030165135e2d2570c210e3c74aa; ONNX Runtime1.32.0 CPU",
+      "quantization": "official int4 quantization-aware-distilled weights; ~1% sensitive weights int8; float32 arithmetic",
+      "model_graph_bytes_pt_en": 17664688,
+      "additional_assets": "voice packs+English CMUdict3,418,388B+BART3,011,692B+spaCy12.8MB+config/vocab; do not report graph bytes as total RSS",
+      "voices": {
+        "en": "Otis (Rumbling blues musician, male)",
+        "pt": "Gustavo (Male1)"
+      },
+      "identity": "fixed per language across all supported cases; no age claim in card",
+      "native_conditions": [
+        "neutral"
+      ],
+      "unsupported_conditions": [
+        "calm",
+        "happy",
+        "excited",
+        "sad",
+        "angry",
+        "anxious",
+        "surprised",
+        "whisper",
+        "sleepy",
+        "sarcastic",
+        "serious"
+      ],
+      "native_events": [],
+      "unsupported_events": [
+        "laughter",
+        "intense_laughter",
+        "sigh",
+        "breath",
+        "hesitation",
+        "yawn",
+        "cough",
+        "whisper"
+      ],
+      "native_controls": [
+        "speed",
+        "voice",
+        "language"
+      ],
+      "streaming": "native generate_stream phoneme chunks <=350 phonemes; not incremental waveform frames",
+      "license": "Apache-2.0 (official model card header)",
+      "sources": [
+        "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+        "https://huggingface.co/KittenML/kitten-tts-2-nano/blob/0843ae614780b04e4260c91b601e374c4b81250d/config.json",
+        "https://huggingface.co/KittenML/kitten-tts-2-nano/blob/0843ae614780b04e4260c91b601e374c4b81250d/README.md"
+      ],
+      "arm_feasibility": {
+        "status": "NOT_TESTED",
+        "assessment": "Strong small-memory candidate. Official int4 ONNX CPU graphs; no vendor-specific GPU required. Portuguese and English graphs+voice packs and frontend must fit together. Notebook timing cannot predict Orange Pi speed.",
+        "evidence": [
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+          "https://pypi.org/pypi/onnxruntime/1.32.0/json"
+        ],
+        "caveats": [
+          "ORT1.32 cp312 manylinux_2_28_aarch64 wheel exists: target glibc>=2.28; Python3.12 required by our recipe.",
+          "English spaCy/BART frontend adds dependencies and RAM beyond tiny graph sizes.",
+          "Official README smartphone performance is vendor claim, not our measurement.",
+          "Weight int4 dequantizes to float32 arithmetic; tiny disk footprint is not measured RSS."
+        ]
+      },
+      "cuda_variant": {
+        "adapter": "benchmarks.tts.adapters.kitten_torch",
+        "backend": "officialPyTorch",
+        "precision": "FP32 weights and arithmetic, noautocast",
+        "options": {
+          "backend": "torch",
+          "quantization": "fp32"
+        },
+        "sample_rate": 24000,
+        "streaming_unit": "officialgenerate_streamphonemechunks",
+        "reason": "OfficialINT4ONNXruntimeCUDAloadcanPASSbutDequantizeLinearfailsatinference:Unsupportedquantizationtype. NoofficialfloatingONNXgraphsinconfig; chooseofficialFP32safetensors+TorchModelratherthanclaimINT4CUDA.",
+        "inference_status": "NOT_TESTED_BY_RESEARCH_AGENT",
+        "comparison_caveat": "CPUINT4ONNXvsCUDAFP32PyTorch differprecision/runtime, notpuredeviceablation.",
+        "sources": [
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/kittenml/kittentts2_tiny/torch_model.py"
+        ]
+      }
+    },
+    {
+      "id": "kitten-2-mini",
+      "state": "NOT_TESTED",
+      "implementation_state": "adapter_and_download_recipe_created",
+      "repository": "KittenML/kitten-tts-2-mini",
+      "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
+      "parameters": 82000000,
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "pt_br_status": "Portuguese supported; Brazilian regional accent not explicitly promised. Human accent verification required.",
+      "main_candidate": true,
+      "runtime": "kittenml==0.9.9 at source commit c9b069436628a030165135e2d2570c210e3c74aa; ONNX Runtime1.32.0 CPU",
+      "quantization": "official int4 quantization-aware-distilled weights; ~1% sensitive weights int8; float32 arithmetic",
+      "model_graph_bytes_pt_en": 47468831,
+      "additional_assets": "voice packs+English CMUdict3,418,388B+BART3,011,692B+spaCy12.8MB+config/vocab; do not report graph bytes as total RSS",
+      "voices": {
+        "en": "Otis (Rumbling blues musician, male)",
+        "pt": "Rafael (Male1)"
+      },
+      "identity": "fixed per language across all supported cases; no age claim in card",
+      "native_conditions": [
+        "neutral"
+      ],
+      "unsupported_conditions": [
+        "calm",
+        "happy",
+        "excited",
+        "sad",
+        "angry",
+        "anxious",
+        "surprised",
+        "whisper",
+        "sleepy",
+        "sarcastic",
+        "serious"
+      ],
+      "native_events": [],
+      "unsupported_events": [
+        "laughter",
+        "intense_laughter",
+        "sigh",
+        "breath",
+        "hesitation",
+        "yawn",
+        "cough",
+        "whisper"
+      ],
+      "native_controls": [
+        "speed",
+        "voice",
+        "language"
+      ],
+      "streaming": "native generate_stream phoneme chunks <=350 phonemes; not incremental waveform frames",
+      "license": "Apache-2.0 (official model card header)",
+      "sources": [
+        "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+        "https://huggingface.co/KittenML/kitten-tts-2-mini/blob/8e89ae2a718ee4bb893c67d67657e520e6112faf/config.json",
+        "https://huggingface.co/KittenML/kitten-tts-2-mini/blob/8e89ae2a718ee4bb893c67d67657e520e6112faf/README.md"
+      ],
+      "arm_feasibility": {
+        "status": "NOT_TESTED",
+        "assessment": "Strong small-memory candidate. Official int4 ONNX CPU graphs; no vendor-specific GPU required. Portuguese and English graphs+voice packs and frontend must fit together. Notebook timing cannot predict Orange Pi speed.",
+        "evidence": [
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+          "https://pypi.org/pypi/onnxruntime/1.32.0/json"
+        ],
+        "caveats": [
+          "ORT1.32 cp312 manylinux_2_28_aarch64 wheel exists: target glibc>=2.28; Python3.12 required by our recipe.",
+          "English spaCy/BART frontend adds dependencies and RAM beyond tiny graph sizes.",
+          "Official README smartphone performance is vendor claim, not our measurement.",
+          "Weight int4 dequantizes to float32 arithmetic; tiny disk footprint is not measured RSS."
+        ]
+      },
+      "cuda_variant": {
+        "adapter": "benchmarks.tts.adapters.kitten_torch",
+        "backend": "officialPyTorch",
+        "precision": "FP32 weights and arithmetic, noautocast",
+        "options": {
+          "backend": "torch",
+          "quantization": "fp32"
+        },
+        "sample_rate": 24000,
+        "streaming_unit": "officialgenerate_streamphonemechunks",
+        "reason": "OfficialINT4ONNXruntimeCUDAloadcanPASSbutDequantizeLinearfailsatinference:Unsupportedquantizationtype. NoofficialfloatingONNXgraphsinconfig; chooseofficialFP32safetensors+TorchModelratherthanclaimINT4CUDA.",
+        "inference_status": "NOT_TESTED_BY_RESEARCH_AGENT",
+        "comparison_caveat": "CPUINT4ONNXvsCUDAFP32PyTorch differprecision/runtime, notpuredeviceablation.",
+        "sources": [
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/docs/kitten-tts-2-tiny.md",
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/kittenml/kittentts2_tiny/torch_model.py"
+        ]
+      }
+    },
+    {
+      "id": "kitten-2-ternary",
+      "state": "NOT_TESTED",
+      "implementation_state": "adapter, runtime dependencies and pinned assets ready; no inference by research agent",
+      "repository": "KittenML/kitten-tts-2",
+      "revision": "c93cb7c271baa51d9ae8204d5277988906f235a2",
+      "parameters": 1700000000,
+      "languages": [
+        "en",
+        "pt"
+      ],
+      "pt_br_status": "Portuguese voice present; regional accent not specified",
+      "main_candidate": true,
+      "runtime": "official kittenml CPU/PyTorch; official llama.cpp fork potentially faster but requires distinct benchmark",
+      "quantizations": {
+        "packed": "1.58bit ternary transformer body+bf16 embedding,954MB LM",
+        "emb4": "ternary transformer body+lossy4bit embedding,469MB LM",
+        "full": "bf16,3469MB LM"
+      },
+      "additional_decoder_bytes_approx": {
+        "default": 459000000,
+        "student_w4": 39000000
+      },
+      "size_conflict": "README headline492MB is not current card packed total. Card contains stale947MiB paragraph too; use actual pinned file manifest when downloaded.",
+      "native_emotion_tags": [
+        "angry",
+        "contemplative",
+        "excited",
+        "joyful",
+        "mundane",
+        "nervous",
+        "sad",
+        "stern",
+        "surprised",
+        "tender"
+      ],
+      "requested_condition_mapping": {
+        "neutral": null,
+        "happy": "[joyful]",
+        "excited": "[excited]",
+        "sad": "[sad]",
+        "angry": "[angry]",
+        "anxious": "[nervous]",
+        "surprised": "[surprised]",
+        "serious": "[stern]"
+      },
+      "mapping_note": "happy/joyful,anxious/nervous,serious/stern are semantic benchmark mappings; preserve exact tag and disclose mapping, not exact native labels.",
+      "unsupported_conditions": [
+        "calm",
+        "whisper",
+        "sleepy",
+        "sarcastic"
+      ],
+      "native_event_tags": [
+        "gasp",
+        "giggle",
+        "growl",
+        "gulp",
+        "laugh",
+        "pause",
+        "scoff",
+        "sigh",
+        "sob",
+        "um"
+      ],
+      "expression_status": "beta; delivery steering varies by voice and sentence; not guarantee of audible emotion/event",
+      "non_english_control": "normalize=False required by card for non-English",
+      "license": "Stellon Labs Community License; separate commercial terms above$1M annual revenue or cumulative funding; code Apache2.0",
+      "sources": [
+        "https://huggingface.co/KittenML/kitten-tts-2/blob/c93cb7c271baa51d9ae8204d5277988906f235a2/README.md",
+        "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/README.md"
+      ],
+      "auxiliary_codec": {
+        "repo": "ResembleAI/chatterbox-turbo",
+        "revision": "749d1c1a46eb10492095d68fbcf55691ccf137cd",
+        "file": "s3gen_meanflow.safetensors",
+        "bytes": 1064875036,
+        "note": "still downloaded even with student_w4; card headline omits auxiliary file"
+      },
+      "selected_variant": {
+        "lm": "emb4",
+        "decoder": "student_w4",
+        "lm_bytes": 492114403,
+        "student_decoder_bytes": 38817934,
+        "voices": {
+          "en": "Bruno",
+          "pt": "PortugueseGrandpaFarm"
+        }
+      },
+      "arm_feasibility": {
+        "status": "NOT_TESTED",
+        "assessment": "Python reference runtime unpacks1.7B LM into bf16 (~3.4GB raw LM alone), leaving little room for codec, torch, OS on4GB board; high OOM risk. Official C++ fork maintains compact GGUF storage and is a separate future investigation.",
+        "evidence": [
+          "https://github.com/KittenML/KittenTTS/blob/c9b069436628a030165135e2d2570c210e3c74aa/kittenml/kittentts2/model.py",
+          "https://github.com/KittenML/kitten-tts-2-cpp"
+        ],
+        "caveats": [
+          "No claim of verified Orange Pi support/performance.",
+          "Official C++ requires C++20,CMake,CPU LibTorch and fork-specificTQ2_1; stock llama.cpp cannot load this format.",
+          "C++ is batch CLI, not Python streaming; needs own adapter+resident load timing."
+        ]
+      }
+    },
+    {
+      "id": "kokoro-82m-int8",
+      "state": "NOT_TESTED",
+      "implementation_state": "adapter_and_download_recipe_created",
+      "parameters": 82000000,
+      "main_candidate": true,
+      "repository": "hexgrad/Kokoro-82M",
+      "conversion": "thewh1teagle/kokoro-onnx model-files-v1.1 release, kokoro-v1.0.int8.onnx",
+      "graph_bytes": 114119327,
+      "voice_pack_bytes": 28214398,
+      "runtime": "kokoro-onnx==0.6.1, ONNX Runtime1.32.0 CPU",
+      "languages": [
+        "en-US",
+        "pt-BR"
+      ],
+      "voices": {
+        "en": "am_michael",
+        "pt": "pm_alex"
+      },
+      "voice_gender": "official male voice prefix/male table; adult age not specified",
+      "native_conditions": [
+        "neutral"
+      ],
+      "unsupported_conditions": [
+        "calm",
+        "happy",
+        "excited",
+        "sad",
+        "angry",
+        "anxious",
+        "surprised",
+        "whisper",
+        "sleepy",
+        "sarcastic",
+        "serious"
+      ],
+      "native_events": [],
+      "native_controls": [
+        "speed",
+        "voice",
+        "language"
+      ],
+      "streaming": "adapter returns whole utterance; first_audio_s=null; no fabricated streaming",
+      "normalization": "trim=False; no external effects/normalization",
+      "license": "original weights Apache2.0; kokoro-onnx runtime MIT",
+      "sources": [
+        "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md",
+        "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1",
+        "https://github.com/thewh1teagle/kokoro-onnx/blob/3596b26764286a7de9d90c363e988d50578918e5/src/kokoro_onnx/__init__.py"
+      ],
+      "arm_feasibility": {
+        "status": "NOT_TESTED",
+        "assessment": "ONNX CPU implementation and aarch64 runtime wheels make ARM deployment plausible. No Orange Pi execution or speed extrapolation performed.",
+        "evidence": [
+          "https://pypi.org/pypi/onnxruntime/1.32.0/json"
+        ],
+        "caveats": [
+          "UseLinuxaarch64/Python3.12; verify glibc floor and exact wheels on device.",
+          "Total RAM/CPU load must be measured with frontend+voices+OS, not inferred from model files."
+        ]
+      }
+    },
+    {
+      "id": "piper-medium",
+      "state": "NOT_TESTED",
+      "implementation_state": "adapter_and_download_recipe_created",
+      "main_candidate": true,
+      "role": "CPU efficiency reference; two separate monolingual models",
+      "repository": "rhasspy/piper-voices",
+      "revision": "9642c3d66c983be64ac78d7c95eaa30aee17f638",
+      "runtime": "piper-tts==1.9.0, ONNX Runtime1.32.0 CPU",
+      "quantization": "official medium ONNX models, no new quantization applied",
+      "parameters": null,
+      "languages": [
+        "en-US",
+        "pt-BR"
+      ],
+      "voices": {
+        "en": "en_US-ryan-medium",
+        "pt": "pt_BR-jeff-medium"
+      },
+      "voice_demographics": "speaker identities fixed; official cards do not explicitly state adult male for both. Listen before accepting demographic match.",
+      "sample_rate": 22050,
+      "native_conditions": [
+        "neutral"
+      ],
+      "unsupported_conditions": [
+        "calm",
+        "happy",
+        "excited",
+        "sad",
+        "angry",
+        "anxious",
+        "surprised",
+        "whisper",
+        "sleepy",
+        "sarcastic",
+        "serious"
+      ],
+      "native_events": [],
+      "native_controls": [
+        "length_scale",
+        "noise_scale",
+        "noise_w_scale",
+        "speaker_id"
+      ],
+      "streaming": "native sentence AudioChunk generator, not sub-sentence decoder frame streaming",
+      "normalization": "normalize_audio=False preserves raw model waveform; speed1 defaults",
+      "licenses": {
+        "runtime": "GPL3.0-or-later",
+        "pt_BR-jeff-medium": "datasetCC0 per MODEL_CARD; verify distribution terms",
+        "en_US-ryan-medium": "datasetCC-BY-NC-SA4.0 per MODEL_CARD; noncommercial limitation"
+      },
+      "sources": [
+        "https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md",
+        "https://huggingface.co/rhasspy/piper-voices/blob/9642c3d66c983be64ac78d7c95eaa30aee17f638/pt/pt_BR/jeff/medium/MODEL_CARD",
+        "https://huggingface.co/rhasspy/piper-voices/blob/9642c3d66c983be64ac78d7c95eaa30aee17f638/en/en_US/ryan/medium/MODEL_CARD"
+      ],
+      "arm_feasibility": {
+        "status": "NOT_TESTED",
+        "assessment": "ONNX CPU implementation and aarch64 runtime wheels make ARM deployment plausible. No Orange Pi execution or speed extrapolation performed.",
+        "evidence": [
+          "https://pypi.org/pypi/onnxruntime/1.32.0/json",
+          "https://pypi.org/pypi/piper-tts/1.9.0/json"
+        ],
+        "caveats": [
+          "UseLinuxaarch64/Python3.12; verify glibc floor and exact wheels on device.",
+          "Total RAM/CPU load must be measured with frontend+voices+OS, not inferred from model files."
+        ]
+      }
+    }
+  ]
+}

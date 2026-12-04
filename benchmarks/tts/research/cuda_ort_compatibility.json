@@ -1,0 +1,31 @@
+{
+  "status": "DEPENDENCIES_VERIFIED_INFERENCE_NOT_TESTED",
+  "environment": "benchmarks/tts/envs/small-cuda",
+  "onnxruntime_gpu": "1.26.0",
+  "torch": "2.8.0+cu128",
+  "reason": "Official ORT matrix: PyPI>=1.27GPU defaultsCUDA13;1.21\u20131.26GPU useCUDA12.8/cuDNN9, matchingTorchcu128.",
+  "source": "https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html#requirements",
+  "observed_dynamic_dependencies": [
+    "libcublasLt.so.12",
+    "libcublas.so.12",
+    "libcudart.so.12",
+    "libcufft.so.11",
+    "libcudnn.so.9",
+    "libcurand.so.10"
+  ],
+  "validation": [
+    "readelfDT_NEEDED confirmsCUDA12SONAMEs",
+    "ort.preload_dlls(directory=\"\") completedwithoutmissingDLLs",
+    "CUDAExecutionProvider inavailableproviderinventory",
+    "CPUonnxruntime distributionabsent inCUDAenv",
+    "noORTsession/model/inference executedbyresearchagent"
+  ],
+  "onnx_graph_headers": {
+    "kitten-2-pico": "IR8/opset21",
+    "kitten-2-mini": "IR8/opset21",
+    "kokoro-82m-int8": "IR8/opset17 +com.microsoft1",
+    "piper-medium": "IR8/opset15"
+  },
+  "cpu_environment": "unchanged ONNXRuntime1.32.0",
+  "execution_proof_requirement": "ActualCUDAcomputekernelprofile requiredbyadapters; providerinventoryalone isnot successfulinference evidence."
+}

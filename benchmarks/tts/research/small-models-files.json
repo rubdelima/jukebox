@@ -1,0 +1,227 @@
+[
+  {
+    "path": "kitten-2-mini/config.json",
+    "bytes": 18475,
+    "sha256": "fb960637bf495a6cd363044ca4fb5d358cb7eba7fb3eb233c1914455f64e72fa"
+  },
+  {
+    "path": "kitten-2-mini/g2p/cmu_misaki_us.json",
+    "bytes": 3418388,
+    "sha256": "ae564e1a76df3501058a5ec99d135d016759c9475042fb6c3811374daee1ef04"
+  },
+  {
+    "path": "kitten-2-mini/g2p/g2p_bart_en_us/README.md",
+    "bytes": 31,
+    "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+  },
+  {
+    "path": "kitten-2-mini/g2p/g2p_bart_en_us/config.json",
+    "bytes": 1257,
+    "sha256": "8deb3537fb29c63cd9f20d75515ae06e4c92f1b6db0703a2d45bca95b33a53a4"
+  },
+  {
+    "path": "kitten-2-mini/g2p/g2p_bart_en_us/generation_config.json",
+    "bytes": 191,
+    "sha256": "79a11240b01c6d34cab0b122b63a2b2dd5938c4d37d1530e14144d27e8ba6272"
+  },
+  {
+    "path": "kitten-2-mini/g2p/g2p_bart_en_us/model.safetensors",
+    "bytes": 3011692,
+    "sha256": "dc4a02e62d4fcb4bb4097ecf00db89b8e1a12a549a52ab6adfbba220b80a55c5"
+  },
+  {
+    "path": "kitten-2-mini/kitten_tts_2_mini_int4.onnx",
+    "bytes": 47468831,
+    "sha256": "1b81e037d2381934d1c3d13dd63b5cbf7243cf78273d4135b5aa7288ff93d2a8"
+  },
+  {
+    "path": "kitten-2-mini/vocab.json",
+    "bytes": 1324,
+    "sha256": "b007200ac2a7973ac25c509f8346815076b9d9f33758cb0bfe4de99e2f58f851"
+  },
+  {
+    "path": "kitten-2-mini/voices_en.npz",
+    "bytes": 5747328,
+    "sha256": "5c18573d075f53f6f218c2056dfc84ad10e976e81e23d55e5a7a6adc6e9135a4"
+  },
+  {
+    "path": "kitten-2-mini/voices_pt.npz",
+    "bytes": 6792306,
+    "sha256": "83dc34bca3e2c454548d8d63cda7830aa22748cc1a0643fa5bdac445fe8f4f57"
+  },
+  {
+    "path": "kitten-2-nano/config.json",
+    "bytes": 21108,
+    "sha256": "165db76ea801f743b41ab922bdb50d0fcd40ea2b03db1dd0c9c3ce240cf73db7"
+  },
+  {
+    "path": "kitten-2-nano/g2p/cmu_misaki_us.json",
+    "bytes": 3418388,
+    "sha256": "ae564e1a76df3501058a5ec99d135d016759c9475042fb6c3811374daee1ef04"
+  },
+  {
+    "path": "kitten-2-nano/g2p/g2p_bart_en_us/README.md",
+    "bytes": 31,
+    "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+  },
+  {
+    "path": "kitten-2-nano/g2p/g2p_bart_en_us/config.json",
+    "bytes": 1257,
+    "sha256": "8deb3537fb29c63cd9f20d75515ae06e4c92f1b6db0703a2d45bca95b33a53a4"
+  },
+  {
+    "path": "kitten-2-nano/g2p/g2p_bart_en_us/generation_config.json",
+    "bytes": 191,
+    "sha256": "79a11240b01c6d34cab0b122b63a2b2dd5938c4d37d1530e14144d27e8ba6272"
+  },
+  {
+    "path": "kitten-2-nano/g2p/g2p_bart_en_us/model.safetensors",
+    "bytes": 3011692,
+    "sha256": "dc4a02e62d4fcb4bb4097ecf00db89b8e1a12a549a52ab6adfbba220b80a55c5"
+  },
+  {
+    "path": "kitten-2-nano/kitten_tts_2_nano_en_int4.onnx",
+    "bytes": 8832023,
+    "sha256": "f6a5c905c0cdc079c224dd569e934dd7aa1a3fd10b045624b34d3128779c21c2"
+  },
+  {
+    "path": "kitten-2-nano/kitten_tts_2_nano_pt_int4.onnx",
+    "bytes": 8832665,
+    "sha256": "5597ba35140af6742793b05be460818bf88782bb6590ed22e7c944b92017436b"
+  },
+  {
+    "path": "kitten-2-nano/vocab.json",
+    "bytes": 1313,
+    "sha256": "f96ba7baac25095152c28d9d23bca33685cd7411aad802f9fb1c9a3d2b06d046"
+  },
+  {
+    "path": "kitten-2-nano/voices_en.npz",
+    "bytes": 5224846,
+    "sha256": "8dd673489b0130f23dd32d8c8b7cd49cf454cad029eaa6f0cd8c0f386c374e3e"
+  },
+  {
+    "path": "kitten-2-nano/voices_pt.npz",
+    "bytes": 2089960,
+    "sha256": "080d85a7f4d3b3ab5deb83bd7f4ba3278ef040a0be86b743ca80ad4a9e277807"
+  },
+  {
+    "path": "kitten-2-pico/config.json",
+    "bytes": 20304,
+    "sha256": "1600abd72549d49eca909e12778e3562a7999f2aa90686072952f48a427a63b2"
+  },
+  {
+    "path": "kitten-2-pico/g2p/cmu_misaki_us.json",
+    "bytes": 3418388,
+    "sha256": "ae564e1a76df3501058a5ec99d135d016759c9475042fb6c3811374daee1ef04"
+  },
+  {
+    "path": "kitten-2-pico/g2p/g2p_bart_en_us/README.md",
+    "bytes": 31,
+    "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+  },
+  {
+    "path": "kitten-2-pico/g2p/g2p_bart_en_us/config.json",
+    "bytes": 1257,
+    "sha256": "8deb3537fb29c63cd9f20d75515ae06e4c92f1b6db0703a2d45bca95b33a53a4"
+  },
+  {
+    "path": "kitten-2-pico/g2p/g2p_bart_en_us/generation_config.json",
+    "bytes": 191,
+    "sha256": "79a11240b01c6d34cab0b122b63a2b2dd5938c4d37d1530e14144d27e8ba6272"
+  },
+  {
+    "path": "kitten-2-pico/g2p/g2p_bart_en_us/model.safetensors",
+    "bytes": 3011692,
+    "sha256": "dc4a02e62d4fcb4bb4097ecf00db89b8e1a12a549a52ab6adfbba220b80a55c5"
+  },
+  {
+    "path": "kitten-2-pico/kitten_tts_2_pico_en_int4.onnx",
+    "bytes": 3969655,
+    "sha256": "9751511ba5d5311dd8557967af92bf437f57dfe490bf8a2c135d8f85359b4f58"
+  },
+  {
+    "path": "kitten-2-pico/kitten_tts_2_pico_pt_int4.onnx",
+    "bytes": 3967605,
+    "sha256": "855485098ed1e5151109b6683358c2a1071308d57e98697a1415ba93a17eed2c"
+  },
+  {
+    "path": "kitten-2-pico/vocab.json",
+    "bytes": 1313,
+    "sha256": "f96ba7baac25095152c28d9d23bca33685cd7411aad802f9fb1c9a3d2b06d046"
+  },
+  {
+    "path": "kitten-2-pico/voices_en.npz",
+    "bytes": 2089952,
+    "sha256": "48496124eef320b70ccf741d871e401889597d5e14e15e6b2116bdc6100f1a0c"
+  },
+  {
+    "path": "kitten-2-pico/voices_pt.npz",
+    "bytes": 2089960,
+    "sha256": "8fcc5244c6e9a6ba48e7c80bf2de490203b75729f2e905abaabce95d74f36ad7"
+  },
+  {
+    "path": "kokoro-82m-int8/kokoro-v1.0.int8.onnx",
+    "bytes": 114119327,
+    "sha256": "ae315a79b623f244700e4afb9246c46a26066782e049ba174bf3ba433970ee9c"
+  },
+  {
+    "path": "kokoro-82m-int8/voices-v1.0.bin",
+    "bytes": 28214398,
+    "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  {
+    "path": "piper-medium/en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "33b53106e049f68a51f014e4fa10bf5a04e0f7d6668692dc05228cc4554c1d71"
+  },
+  {
+    "path": "piper-medium/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json",
+    "bytes": 6382,
+    "sha256": "d29061675e660113d51f81650e922134d94cab750271f9ce2bcb05121f925a60"
+  },
+  {
+    "path": "piper-medium/en_US-ryan-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "33b53106e049f68a51f014e4fa10bf5a04e0f7d6668692dc05228cc4554c1d71"
+  },
+  {
+    "path": "piper-medium/en_US-ryan-medium.onnx.json",
+    "bytes": 6382,
+    "sha256": "d29061675e660113d51f81650e922134d94cab750271f9ce2bcb05121f925a60"
+  },
+  {
+    "path": "piper-medium/pt/pt_BR/jeff/medium/pt_BR-jeff-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "82ddcdb01a0342f078bd89ce2815eda27185818d15e15f06fb9a72ac3bce94e1"
+  },
+  {
+    "path": "piper-medium/pt/pt_BR/jeff/medium/pt_BR-jeff-medium.onnx.json",
+    "bytes": 6256,
+    "sha256": "8dc6e33760a02bc217ae83f8a8ede973c08b0e46c240f48f7f9fb9f0dbe45e0b"
+  },
+  {
+    "path": "piper-medium/pt_BR-jeff-medium.onnx",
+    "bytes": 63221984,
+    "sha256": "82ddcdb01a0342f078bd89ce2815eda27185818d15e15f06fb9a72ac3bce94e1"
+  },
+  {
+    "path": "piper-medium/pt_BR-jeff-medium.onnx.json",
+    "bytes": 6256,
+    "sha256": "8dc6e33760a02bc217ae83f8a8ede973c08b0e46c240f48f7f9fb9f0dbe45e0b"
+  },
+  {
+    "path": "supertonic3/onnx/duration_predictor.onnx",
+    "bytes": 3700147,
+    "sha256": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+  },
+  {
+    "path": "supertonic3/onnx/text_encoder.onnx",
+    "bytes": 36416150,
+    "sha256": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+  },
+  {
+    "path": "supertonic3/onnx/vector_estimator.onnx.part",
+    "bytes": 109051904,
+    "sha256": "e083e88d37132e5b1706b25bce9768f5527a6ba640ab005e048ce938b4919b44"
+  }
+]

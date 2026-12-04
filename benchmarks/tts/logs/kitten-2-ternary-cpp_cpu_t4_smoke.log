@@ -1,0 +1,4 @@
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 11.397946872999455}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 0, "generation_s": 9.993682700001955}
+RESULTS=/home/rublima/Jukebokx/benchmarks/tts/metrics/kitten-2-ternary-cpp_cpu_t4_smoke_7d17ec0e.jsonl

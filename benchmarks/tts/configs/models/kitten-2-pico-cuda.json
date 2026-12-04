@@ -1,0 +1,11 @@
+{
+  "id": "kitten-2-pico",
+  "adapter": "benchmarks.tts.adapters.kitten_torch",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/kitten-2-pico",
+  "options": {
+    "quantization": "fp32",
+    "backend": "torch"
+  },
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/small-cuda/bin/python",
+  "device": "cuda:0"
+}

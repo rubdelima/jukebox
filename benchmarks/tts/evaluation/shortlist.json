@@ -1,0 +1,226 @@
+{
+  "samples": [
+    {
+      "label": "Supertonic 3",
+      "id": "f99f2337cb7903e03a6c",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 9.47374149659864,
+      "model": "supertonic3",
+      "audio": "audio/supertonic3/pt-br/supertonic3_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "supertonic3_cpu_t4_smoke_cae1f241.jsonl",
+      "metrics": {
+        "generation_s": 1.7335990779974964,
+        "measurements": 1,
+        "warm": false,
+        "process_peak_rss_bytes": 548179968,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 398652950,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "Pocket TTS",
+      "id": "78d817ddaf21963b5918",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 7.52,
+      "model": "pocket",
+      "audio": "audio/pocket/pt-br/pocket_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "pocket_cpu_t4_smoke_145bcdd9.jsonl",
+      "metrics": {
+        "generation_s": 1.6192322300012165,
+        "measurements": 1,
+        "warm": false,
+        "process_peak_rss_bytes": 1444978688,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 450989578,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "Kitten TTS 2 Pico",
+      "id": "8b001ebbda7c49239109",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 7.95,
+      "model": "kitten-2-pico",
+      "audio": "audio/kitten-2-pico/pt-br/kitten-2-pico_pt-br_BASE_E00_cpu-t4-timing-r0-19c18707.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "kitten-2-pico_cpu_t4_timing_19c18707.jsonl",
+      "metrics": {
+        "generation_s": 0.19762861799972598,
+        "measurements": 3,
+        "warm": true,
+        "process_peak_rss_bytes": 778870784,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 7937260,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "Kitten TTS 2 Nano",
+      "id": "c5f8be5aa0acf0d00548",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 8.725,
+      "model": "kitten-2-nano",
+      "audio": "audio/kitten-2-nano/pt-br/kitten-2-nano_pt-br_BASE_E00_cpu-t4-timing-r0-b3f49bc4.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "kitten-2-nano_cpu_t4_timing_b3f49bc4.jsonl",
+      "metrics": {
+        "generation_s": 0.3836455829987244,
+        "measurements": 3,
+        "warm": true,
+        "process_peak_rss_bytes": 865267712,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 17664688,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "Kitten TTS 2 Mini",
+      "id": "04121aa5902431083e60",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 7.75,
+      "model": "kitten-2-mini",
+      "audio": "audio/kitten-2-mini/pt-br/kitten-2-mini_pt-br_BASE_E00_cpu-t4-timing-r0-20f85659.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "kitten-2-mini_cpu_t4_timing_20f85659.jsonl",
+      "metrics": {
+        "generation_s": 1.92533245300001,
+        "measurements": 3,
+        "warm": true,
+        "process_peak_rss_bytes": 1132732416,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 47468831,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "Kitten TTS 2 Ternary",
+      "id": "498a630838cb8c1bac61",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 10.64,
+      "model": "kitten-2-ternary-cpp",
+      "audio": "audio/kitten-2-ternary-cpp/pt-br/kitten-2-ternary-cpp_pt-br_BASE_E00_cpu-t4-timing-r0-e4843afb.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "kitten-2-ternary-cpp_cpu_t4_timing_e4843afb.jsonl",
+      "metrics": {
+        "generation_s": 11.021311964999768,
+        "measurements": 3,
+        "warm": true,
+        "process_peak_rss_bytes": 2106863616,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 1382500433,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "Kokoro 82M",
+      "id": "959babdcfa8d008e7b9f",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 7.524958333333333,
+      "model": "kokoro",
+      "audio": "audio/kokoro/pt-br/kokoro_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "kokoro_cpu_t4_smoke_3bf37041.jsonl",
+      "metrics": {
+        "generation_s": 3.5218808650024584,
+        "measurements": 1,
+        "warm": false,
+        "process_peak_rss_bytes": 431685632,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 114119327,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "Chatterbox Multilingual V3",
+      "id": "42f219e8c0b42e4daa21",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 7.56,
+      "model": "chatterbox-v3",
+      "audio": "audio/chatterbox-v3/pt-br/chatterbox-v3_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "chatterbox-v3_cpu_t4_smoke_e6c9789d.jsonl",
+      "metrics": {
+        "generation_s": 36.04187963699951,
+        "measurements": 1,
+        "warm": false,
+        "process_peak_rss_bytes": 7058518016,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 3208951924,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    },
+    {
+      "label": "OmniVoice",
+      "id": "81ede07d1fe2b90d2014",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 8.72,
+      "model": "omnivoice-cuda",
+      "audio": "audio/omnivoice-cuda/pt-br/omnivoice-cuda_pt-br_BASE_E00_cuda-0-t4-smoke-r0-29d539c7.wav",
+      "device": "cuda:0",
+      "threads": 4,
+      "source_log": "omnivoice-cuda_cuda-0_t4_smoke_29d539c7.jsonl",
+      "metrics": {
+        "generation_s": 4.9868391750023875,
+        "measurements": 1,
+        "warm": false,
+        "process_peak_rss_bytes": 3646525440,
+        "peak_vram_bytes": 5026873344,
+        "weights_bytes": 3256009740,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cuda:0"
+      }
+    },
+    {
+      "label": "Piper",
+      "id": "100ef677a2a4e46e8a6f",
+      "text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "duration_s": 7.964444444444444,
+      "model": "piper",
+      "audio": "audio/piper/pt-br/piper_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "device": "cpu",
+      "threads": 4,
+      "source_log": "piper_cpu_t4_smoke_a6238735.jsonl",
+      "metrics": {
+        "generation_s": 0.1969790390030539,
+        "measurements": 1,
+        "warm": false,
+        "process_peak_rss_bytes": 507404288,
+        "peak_vram_bytes": 0,
+        "weights_bytes": 126443968,
+        "weights_scope": "selected assets where available, otherwise main neural graph; excludes Python/environment and caches",
+        "memory_scope": "maximum observed over entire source process, including model load and all requests",
+        "device": "cpu"
+      }
+    }
+  ],
+  "total_duration_s": 83.82814427437641,
+  "scope": "Initial voice preference only. One original Portuguese sample per model. No automated quality ranking."
+}

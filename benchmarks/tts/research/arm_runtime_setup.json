@@ -1,0 +1,29 @@
+{
+  "scope": "Portable ARM64 CPU setup only; no local/remote installs, remote access or inference performed by implementation task.",
+  "python": "CPython3.12",
+  "glibc_min": "2.28",
+  "torch": {
+    "version": "2.8.0",
+    "index": "https://download.pytorch.org/whl/cpu",
+    "verified_artifact": "torch-2.8.0+cpu-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "index_source": "https://download.pytorch.org/whl/cpu/torch/",
+    "sha256_from_index": "610f600c102386e581327d5efc18c0d6edecb9820b4140d26163354a99cd800d"
+  },
+  "onnxruntime": {
+    "version": "1.32.0",
+    "verified_artifact": "onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_aarch64.whl",
+    "metadata_source": "https://pypi.org/pypi/onnxruntime/1.32.0/json"
+  },
+  "dependency_strategy": "Pin model package/runtime/numpy/soundfile/monitor directly; allow official package minimum dependencies to resolve target-native wheels. Do not reuse x86 freeze (+cpu/+cu128 platform pins). CPU Torch is installed explicitly before Pocket dependency resolution.",
+  "files": [
+    "scripts/setup_arm_small.sh",
+    "scripts/setup_arm_small.py",
+    "configs/arm-supertonic3-requirements.txt",
+    "configs/arm-pocket-requirements.txt",
+    "configs/arm-supertonic-pocket-assets.json"
+  ],
+  "weights": "Transfer existing pinned notebook assets; helper verifies sizes/SHA256. No HuggingFace request or model download implemented.",
+  "generated_configs": "Host-specific absolute paths generated from current project root and --model-dir; none of notebook absolute paths reused.",
+  "pocket_language": "pt only, Portuguese6l + Rafael precomputed state. See reference_provenance_audit.json for provenance limits.",
+  "validation": "bash -n; three fake-only path/localization/asset validation tests passed. No runtime installation or inference required."
+}

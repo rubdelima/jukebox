@@ -1,0 +1,6 @@
+/home/rublima/Jukebokx/benchmarks/tts/envs/small-cuda/lib/python3.12/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
+  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 15.793587097999989}
+{"status": "PASS", "language": "en", "scenario_id": "BASE", "repeat": 0, "generation_s": 6.007940391999}
+RESULTS=/home/rublima/Jukebokx/benchmarks/tts/metrics/kitten-2-ternary_cuda-0_t4_smoke_f5d1187c.jsonl

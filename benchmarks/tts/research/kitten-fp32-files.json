@@ -1,0 +1,37 @@
+[
+  {
+    "path": "models/kitten-2-pico/kitten_tts_2_pico_en.safetensors",
+    "bytes": 29000600,
+    "sha256": "b3bf0e1381ad0642fc294ccdd8de13009452695571b648b3d30d265a6bcfd5d5",
+    "revision": "a5632deac7d92f6178db814d933eba746a97f2dc",
+    "precision": "officialPyTorchfloat32"
+  },
+  {
+    "path": "models/kitten-2-pico/kitten_tts_2_pico_pt.safetensors",
+    "bytes": 29000600,
+    "sha256": "d9169249be86ed76474acfc6271faab70de628916138cc5954232c804b753bfe",
+    "revision": "a5632deac7d92f6178db814d933eba746a97f2dc",
+    "precision": "officialPyTorchfloat32"
+  },
+  {
+    "path": "models/kitten-2-nano/kitten_tts_2_nano_en.safetensors",
+    "bytes": 67859256,
+    "sha256": "fbc62944a26767ac019fddd5cd1eda54005c6c5c1ab6e6cd7ece61b567d8c0a7",
+    "revision": "0843ae614780b04e4260c91b601e374c4b81250d",
+    "precision": "officialPyTorchfloat32"
+  },
+  {
+    "path": "models/kitten-2-nano/kitten_tts_2_nano_pt.safetensors",
+    "bytes": 67859256,
+    "sha256": "21e114b0788d9c4b8640e0f3c1b32f39315c98d2a94247ae5b131750891c8e4c",
+    "revision": "0843ae614780b04e4260c91b601e374c4b81250d",
+    "precision": "officialPyTorchfloat32"
+  },
+  {
+    "path": "models/kitten-2-mini/kitten_tts_2_mini.safetensors",
+    "bytes": 327115192,
+    "sha256": "b4cbca44add074c66bf0d36e335c55d0a213cd3e69200856617d0d7ed8e1e23e",
+    "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf",
+    "precision": "officialPyTorchfloat32"
+  }
+]

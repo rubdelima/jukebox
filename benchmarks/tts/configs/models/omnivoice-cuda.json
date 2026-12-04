@@ -1,0 +1,35 @@
+{
+  "python": "/home/rublima/Jukebokx/.venv/bin/python",
+  "adapter": "benchmarks.tts.adapters.omnivoice",
+  "model_dir": "/home/rublima/.cache/huggingface/hub/models--k2-fsa--OmniVoice/snapshots/3fc979d1cd72492cd679c5ac2611e0d7ac047ba1",
+  "options": {
+    "reference_audio": "/home/rublima/Jukebokx/benchmarks/tts/references/supertonic3_m1_pt_br.wav",
+    "reference_provenance": {
+      "type": "locally_generated_synthetic_voice",
+      "model": "Supertone/supertonic-3",
+      "voice": "M1",
+      "license": {
+        "code": "MIT",
+        "weights": "OpenRAIL-M",
+        "source": "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/README.md"
+      },
+      "reference_sha256": "1f0714b721c1573b1e75a1a9be475f050a0295b706df86a779e0eb8068dce834",
+      "transcript": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+      "source_file": "/home/rublima/Jukebokx/benchmarks/tts/references/supertonic3_m1_pt_br.wav",
+      "authorization": "Generated locally for this user benchmark; no third-party human cloning",
+      "male_identity": "official male M1 label; human listening not performed",
+      "original_file": "/home/rublima/Jukebokx/benchmarks/tts/audio/supertonic3/pt-br/supertonic3_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+      "source_revision": "3cadd1ee6394adea1bd021217a0e650ede09a323"
+    },
+    "reference_text": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+    "dtype": "auto",
+    "quantization": "none",
+    "seed": 42,
+    "num_step": 32,
+    "denoise": false,
+    "postprocess_output": false,
+    "preprocess_prompt": true
+  },
+  "id": "omnivoice-cuda",
+  "device": "cuda"
+}

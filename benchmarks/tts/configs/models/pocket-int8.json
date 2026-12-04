@@ -1,0 +1,9 @@
+{
+  "id": "pocket-int8",
+  "adapter": "benchmarks.tts.adapters.pocket",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/pocket",
+  "options": {
+    "quantization": "int8"
+  },
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/pocket/bin/python"
+}

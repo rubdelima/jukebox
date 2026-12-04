@@ -1,0 +1,79 @@
+{
+  "status": "NOT_TESTED",
+  "repository": "https://github.com/KittenML/kitten-tts-2-cpp",
+  "source_revision": "2b9912e72245f5597c664d2be44a6e7ba0a3f293",
+  "normalizer_submodule_revision": "1988d61ca82d51ad11cb4a541ac61e1f46677eb4",
+  "model_revision": "c93cb7c271baa51d9ae8204d5277988906f235a2",
+  "weights": {
+    "cpp/model-tq2_1.gguf": 1029076832,
+    "cpp/student_w4/decoder.pt": 312339253,
+    "cpp/student_w4/voices.json": 41084348
+  },
+  "asset_total_bytes": 1382500433,
+  "voice_presence_verified": [
+    "Bruno",
+    "PortugueseGrandpaFarm"
+  ],
+  "voice_verification_method": "Parsed exact pinned student_w4 voices.json over HTTPS; no model loading. Contains both selected identities.",
+  "build_feasibility": {
+    "assessment": "Likely possible entirely inside repository using existing system compiler+CMake and small-onnx CPU torch LibTorch; no system package installation presently indicated. Build not attempted.",
+    "available_tools": {
+      "cmake": "3.28.3",
+      "cxx": "GCC13.3.0",
+      "openssl_pkgconfig": "3.0.13",
+      "libcurl_pkgconfig": "8.5.0",
+      "torch_cpu": "2.8.0+cpu"
+    },
+    "dependencies": [
+      "C++20 compiler (root README; detailed guide saysC++17, useC++20)",
+      "CMake",
+      "CPU LibTorch matching exported TorchScript compatibility",
+      "Python>=3.10 only build-time gzip grammar export",
+      "pinned kitten-text-processing submodule"
+    ],
+    "risks": [
+      "Published TorchScript export torch version not documented in manifest. Loading with localCPUtorch2.8 must be validated.",
+      "Compilation CPU and memory usage requires separate scheduling; do not overlap timing runs."
+    ]
+  },
+  "runtime": {
+    "streaming": "UNSUPPORTED: native batch CLI, Python streaming not implemented",
+    "pt_mode": "--voice PortugueseGrandpaFarm --no-normalize",
+    "en_mode": "--voice Bruno",
+    "expressions": "Leading [emotion], inline <event>, emphasis documented same as Python. No internal emotion sequence promise.",
+    "repeat": "--repeat N keeps model+decoder loaded; stdout everyiteration, JSON report finaliteration only",
+    "warmup": "Upstream guide says decoderJIT affects firstTWOiterations; discard>=2 forCPP then3measuredrepeats. ExistingPythonharness1warmup must not be blindly reused.",
+    "timing_scope": "NativeRTF excludesload+initialtextnormalization; requires explicit separate report forcomparison withPythonworker fullsynthesis timer.",
+    "harness_integration": "CLI has onefixedtext/voice perprocess. Existing adapter contract expects residentmodel acrossdifferentcases. NeeddedicatedCPP runner using --repeat5 percase or extendC++ residentJSONL mode; simple subprocess-per-synthesize would mislabelwarm/loadmetrics.",
+    "file_output": "Native float32monoWAV24kHz. Userauthorizedbenchmark outputs can be saved."
+  },
+  "arm_feasibility": {
+    "status": "NOT_TESTED",
+    "assessment": "Much more plausible memory footprint thanPythonbf16LM; no measured4GBfit.",
+    "kernel_paths": "TQ2_1 specialized AVX2/VNNI and optionalIntelAMX; portable scalarfallback documented. No documentedARMNEON-specificTQ2_1kernel.",
+    "caveats": [
+      "Do not claim x86speedgaintransfers toOrangePi.",
+      "Stockllama.cpp doesnotunderstand forkTQ2_1.",
+      "--no-repack avoids extraAMXbuffers; CPUswithoutAMXalreadyusecompactkernels.",
+      "student_w4 TorchScript still float32operators over reconstructedquantizedweights, notintegeronlyvocoder."
+    ]
+  },
+  "sources": [
+    "https://github.com/KittenML/kitten-tts-2-cpp/blob/2b9912e72245f5597c664d2be44a6e7ba0a3f293/README.md",
+    "https://github.com/KittenML/kitten-tts-2-cpp/blob/2b9912e72245f5597c664d2be44a6e7ba0a3f293/tools/kitten-tts/README.md",
+    "https://github.com/KittenML/kitten-tts-2-cpp/blob/2b9912e72245f5597c664d2be44a6e7ba0a3f293/tools/kitten-tts/CMakeLists.txt",
+    "https://huggingface.co/KittenML/kitten-tts-2/blob/c93cb7c271baa51d9ae8204d5277988906f235a2/config.json",
+    "https://huggingface.co/KittenML/kitten-tts-2/blob/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/student_w4/voices.json"
+  ],
+  "build_status": "PASS: originalCLI and residentJSONLhost compiled usingexistingtools; no inference or model loading byresearchagent",
+  "implementation": {
+    "adapter": "benchmarks.tts.adapters.kitten_cpp",
+    "config": "configs/models/kitten-2-ternary-cpp.json",
+    "host_script": "scripts/prepare_kitten_cpp_resident.py",
+    "runtime_protocol": "READY after actualweights+decoderload; JSONLrequests text/voice/normalize/native_parameters/output; recoverableERROR JSON; model/decoderremainresident; perrequestcontexts asupstream",
+    "streaming": "UNSUPPORTED; TTFA=None; batchoutputoriginalfloat32WAV via tmpfs",
+    "warmups": 2,
+    "controls": "same fixedvoices,nativeemotion/eventtags,samplingOFATasPython; no fabricatedspeed/pitch/emotionsequence",
+    "first_inference_validation": "NOT_TESTED: rootcoordinator ownsall model execution"
+  }
+}

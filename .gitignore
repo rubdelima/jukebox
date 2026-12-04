@@ -6,3 +6,11 @@ __pycache__/
 *.mp3
 .env
 *.egg-info/
+
+benchmarks/tts/envs/
+benchmarks/tts/models/
+benchmarks/tts/.inference.lock
+benchmarks/tts/.venvs/
+benchmarks/tts/vendor/
+benchmarks/tts/reports/progress.json
+benchmarks/tts/metrics/worker_states/

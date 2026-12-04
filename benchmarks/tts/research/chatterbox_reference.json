@@ -1,0 +1,308 @@
+{
+  "checked_utc": "2026-12-03",
+  "inference_performed": false,
+  "sources": {
+    "chatterbox_readme": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/README.md",
+    "chatterbox_api": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/src/chatterbox/mtl_tts.py",
+    "chatterbox_dependencies": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/pyproject.toml",
+    "chatterbox_weights": "https://huggingface.co/api/models/ResembleAI/chatterbox?blobs=true",
+    "omni_readme": "https://github.com/k2-fsa/OmniVoice/blob/4d5ed0f0621507e8aebd4560bde316549e85c553/README.md",
+    "omni_api": "https://github.com/k2-fsa/OmniVoice/blob/4d5ed0f0621507e8aebd4560bde316549e85c553/omnivoice/models/omnivoice.py",
+    "omni_model_card": "https://huggingface.co/k2-fsa/OmniVoice/blob/3fc979d1cd72492cd679c5ac2611e0d7ac047ba1/README.md",
+    "omni_weights": "https://huggingface.co/api/models/k2-fsa/OmniVoice?blobs=true"
+  },
+  "candidates": [
+    {
+      "id": "chatterbox_multilingual_v3",
+      "name": "Chatterbox Multilingual V3",
+      "official_variant_verified": true,
+      "status": "DOCUMENTED_ELIGIBLE_NOT_TESTED",
+      "installation_status": "INSTALLED_IMPORT_VERIFIED_NO_MODEL_LOAD",
+      "parameter_count": null,
+      "parameter_count_basis": "Runtime metadata after load: globally deduplicated nn.Parameter elements across T3, S3Gen, voice encoder and native Perth watermark network. Static500M is a source family label only. Buffers and non-Torch text frontend excluded; individual component counts reported.",
+      "priority": "medium",
+      "model_id": "ResembleAI/chatterbox",
+      "source_commit": "ab55923c27757c90cfcc407baa57dc25a7d25217",
+      "weight_revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "required_files_bytes": {
+        "ve.pt": 5698626,
+        "t3_mtl23ls_v3.safetensors": 2143989928,
+        "s3gen.pt": 1057165844,
+        "grapheme_mtl_merged_expanded_v1.json": 69989,
+        "conds.pt": 107374,
+        "Cangjie5_TC.json": 1920163
+      },
+      "required_files_total_bytes": 3208951924,
+      "source_version": "0.1.7",
+      "languages": [
+        "pt",
+        "en"
+      ],
+      "pt_br_specific": false,
+      "pt_br_specialized_variant": "ResembleAI/Chatterbox-Multilingual-pt-br exists but is a separate single-language finetune, not the general V3 checkpoint",
+      "selection": "ChatterboxMultilingualTTS.from_local(model_dir,device,t3_model=\"v3\"); omitted t3_model selects V2",
+      "decoder": "current official V3 code uses s3gen.pt; do not silently substitute s3gen_v3.pt",
+      "license": "MIT",
+      "maintenance": "official README says retired research since August2026",
+      "controls": {
+        "neutral": "native text with fixed authorized adult male audio reference",
+        "named_emotions": "UNSUPPORTED; exaggeration is a scalar expressiveness control, not named emotion selection",
+        "whisper": "UNSUPPORTED; no documented Multilingual V3 style token",
+        "nonverbal_tags": "UNSUPPORTED; Turbo/Nano paralinguistic tags must not be assumed for V3",
+        "voice_clone": "prepare_conditionals(reference) cached once; same identity reused",
+        "speed": "UNSUPPORTED by current Multilingual generate signature",
+        "streaming": "UNSUPPORTED by current generate API",
+        "native_sampling": [
+          "exaggeration=.5",
+          "cfg_weight=.5",
+          "temperature=.8",
+          "repetition_penalty=1.2",
+          "min_p=.05",
+          "top_p=1.0"
+        ],
+        "native_watermark": "perth watermark applied by official model; preserved"
+      },
+      "male_identity": {
+        "bundled_conds_gender": "UNKNOWN",
+        "benchmark_requirement": "Provide reference_audio and reference_provenance for an authorized adult male clip, e.g. locally generated licensed Supertonic male voice. Do not use arbitrary third-party cloning."
+      },
+      "dependencies": {
+        "isolated_env": "benchmarks/tts/.venvs/chatterbox",
+        "torch": "2.6.0+cpu",
+        "torchaudio": "2.6.0+cpu",
+        "transformers": "5.2.0",
+        "numpy": "<2 on Python3.12",
+        "conflicts_with_project": [
+          "project torch2.8.0+cu128",
+          "project torchaudio2.8.0+cu128",
+          "project transformers5.25.1"
+        ],
+        "setup": "benchmarks/tts/scripts/setup_chatterbox.sh",
+        "perth_commit": "ff1c8ac55a976971245cdd53c18d6131ca00d993"
+      },
+      "observed_performance": null,
+      "listening_scores": null,
+      "installation_validation": {
+        "torch": "2.6.0+cpu",
+        "transformers": "5.2.0",
+        "generate_signature": "(text,language_id,audio_prompt_path=None,exaggeration=.5,cfg_weight=.5,temperature=.8,repetition_penalty=1.2,min_p=.05,top_p=1.0)",
+        "all_expected_file_sizes_match": true,
+        "model_loaded": false,
+        "inference_performed": false
+      },
+      "benchmark_reference": {
+        "type": "locally_generated_synthetic_voice",
+        "model": "Supertone/supertonic-3",
+        "voice": "M1",
+        "license": {
+          "code": "MIT",
+          "weights": "OpenRAIL-M",
+          "source": "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/README.md"
+        },
+        "reference_sha256": "1f0714b721c1573b1e75a1a9be475f050a0295b706df86a779e0eb8068dce834",
+        "transcript": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+        "source_file": "/home/rublima/Jukebokx/benchmarks/tts/references/supertonic3_m1_pt_br.wav",
+        "authorization": "Generated locally for this user benchmark; no third-party human cloning",
+        "male_identity": "official male M1 label; human listening not performed",
+        "original_file": "/home/rublima/Jukebokx/benchmarks/tts/audio/supertonic3/pt-br/supertonic3_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+        "source_revision": "3cadd1ee6394adea1bd021217a0e650ede09a323"
+      },
+      "mandatory_text_asset": {
+        "name": "spacy_ontonotes.zip",
+        "size_bytes": 34567143,
+        "sha256": "b216e7f92de7ae285aeab8feba2faa8ea8216e5995ff6fb3d391cc8356db1bfe",
+        "url": "https://github.com/explosion/spacy-pkuseg/releases/download/v0.0.26/spacy_ontonotes.zip",
+        "source": "https://github.com/explosion/spacy-pkuseg/blob/v0.0.26/spacy_pkuseg/config.py",
+        "trigger": "Chatterbox MTLTokenizer initializes pkuseg eagerly, including PT/EN; spacy-pkuseg downloader bypasses HF_HUB_OFFLINE",
+        "cache": "PKUSEG_HOME or ~/.pkuseg; archive plus extracted features.msgpack/weights.npz",
+        "setup": "benchmarks/tts/scripts/prepare_chatterbox_text_assets.py",
+        "runtime_preflight": "adapter verifies archive hash and required extracted files exist; fails rather than networking when cache absent",
+        "first_smoke_caveat": "First root-run CPU smoke load downloaded this text asset; that initial loading time includes networking and is excluded from proper cold local-cache benchmark comparison. Subsequent benchmark must be fully prefetched."
+      },
+      "cuda_environment": {
+        "python": "/home/rublima/Jukebokx/benchmarks/tts/.venvs/chatterbox-cuda/bin/python",
+        "torch": "2.6.0+cu124",
+        "torchaudio": "2.6.0+cu124",
+        "transformers": "5.2.0",
+        "nvidia_ml_py": "13.615.71",
+        "setup": "benchmarks/tts/scripts/setup_chatterbox_cuda.sh",
+        "lock": "benchmarks/tts/configs/chatterbox-cuda-installed.txt",
+        "config": "benchmarks/tts/configs/models/chatterbox-v3-cuda.json",
+        "model_id_in_metrics": "chatterbox-v3",
+        "isolated_from_cpu_and_production": true,
+        "model_loaded_by_subagent": false,
+        "inference_by_subagent": false
+      },
+      "source_family_size_label_parameters": 500000000
+    },
+    {
+      "id": "omnivoice_0_6b",
+      "name": "OmniVoice0.6B",
+      "status": "DOCUMENTED_ELIGIBLE_NOT_TESTED",
+      "model_id": "k2-fsa/OmniVoice",
+      "parameter_count": null,
+      "parameter_count_basis": "Runtime full pipeline nn.Parameter and packed INT8 weight/bias elements across transformer, audio tokenizer/codec and primary audio embedding/head modules. Original unquantized counts retained separately. Static HF612577288 primary checkpoint tensor elements includes8integer buffers and omitscodec, so is not a total pipeline parameter count.",
+      "weight_revision": "3fc979d1cd72492cd679c5ac2611e0d7ac047ba1",
+      "source_commit": "4d5ed0f0621507e8aebd4560bde316549e85c553",
+      "weight_files_bytes": {
+        "model.safetensors": 2450344112,
+        "audio_tokenizer/model.safetensors": 805665628
+      },
+      "weight_files_total_bytes": 3256009740,
+      "languages": [
+        "pt",
+        "en"
+      ],
+      "pt_br_specific": false,
+      "license": {
+        "code": "Apache2.0",
+        "weights": "CC-BY-NC per model card"
+      },
+      "installation": "reuse existing project .venv and already cached pinned weights",
+      "controls": {
+        "neutral": "fixed reusable generated male youngadult lowpitch reference; target is native voice_clone_prompt",
+        "whisper": "native instruct=\"whisper\" with same clone prompt; realized style and identity need human listening",
+        "other_named_emotions": "UNSUPPORTED; no documented happy/sad/angry/anxious controls",
+        "nonverbal_tags": [
+          "[laughter]",
+          "[sigh]"
+        ],
+        "unsupported_nonverbal": [
+          "[laugh]",
+          "[whisper]",
+          "intense_laughter",
+          "breath",
+          "hesitation",
+          "yawn",
+          "cough"
+        ],
+        "pronunciation": "native documented phoneme/pinyin text controls, not emotion controls",
+        "speed": "native speed parameter",
+        "streaming": "current public generate returns complete waveform; TTFA unavailable",
+        "quantization": "reference adapter none; existing project CPUint8/CUDAbitsandbytes are separate configurations, not silently enabled",
+        "defaults": {
+          "num_step": 32,
+          "guidance_scale": 2.0,
+          "t_shift": 0.1,
+          "layer_penalty_factor": 5.0,
+          "position_temperature": 5.0,
+          "class_temperature": 0.0,
+          "denoise": true,
+          "preprocess_prompt": true,
+          "postprocess_output": true,
+          "speed": 1.0
+        },
+        "postprocess": "only native official defaults; no external normalization, effects or time stretch"
+      },
+      "reference_preparation": "first synth records separately; same prompt across both languages/conditions, eager attention only for bootstrap then restore native target attention",
+      "male_identity": {
+        "mechanism": "instruct male, young adult, low pitch for synthetic reference or licensed authorized supplied clip",
+        "perceptually_verified": false,
+        "limitation": "Portuguese short direct Voice Design previously unstable; bootstrap explicitly disclosed, no claim of proven voice identity or quality"
+      },
+      "observed_performance": null,
+      "listening_scores": null,
+      "benchmark_configuration": {
+        "native_denoise": false,
+        "native_postprocess_output": false,
+        "native_preprocess_prompt": true,
+        "reference": {
+          "type": "locally_generated_synthetic_voice",
+          "model": "Supertone/supertonic-3",
+          "voice": "M1",
+          "license": {
+            "code": "MIT",
+            "weights": "OpenRAIL-M",
+            "source": "https://huggingface.co/Supertone/supertonic-3/blob/3cadd1ee6394adea1bd021217a0e650ede09a323/README.md"
+          },
+          "reference_sha256": "1f0714b721c1573b1e75a1a9be475f050a0295b706df86a779e0eb8068dce834",
+          "transcript": "Hoje o dia está bonito, podemos preparar um café, colocar uma música tranquila e conversar sobre os nossos planos futuros.",
+          "source_file": "/home/rublima/Jukebokx/benchmarks/tts/references/supertonic3_m1_pt_br.wav",
+          "authorization": "Generated locally for this user benchmark; no third-party human cloning",
+          "male_identity": "official male M1 label; human listening not performed",
+          "original_file": "/home/rublima/Jukebokx/benchmarks/tts/audio/supertonic3/pt-br/supertonic3_pt-br_BASE_E00_cpu-t4-smoke-r0.wav",
+          "source_revision": "3cadd1ee6394adea1bd021217a0e650ede09a323"
+        },
+        "note": "Explicit raw target output controls; native reference preprocessing remains declared. No external audio effects."
+      },
+      "quantized_cpu_configuration": {
+        "id": "omnivoice-int8",
+        "configuration": "benchmarks/tts/configs/models/omnivoice-int8.json",
+        "runtime": "existing pinned project Torch2.8",
+        "source": "jukebokx/cpu_quantization.py:quantize_transformer",
+        "precision": "mixed INT8 dynamic Linear / weight-only byte Embedding transformer + FP32 codec/other floating operations",
+        "backend": "selected at model load from supported_engines; x86 then fbgemm then qnnpack on x86; onednn then qnnpack on aarch64",
+        "layer_counts": "reported by runtime metadata after conversion, not invented in advance",
+        "scope": "transformer only; codec remains FP32",
+        "native_settings": {
+          "num_step": 32,
+          "denoise": false,
+          "postprocess_output": false,
+          "preprocess_prompt": true
+        },
+        "reference": "same fixed authorized SupertonicM1 reference as FP32 and CUDA configurations",
+        "benchmark_status": "NOT_RUN_BY_SUBAGENT",
+        "caveat": "Initial FP32 load precedes in-place conversion; load peak RAM can remain high. Compare runtime/backend and acoustic quality separately from unquantized reference."
+      },
+      "source_primary_tensor_elements": 612577288
+    }
+  ],
+  "additional_candidates": [
+    {
+      "id": "mms_tts",
+      "name": "Meta MMS-TTS VITS",
+      "status": "DOCUMENTED_ELIGIBLE_NOT_TESTED",
+      "priority": "efficiency reference, secondary to requested candidates",
+      "languages": {
+        "pt": "facebook/mms-tts-por",
+        "en": "facebook/mms-tts-eng"
+      },
+      "pt_br_specific": false,
+      "parameter_count_each": {
+        "por": 36285552,
+        "eng": 36284592
+      },
+      "weights_bytes": {
+        "por": 145231352,
+        "eng": 145227512
+      },
+      "revisions": {
+        "por": "7908d3953d285b6da2582b5105448b6e56e70e82",
+        "eng": "c71de0fe7204c83f1c10820a7d696d0b450048ba"
+      },
+      "runtime": "native Transformers VitsModel supports CPU; no ARM benchmark done",
+      "cpu_optimized_runtime": "not verified; PyTorch compatibility is not a measured ARM efficiency claim",
+      "license": "CC-BY-NC4.0",
+      "male_identity": "single-speaker fixed checkpoint per language; gender not stated by official card and must be listened to before claiming male compliance",
+      "controls": {
+        "emotions": "UNSUPPORTED",
+        "nonverbals": "UNSUPPORTED",
+        "cloning": "UNSUPPORTED",
+        "streaming": "UNSUPPORTED by documented API"
+      },
+      "sources": [
+        "https://huggingface.co/facebook/mms-tts-por",
+        "https://huggingface.co/facebook/mms-tts-eng",
+        "https://huggingface.co/api/models/facebook/mms-tts-por?blobs=true",
+        "https://huggingface.co/api/models/facebook/mms-tts-eng?blobs=true"
+      ],
+      "installed": false,
+      "inference_performed": false
+    },
+    {
+      "id": "chatterbox_nano",
+      "status": "INELIGIBLE_BILINGUAL",
+      "parameters": 110000000,
+      "reason": "Official Nano has English only. CPU and native paralinguistic claims belong to Nano and must not be applied to Multilingual V3.",
+      "source": "https://github.com/resemble-ai/chatterbox/blob/ab55923c27757c90cfcc407baa57dc25a7d25217/README.md"
+    }
+  ],
+  "parameter_counting": {
+    "implementation": "benchmarks/tts/adapters/parameter_counts.py:count_pipeline_parameters",
+    "deduplication": "shared registered Parameter objects/exactstoragealiases and shared moduleinstances across component trees",
+    "quantized_weights": "callable public weight()/bias() counted when not registered; INT8 packed weights never omitted from total",
+    "floating_parameters": "separate runtime registeredfloat +unregisteredpackedfloatingbias count",
+    "not_included": "activation buffers, cache, MACs and non-Torch linguistic frontend",
+    "validation": "four fake-model tests passed; no real model loaded or inference executed by this subagent for count changes"
+  }
+}

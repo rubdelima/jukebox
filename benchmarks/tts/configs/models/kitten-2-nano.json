@@ -1,0 +1,9 @@
+{
+  "id": "kitten-2-nano",
+  "adapter": "benchmarks.tts.adapters.kitten",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/kitten-2-nano",
+  "options": {
+    "quantization": "int4"
+  },
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/small-onnx/bin/python"
+}

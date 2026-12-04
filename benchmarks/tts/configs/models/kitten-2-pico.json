@@ -1,0 +1,9 @@
+{
+  "id": "kitten-2-pico",
+  "adapter": "benchmarks.tts.adapters.kitten",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/kitten-2-pico",
+  "options": {
+    "quantization": "int4"
+  },
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/small-onnx/bin/python"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "supertonic3",
+  "adapter": "benchmarks.tts.adapters.supertonic3",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/supertonic3",
+  "options": {},
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/supertonic3/bin/python"
+}

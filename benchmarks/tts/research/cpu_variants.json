@@ -1,0 +1,68 @@
+{
+  "scope": "Additional CPU runtime/quantization configurations; measured performance is NOT_TESTED here and belongs to run metrics. No inference performed by this documentation generator.",
+  "variants": [
+    {
+      "id": "omnivoice-int8",
+      "base_id": "omnivoice",
+      "name": "OmniVoice CPU mixed dynamic int8",
+      "acoustic_status": "NOT_TESTED",
+      "arm_classification": "unknown",
+      "arm_reason": "Local mixed quantization helper provides a potential CPU route, but codec remains FP32; packing/backend compatibility, peak RAM and quality on A733 unmeasured. No whole-model int8 claim.",
+      "quantization": "Local jukebokx.cpu_quantization.quantize_transformer: dynamic INT8 Linear and weight-only byte Embedding in transformer; codec and other floating operations remain FP32. Same original FP32 files loaded then converted; storage download bytes unchanged.",
+      "parameter_accounting": "Original primary model count 612,577,288 excludes audio tokenizer; count describes original architecture, not current nn.Parameter count after packing. Complete pipeline parameter count unknown.",
+      "additional_sources": [
+        "../../../jukebokx/cpu_quantization.py"
+      ],
+      "implementation_source": "jukebokx/cpu_quantization.py",
+      "performance_status": "NOT_TESTED"
+    },
+    {
+      "id": "pocket-int8",
+      "base_id": "pocket",
+      "name": "Pocket TTS CPU native dynamic int8",
+      "acoustic_status": "NOT_TESTED",
+      "arm_classification": "moderate",
+      "arm_reason": "Official quantization code selects QNNPACK on ARM64 for torch.ao fallback; only attention/FFN are quantized. CPU wheel route exists, but A733 fit/speed/quality unmeasured.",
+      "quantization": "Native quantize=True: dynamic int8 attention+FFN; flow matching and Mimi decoder stay FP32. BF16 checkpoint files unchanged; runtime packing differs from storage.",
+      "parameter_accounting": "Original checkpoint tensor counts retained separately; int8 packed module trainable-parameter count is not inferred. Full runtime count unknown.",
+      "additional_sources": [
+        "https://github.com/kyutai-labs/pocket-tts/blob/a228e828a41fc919ebc7db15fbb367ea7fc3c35e/pocket_tts/quantization.py"
+      ],
+      "performance_status": "NOT_TESTED"
+    },
+    {
+      "id": "kitten-2-ternary-cpp",
+      "base_id": "kitten-2-ternary",
+      "name": "Kitten Ternary official C++ fork / student_w4",
+      "acoustic_status": "NOT_TESTED",
+      "arm_classification": "unknown",
+      "arm_reason": "Compact TQ2_1 GGUF avoids Python full-BF16 LM expansion, but portable scalar fallback has no documented NEON-optimized TQ2_1 kernel. LibTorch decoder+runtime+loading RAM unmeasured on A733. Better storage route does not establish measured board fit or speed.",
+      "runtime": "Official KittenML kitten-tts-2-cpp fork at 2b9912e72245f5597c664d2be44a6e7ba0a3f293; GGML TQ2_1 LM + student_w4 TorchScript CPU LibTorch; local resident JSONL host",
+      "quantization": "Official TQ2_1 GGUF transformer representation; student_w4 LibTorch decoder reconstructs quantized weights with float32 operations. Not whole pipeline integer-only.",
+      "voices": {
+        "en": "Bruno",
+        "pt": "PortugueseGrandpaFarm"
+      },
+      "weights_primary_bytes": 1029076832,
+      "weights_auxiliary_bytes": {
+        "cpp/student_w4/decoder.pt": 312339253,
+        "cpp/student_w4/voices.json": 41084348
+      },
+      "weights_selected_total_bytes": 1382500433,
+      "streaming": "UNSUPPORTED: resident host returns full waveform; TTFA=None. Host READY follows actual LM+decoder loading; JSONL reuses weights across requests.",
+      "parameter_accounting": "Published 1.7B LM label; exact LM and full LM+decoder parameter count not established by this report. GGUF storage size is not a parameter count.",
+      "additional_sources": [
+        "https://github.com/KittenML/kitten-tts-2-cpp/blob/2b9912e72245f5597c664d2be44a6e7ba0a3f293/README.md",
+        "https://github.com/KittenML/kitten-tts-2-cpp/blob/2b9912e72245f5597c664d2be44a6e7ba0a3f293/tools/kitten-tts/README.md",
+        "https://github.com/KittenML/kitten-tts-2-cpp/blob/2b9912e72245f5597c664d2be44a6e7ba0a3f293/tools/kitten-tts/CMakeLists.txt",
+        "https://huggingface.co/KittenML/kitten-tts-2/blob/c93cb7c271baa51d9ae8204d5277988906f235a2/config.json",
+        "https://huggingface.co/KittenML/kitten-tts-2/blob/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/student_w4/voices.json"
+      ],
+      "warmups": 2,
+      "load_status": "PASS",
+      "load_status_basis": "Root coordinator reports actual resident host load PASS; documentation agent did not load or synthesize.",
+      "performance_status": "NOT_TESTED",
+      "timing_note": "Discard first two inference iterations for TorchScript/JIT warmup, then measure >=3. Root harness handles warmups=2. Native component RTF excludes load/text normalization and must remain distinct from full synthesis timer."
+    }
+  ]
+}

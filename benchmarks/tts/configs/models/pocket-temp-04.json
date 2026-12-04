@@ -1,0 +1,11 @@
+{
+  "id": "pocket-temp-04",
+  "adapter": "benchmarks.tts.adapters.pocket",
+  "model_dir": "/home/rublima/Jukebokx/benchmarks/tts/models/pocket",
+  "options": {
+    "native_parameters": {
+      "temp": 0.4
+    }
+  },
+  "python": "/home/rublima/Jukebokx/benchmarks/tts/envs/pocket/bin/python"
+}

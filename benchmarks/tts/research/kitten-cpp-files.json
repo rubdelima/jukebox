@@ -1,0 +1,52 @@
+[
+  {
+    "path": "config.json.etag",
+    "bytes": 42,
+    "sha256": "9ddb19ad098d3f18d98907283467370911a21604ce821209de053c8d4caebaa7"
+  },
+  {
+    "path": "config.json",
+    "bytes": 2435,
+    "sha256": "1b9ec1e0fe936b6233c0f25a984af52b1860f1704a7ad725f1d6aaa114a52599"
+  },
+  {
+    "path": "cpp/model-tq2_1.gguf.etag",
+    "bytes": 66,
+    "sha256": "787632bab1c17ce243349c08b4b098f25035d042a759ec65e2c03587d7fc7542"
+  },
+  {
+    "path": "cpp/model-tq2_1.gguf",
+    "bytes": 1029076832,
+    "sha256": "c6ad7ee1dbda3fd7a2b3dc3b8b1689f4687f761b7bd6509569b5592f543548f7"
+  },
+  {
+    "path": "cpp/student_w4/voices.json",
+    "bytes": 41084348,
+    "sha256": "5aa77686471a5fedfb6452322bce06d8bfdec8af33329aa24f450b9d71918d8b"
+  },
+  {
+    "path": "cpp/student_w4/decoder.pt.etag",
+    "bytes": 66,
+    "sha256": "51317ba82377cf56ae06cb6cd4a63deaa60f1d67fe9f095945b1639aa449c24c"
+  },
+  {
+    "path": "cpp/student_w4/decoder.pt",
+    "bytes": 312339253,
+    "sha256": "47ea803ad46a87f876c1b3b02f05e93dad15e4d2b58eafeb34884f52cdec0268"
+  },
+  {
+    "path": "cpp/student_w4/voices.json.etag",
+    "bytes": 66,
+    "sha256": "e2ca037d6e084d8f549f974b01bed5f55419e2def100defde99fac4121ec6253"
+  },
+  {
+    "path": "vendor/kitten-tts-2-cpp/build/bin/kitten-tts-resident",
+    "bytes": 818608,
+    "sha256": "2dc3a9f41192c903326464941328797a58f592c79d111b592d2e1d7cae156fd5"
+  },
+  {
+    "path": "vendor/kitten-tts-2-cpp/tools/kitten-tts/resident.cpp",
+    "bytes": 17918,
+    "sha256": "07a10a532e0ffa372ff6bc09ecd9571afdf82c2873a35c2ecd296527a55e6c52"
+  }
+]
