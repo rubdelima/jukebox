@@ -1,0 +1,11 @@
+{
+  "reported_date": "2026-12-04",
+  "source": "user report in this chat",
+  "condition": "FAN_BATTERY_DEPLETED_DURING_CAMPAIGN",
+  "initial_runs_had_fan": true,
+  "exact_transition_time_known": false,
+  "fan_status_per_inference_known": false,
+  "comparison_status": "THERMALLY_UNCONTROLLED_PROVISIONAL",
+  "interpretation": "Observed times remain recorded, but differences cannot be attributed only to model/runtime/thread count. No run is labelled fan-on or fan-off without a known transition timestamp.",
+  "resume_condition": "User can restore fan only later. No further heavy workload until cooling is restored. Repeat comparable eight-thread measurements with stable cooling."
+}

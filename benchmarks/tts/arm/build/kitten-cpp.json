@@ -1,0 +1,4531 @@
+{
+  "status": "FAIL",
+  "reason": "TEMPERATURE_LIMIT",
+  "returncode": -15,
+  "samples": [
+    {
+      "elapsed_s": 0.009693554000023141,
+      "temperature_max_c": 79.886,
+      "mem_available_bytes": 2984628224,
+      "process_tree_rss_bytes": 2883584,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391
+      ]
+    },
+    {
+      "elapsed_s": 1.0332201329999862,
+      "temperature_max_c": 74.517,
+      "mem_available_bytes": 2974085120,
+      "process_tree_rss_bytes": 30978048,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18395,
+        18396,
+        18397
+      ]
+    },
+    {
+      "elapsed_s": 2.046042519999901,
+      "temperature_max_c": 71.095,
+      "mem_available_bytes": 3326214144,
+      "process_tree_rss_bytes": 38621184,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 4.0,
+      "process_tree_pids": [
+        18391,
+        18395,
+        18396,
+        18402,
+        18397
+      ]
+    },
+    {
+      "elapsed_s": 3.0590679089998503,
+      "temperature_max_c": 75.284,
+      "mem_available_bytes": 3314778112,
+      "process_tree_rss_bytes": 60747776,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.9,
+      "process_tree_pids": [
+        18391,
+        18395,
+        18396,
+        18402,
+        18397
+      ]
+    },
+    {
+      "elapsed_s": 4.070221188999994,
+      "temperature_max_c": 75.697,
+      "mem_available_bytes": 3308847104,
+      "process_tree_rss_bytes": 81862656,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 107.7,
+      "process_tree_pids": [
+        18391,
+        18395,
+        18396,
+        18402,
+        18397
+      ]
+    },
+    {
+      "elapsed_s": 5.0820716449998145,
+      "temperature_max_c": 73.986,
+      "mem_available_bytes": 3337310208,
+      "process_tree_rss_bytes": 14127104,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18423
+      ]
+    },
+    {
+      "elapsed_s": 6.091371064999976,
+      "temperature_max_c": 75.048,
+      "mem_available_bytes": 3310587904,
+      "process_tree_rss_bytes": 82190336,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18465
+      ]
+    },
+    {
+      "elapsed_s": 7.101936044000013,
+      "temperature_max_c": 72.393,
+      "mem_available_bytes": 3238268928,
+      "process_tree_rss_bytes": 176685056,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 94.8,
+      "process_tree_pids": [
+        18391,
+        18465
+      ]
+    },
+    {
+      "elapsed_s": 8.124926740999854,
+      "temperature_max_c": 70.505,
+      "mem_available_bytes": 3211952128,
+      "process_tree_rss_bytes": 202637312,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 95.6,
+      "process_tree_pids": [
+        18391,
+        18465
+      ]
+    },
+    {
+      "elapsed_s": 9.216124400999888,
+      "temperature_max_c": 71.213,
+      "mem_available_bytes": 3205447680,
+      "process_tree_rss_bytes": 209805312,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 98.4,
+      "process_tree_pids": [
+        18391,
+        18465
+      ]
+    },
+    {
+      "elapsed_s": 10.251985278999882,
+      "temperature_max_c": 67.909,
+      "mem_available_bytes": 3331964928,
+      "process_tree_rss_bytes": 20664320,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18479
+      ]
+    },
+    {
+      "elapsed_s": 11.279559290999941,
+      "temperature_max_c": 74.163,
+      "mem_available_bytes": 3326832640,
+      "process_tree_rss_bytes": 12320768,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527
+      ]
+    },
+    {
+      "elapsed_s": 12.30707696799982,
+      "temperature_max_c": 77.644,
+      "mem_available_bytes": 3318521856,
+      "process_tree_rss_bytes": 62824448,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18549,
+        18552,
+        18553,
+        18554,
+        18550,
+        18551
+      ]
+    },
+    {
+      "elapsed_s": 13.342788094999833,
+      "temperature_max_c": 80.712,
+      "mem_available_bytes": 3319275520,
+      "process_tree_rss_bytes": 61149184,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18574,
+        18577,
+        18578,
+        18579,
+        18575,
+        18576
+      ]
+    },
+    {
+      "elapsed_s": 14.384578306999856,
+      "temperature_max_c": 78.942,
+      "mem_available_bytes": 3317288960,
+      "process_tree_rss_bytes": 39129088,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18607,
+        18608,
+        18609
+      ]
+    },
+    {
+      "elapsed_s": 15.419288876999872,
+      "temperature_max_c": 83.131,
+      "mem_available_bytes": 3305979904,
+      "process_tree_rss_bytes": 23400448,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18629,
+        18630
+      ]
+    },
+    {
+      "elapsed_s": 16.47303113299995,
+      "temperature_max_c": 85.963,
+      "mem_available_bytes": 3315286016,
+      "process_tree_rss_bytes": 66895872,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 1.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18652,
+        18655,
+        18656,
+        18657,
+        18653,
+        18654
+      ]
+    },
+    {
+      "elapsed_s": 17.512724815999945,
+      "temperature_max_c": 83.721,
+      "mem_available_bytes": 3317780480,
+      "process_tree_rss_bytes": 62152704,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18676,
+        18679,
+        18680,
+        18681,
+        18677,
+        18678
+      ]
+    },
+    {
+      "elapsed_s": 18.54921895299981,
+      "temperature_max_c": 86.553,
+      "mem_available_bytes": 3318255616,
+      "process_tree_rss_bytes": 60493824,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18701,
+        18711,
+        18712,
+        18713,
+        18702,
+        18703
+      ]
+    },
+    {
+      "elapsed_s": 19.593330657000024,
+      "temperature_max_c": 87.969,
+      "mem_available_bytes": 3312492544,
+      "process_tree_rss_bytes": 40308736,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18735,
+        18736,
+        18737
+      ]
+    },
+    {
+      "elapsed_s": 20.64997695399984,
+      "temperature_max_c": 83.072,
+      "mem_available_bytes": 3251941376,
+      "process_tree_rss_bytes": 144572416,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 1.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18752,
+        18755,
+        18756,
+        18757,
+        18753,
+        18754
+      ]
+    },
+    {
+      "elapsed_s": 21.70058462399993,
+      "temperature_max_c": 79.591,
+      "mem_available_bytes": 3165319168,
+      "process_tree_rss_bytes": 233811968,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18752,
+        18755,
+        18756,
+        18757,
+        18753,
+        18754
+      ]
+    },
+    {
+      "elapsed_s": 22.787541390999877,
+      "temperature_max_c": 82.777,
+      "mem_available_bytes": 3052982272,
+      "process_tree_rss_bytes": 350175232,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18752,
+        18755,
+        18756,
+        18757,
+        18753,
+        18754
+      ]
+    },
+    {
+      "elapsed_s": 23.848747834999813,
+      "temperature_max_c": 82.246,
+      "mem_available_bytes": 2969391104,
+      "process_tree_rss_bytes": 433008640,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18752,
+        18755,
+        18756,
+        18757,
+        18753,
+        18754
+      ]
+    },
+    {
+      "elapsed_s": 24.908931682000002,
+      "temperature_max_c": 81.125,
+      "mem_available_bytes": 2946551808,
+      "process_tree_rss_bytes": 461242368,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18752,
+        18755,
+        18756,
+        18757,
+        18753,
+        18754
+      ]
+    },
+    {
+      "elapsed_s": 25.965417809999963,
+      "temperature_max_c": 82.069,
+      "mem_available_bytes": 2926952448,
+      "process_tree_rss_bytes": 480759808,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18752,
+        18755,
+        18756,
+        18757,
+        18753,
+        18754
+      ]
+    },
+    {
+      "elapsed_s": 27.045277309999847,
+      "temperature_max_c": 81.479,
+      "mem_available_bytes": 3247034368,
+      "process_tree_rss_bytes": 154898432,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18778,
+        18784,
+        18785,
+        18786,
+        18779,
+        18780
+      ]
+    },
+    {
+      "elapsed_s": 28.09996607999983,
+      "temperature_max_c": 82.364,
+      "mem_available_bytes": 3166502912,
+      "process_tree_rss_bytes": 235405312,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18778,
+        18784,
+        18785,
+        18786,
+        18779,
+        18780
+      ]
+    },
+    {
+      "elapsed_s": 29.155646029999843,
+      "temperature_max_c": 80.535,
+      "mem_available_bytes": 3165147136,
+      "process_tree_rss_bytes": 233029632,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18784,
+        18995,
+        18997,
+        18998,
+        18785,
+        18786
+      ]
+    },
+    {
+      "elapsed_s": 30.207512883999925,
+      "temperature_max_c": 79.591,
+      "mem_available_bytes": 3081404416,
+      "process_tree_rss_bytes": 322105344,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18784,
+        18995,
+        18997,
+        18998,
+        18785,
+        18786
+      ]
+    },
+    {
+      "elapsed_s": 31.258731520999845,
+      "temperature_max_c": 80.83,
+      "mem_available_bytes": 3035533312,
+      "process_tree_rss_bytes": 371585024,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18784,
+        18995,
+        18997,
+        18998,
+        18785,
+        18786
+      ]
+    },
+    {
+      "elapsed_s": 32.312672987999804,
+      "temperature_max_c": 80.771,
+      "mem_available_bytes": 3015729152,
+      "process_tree_rss_bytes": 393347072,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.60000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18784,
+        18995,
+        18997,
+        18998,
+        18785,
+        18786
+      ]
+    },
+    {
+      "elapsed_s": 33.367981641999904,
+      "temperature_max_c": 82.187,
+      "mem_available_bytes": 3000111104,
+      "process_tree_rss_bytes": 409579520,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18784,
+        18995,
+        18997,
+        18998,
+        18785,
+        18786
+      ]
+    },
+    {
+      "elapsed_s": 34.42033908600001,
+      "temperature_max_c": 83.131,
+      "mem_available_bytes": 2987360256,
+      "process_tree_rss_bytes": 421195776,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18784,
+        18995,
+        18997,
+        18998,
+        18785,
+        18786
+      ]
+    },
+    {
+      "elapsed_s": 35.47718121899993,
+      "temperature_max_c": 84.311,
+      "mem_available_bytes": 3149025280,
+      "process_tree_rss_bytes": 256991232,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 98.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18995,
+        19029,
+        19030,
+        19031,
+        18997,
+        18998
+      ]
+    },
+    {
+      "elapsed_s": 36.53832803799992,
+      "temperature_max_c": 81.715,
+      "mem_available_bytes": 3100745728,
+      "process_tree_rss_bytes": 306884608,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        18995,
+        19029,
+        19030,
+        19031,
+        18997,
+        18998
+      ]
+    },
+    {
+      "elapsed_s": 37.67310439699986,
+      "temperature_max_c": 80.122,
+      "mem_available_bytes": 3169505280,
+      "process_tree_rss_bytes": 232509440,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19035,
+        19036,
+        19037,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 38.72721469999988,
+      "temperature_max_c": 83.898,
+      "mem_available_bytes": 3082358784,
+      "process_tree_rss_bytes": 321388544,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 39.825060162,
+      "temperature_max_c": 83.839,
+      "mem_available_bytes": 2992779264,
+      "process_tree_rss_bytes": 412250112,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 40.89025057999993,
+      "temperature_max_c": 81.951,
+      "mem_available_bytes": 2942091264,
+      "process_tree_rss_bytes": 462409728,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 41.94958587299993,
+      "temperature_max_c": 80.712,
+      "mem_available_bytes": 2889449472,
+      "process_tree_rss_bytes": 516149248,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 43.008403200999965,
+      "temperature_max_c": 83.78,
+      "mem_available_bytes": 2839683072,
+      "process_tree_rss_bytes": 569888768,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 44.1004879149998,
+      "temperature_max_c": 85.668,
+      "mem_available_bytes": 2784268288,
+      "process_tree_rss_bytes": 623296512,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 197.39999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 45.161800360999905,
+      "temperature_max_c": 83.072,
+      "mem_available_bytes": 2764836864,
+      "process_tree_rss_bytes": 641384448,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 46.22658893999983,
+      "temperature_max_c": 83.78,
+      "mem_available_bytes": 2752413696,
+      "process_tree_rss_bytes": 652001280,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.39999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 47.293734218999816,
+      "temperature_max_c": 82.541,
+      "mem_available_bytes": 2745905152,
+      "process_tree_rss_bytes": 663011328,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 48.38228609099997,
+      "temperature_max_c": 85.255,
+      "mem_available_bytes": 2734239744,
+      "process_tree_rss_bytes": 674021376,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 49.446137447999945,
+      "temperature_max_c": 83.131,
+      "mem_available_bytes": 2726936576,
+      "process_tree_rss_bytes": 683020288,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 50.537893698999824,
+      "temperature_max_c": 87.025,
+      "mem_available_bytes": 2723975168,
+      "process_tree_rss_bytes": 688918528,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19029,
+        19039,
+        19040,
+        19041,
+        19030,
+        19031
+      ]
+    },
+    {
+      "elapsed_s": 51.61413490699988,
+      "temperature_max_c": 86.081,
+      "mem_available_bytes": 2997903360,
+      "process_tree_rss_bytes": 412508160,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19039,
+        19092,
+        19093,
+        19094,
+        19040,
+        19041
+      ]
+    },
+    {
+      "elapsed_s": 52.66906175700001,
+      "temperature_max_c": 80.358,
+      "mem_available_bytes": 2949914624,
+      "process_tree_rss_bytes": 460787712,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19039,
+        19092,
+        19093,
+        19094,
+        19040,
+        19041
+      ]
+    },
+    {
+      "elapsed_s": 53.72653714299986,
+      "temperature_max_c": 83.662,
+      "mem_available_bytes": 2885341184,
+      "process_tree_rss_bytes": 524955648,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19039,
+        19092,
+        19093,
+        19094,
+        19040,
+        19041
+      ]
+    },
+    {
+      "elapsed_s": 54.78752528699988,
+      "temperature_max_c": 82.6,
+      "mem_available_bytes": 2828439552,
+      "process_tree_rss_bytes": 580718592,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19039,
+        19092,
+        19093,
+        19094,
+        19040,
+        19041
+      ]
+    },
+    {
+      "elapsed_s": 55.851351513999816,
+      "temperature_max_c": 86.199,
+      "mem_available_bytes": 2778468352,
+      "process_tree_rss_bytes": 631574528,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 196.39999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19039,
+        19092,
+        19093,
+        19094,
+        19040,
+        19041
+      ]
+    },
+    {
+      "elapsed_s": 56.91535078499987,
+      "temperature_max_c": 86.258,
+      "mem_available_bytes": 2756304896,
+      "process_tree_rss_bytes": 651755520,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19039,
+        19092,
+        19093,
+        19094,
+        19040,
+        19041
+      ]
+    },
+    {
+      "elapsed_s": 57.98022394299983,
+      "temperature_max_c": 86.081,
+      "mem_available_bytes": 2746245120,
+      "process_tree_rss_bytes": 663158784,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19039,
+        19092,
+        19093,
+        19094,
+        19040,
+        19041
+      ]
+    },
+    {
+      "elapsed_s": 59.04574777699986,
+      "temperature_max_c": 85.373,
+      "mem_available_bytes": 3024711680,
+      "process_tree_rss_bytes": 380571648,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19092,
+        19122,
+        19123,
+        19124,
+        19093,
+        19094
+      ]
+    },
+    {
+      "elapsed_s": 60.10974342299983,
+      "temperature_max_c": 84.606,
+      "mem_available_bytes": 3007873024,
+      "process_tree_rss_bytes": 400662528,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19092,
+        19128,
+        19129,
+        19130,
+        19093,
+        19094
+      ]
+    },
+    {
+      "elapsed_s": 61.22242905799999,
+      "temperature_max_c": 83.544,
+      "mem_available_bytes": 2957172736,
+      "process_tree_rss_bytes": 447221760,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19092,
+        19128,
+        19129,
+        19130,
+        19093,
+        19094
+      ]
+    },
+    {
+      "elapsed_s": 62.28743225899984,
+      "temperature_max_c": 86.612,
+      "mem_available_bytes": 2941079552,
+      "process_tree_rss_bytes": 467677184,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19092,
+        19128,
+        19129,
+        19130,
+        19093,
+        19094
+      ]
+    },
+    {
+      "elapsed_s": 63.34673550499997,
+      "temperature_max_c": 83.072,
+      "mem_available_bytes": 2977890304,
+      "process_tree_rss_bytes": 427315200,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19092,
+        19136,
+        19137,
+        19138,
+        19093,
+        19094
+      ]
+    },
+    {
+      "elapsed_s": 64.40593816499995,
+      "temperature_max_c": 77.762,
+      "mem_available_bytes": 2968981504,
+      "process_tree_rss_bytes": 434749440,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19092,
+        19349,
+        19350,
+        19351,
+        19093,
+        19094
+      ]
+    },
+    {
+      "elapsed_s": 65.46808799299993,
+      "temperature_max_c": 77.644,
+      "mem_available_bytes": 3179573248,
+      "process_tree_rss_bytes": 223399936,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19359,
+        19360,
+        19361,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 66.51852719499993,
+      "temperature_max_c": 74.694,
+      "mem_available_bytes": 3088506880,
+      "process_tree_rss_bytes": 311824384,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19359,
+        19360,
+        19361,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 67.57827336299988,
+      "temperature_max_c": 72.688,
+      "mem_available_bytes": 2990735360,
+      "process_tree_rss_bytes": 409473024,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19359,
+        19360,
+        19361,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 68.63674626299985,
+      "temperature_max_c": 70.446,
+      "mem_available_bytes": 2893709312,
+      "process_tree_rss_bytes": 515039232,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19359,
+        19360,
+        19361,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 69.72784696399981,
+      "temperature_max_c": 69.207,
+      "mem_available_bytes": 2856034304,
+      "process_tree_rss_bytes": 547831808,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19359,
+        19360,
+        19361,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 70.79366667699992,
+      "temperature_max_c": 70.328,
+      "mem_available_bytes": 3017728000,
+      "process_tree_rss_bytes": 383746048,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 98.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19377,
+        19378,
+        19379,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 71.87738552199994,
+      "temperature_max_c": 70.092,
+      "mem_available_bytes": 2971533312,
+      "process_tree_rss_bytes": 437219328,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19377,
+        19378,
+        19379,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 72.939675352,
+      "temperature_max_c": 66.552,
+      "mem_available_bytes": 2907176960,
+      "process_tree_rss_bytes": 502190080,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19377,
+        19378,
+        19379,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 74.00091016599981,
+      "temperature_max_c": 69.384,
+      "mem_available_bytes": 2856853504,
+      "process_tree_rss_bytes": 553615360,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19377,
+        19378,
+        19379,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 75.06733601399992,
+      "temperature_max_c": 66.847,
+      "mem_available_bytes": 2839240704,
+      "process_tree_rss_bytes": 571703296,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19377,
+        19378,
+        19379,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 76.16635645199995,
+      "temperature_max_c": 71.98,
+      "mem_available_bytes": 3006062592,
+      "process_tree_rss_bytes": 398290944,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19398,
+        19399,
+        19400,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 77.23052885099992,
+      "temperature_max_c": 68.381,
+      "mem_available_bytes": 2951974912,
+      "process_tree_rss_bytes": 453689344,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.60000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19398,
+        19399,
+        19400,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 78.31069068599982,
+      "temperature_max_c": 67.968,
+      "mem_available_bytes": 2894946304,
+      "process_tree_rss_bytes": 508846080,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19398,
+        19399,
+        19400,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 79.37083385999995,
+      "temperature_max_c": 67.083,
+      "mem_available_bytes": 2846646272,
+      "process_tree_rss_bytes": 558129152,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.60000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19398,
+        19399,
+        19400,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 80.44425980799997,
+      "temperature_max_c": 67.614,
+      "mem_available_bytes": 2818519040,
+      "process_tree_rss_bytes": 589193216,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19398,
+        19399,
+        19400,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 81.5092706349999,
+      "temperature_max_c": 67.496,
+      "mem_available_bytes": 2811924480,
+      "process_tree_rss_bytes": 598093824,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19398,
+        19399,
+        19400,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 82.57898419599996,
+      "temperature_max_c": 69.856,
+      "mem_available_bytes": 2980446208,
+      "process_tree_rss_bytes": 426033152,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19415,
+        19416,
+        19417,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 83.63863786299999,
+      "temperature_max_c": 69.797,
+      "mem_available_bytes": 2940723200,
+      "process_tree_rss_bytes": 464924672,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19349,
+        19415,
+        19416,
+        19417,
+        19350,
+        19351
+      ]
+    },
+    {
+      "elapsed_s": 84.6947016869999,
+      "temperature_max_c": 67.968,
+      "mem_available_bytes": 3143315456,
+      "process_tree_rss_bytes": 259125248,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 87.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19429,
+        19430,
+        19431,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 85.75079580299985,
+      "temperature_max_c": 68.086,
+      "mem_available_bytes": 3061407744,
+      "process_tree_rss_bytes": 342450176,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19429,
+        19430,
+        19431,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 86.81189161499992,
+      "temperature_max_c": 73.868,
+      "mem_available_bytes": 3083718656,
+      "process_tree_rss_bytes": 316559360,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 101.30000000000001,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19439,
+        19440,
+        19441,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 87.85965336200002,
+      "temperature_max_c": 68.086,
+      "mem_available_bytes": 3001278464,
+      "process_tree_rss_bytes": 402644992,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 197.60000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19439,
+        19440,
+        19441,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 88.912631767,
+      "temperature_max_c": 69.384,
+      "mem_available_bytes": 2939641856,
+      "process_tree_rss_bytes": 466829312,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19439,
+        19440,
+        19441,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 89.96934447499984,
+      "temperature_max_c": 72.688,
+      "mem_available_bytes": 2869587968,
+      "process_tree_rss_bytes": 539021312,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19439,
+        19440,
+        19441,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 91.03301374099988,
+      "temperature_max_c": 70.564,
+      "mem_available_bytes": 2846105600,
+      "process_tree_rss_bytes": 563924992,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19439,
+        19440,
+        19441,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 92.10840759199982,
+      "temperature_max_c": 73.809,
+      "mem_available_bytes": 3037241344,
+      "process_tree_rss_bytes": 363442176,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19456,
+        19457,
+        19458,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 93.16220654999984,
+      "temperature_max_c": 69.561,
+      "mem_available_bytes": 2962190336,
+      "process_tree_rss_bytes": 441290752,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19456,
+        19457,
+        19458,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 94.22597752599995,
+      "temperature_max_c": 70.977,
+      "mem_available_bytes": 2927529984,
+      "process_tree_rss_bytes": 476291072,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19456,
+        19457,
+        19458,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 95.27608601499992,
+      "temperature_max_c": 72.216,
+      "mem_available_bytes": 2857918464,
+      "process_tree_rss_bytes": 544403456,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19456,
+        19457,
+        19458,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 96.33850551299997,
+      "temperature_max_c": 72.865,
+      "mem_available_bytes": 2822725632,
+      "process_tree_rss_bytes": 580833280,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19456,
+        19457,
+        19458,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 97.42147118100002,
+      "temperature_max_c": 76.523,
+      "mem_available_bytes": 2818359296,
+      "process_tree_rss_bytes": 593022976,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19415,
+        19456,
+        19457,
+        19458,
+        19416,
+        19417
+      ]
+    },
+    {
+      "elapsed_s": 98.48758473199996,
+      "temperature_max_c": 72.039,
+      "mem_available_bytes": 3314970624,
+      "process_tree_rss_bytes": 80678912,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19682,
+        19686,
+        19687,
+        19688,
+        19683,
+        19684
+      ]
+    },
+    {
+      "elapsed_s": 99.53207972299992,
+      "temperature_max_c": 73.573,
+      "mem_available_bytes": 3204046848,
+      "process_tree_rss_bytes": 200560640,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19682,
+        19686,
+        19687,
+        19688,
+        19683,
+        19684
+      ]
+    },
+    {
+      "elapsed_s": 100.58966752699985,
+      "temperature_max_c": 70.21,
+      "mem_available_bytes": 3103408128,
+      "process_tree_rss_bytes": 301965312,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.39999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19682,
+        19686,
+        19687,
+        19688,
+        19683,
+        19684
+      ]
+    },
+    {
+      "elapsed_s": 101.64957215599998,
+      "temperature_max_c": 75.933,
+      "mem_available_bytes": 3144695808,
+      "process_tree_rss_bytes": 249610240,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19682,
+        19701,
+        19702,
+        19703,
+        19683,
+        19684
+      ]
+    },
+    {
+      "elapsed_s": 102.70711121,
+      "temperature_max_c": 72.983,
+      "mem_available_bytes": 3057549312,
+      "process_tree_rss_bytes": 342634496,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19682,
+        19701,
+        19702,
+        19703,
+        19683,
+        19684
+      ]
+    },
+    {
+      "elapsed_s": 103.767216383,
+      "temperature_max_c": 72.629,
+      "mem_available_bytes": 3005100032,
+      "process_tree_rss_bytes": 396636160,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19682,
+        19701,
+        19702,
+        19703,
+        19683,
+        19684
+      ]
+    },
+    {
+      "elapsed_s": 104.82273886600001,
+      "temperature_max_c": 72.688,
+      "mem_available_bytes": 2969079808,
+      "process_tree_rss_bytes": 431140864,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19682,
+        19701,
+        19702,
+        19703,
+        19683,
+        19684
+      ]
+    },
+    {
+      "elapsed_s": 105.88938759199982,
+      "temperature_max_c": 70.741,
+      "mem_available_bytes": 3080331264,
+      "process_tree_rss_bytes": 318087168,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19727,
+        19728,
+        19729,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 106.95562039399988,
+      "temperature_max_c": 72.452,
+      "mem_available_bytes": 2996301824,
+      "process_tree_rss_bytes": 403677184,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19727,
+        19728,
+        19729,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 108.01833543899988,
+      "temperature_max_c": 74.93,
+      "mem_available_bytes": 2887417856,
+      "process_tree_rss_bytes": 516239360,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19727,
+        19728,
+        19729,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 109.07132071799992,
+      "temperature_max_c": 72.511,
+      "mem_available_bytes": 2986180608,
+      "process_tree_rss_bytes": 405688320,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 110.13159693599982,
+      "temperature_max_c": 73.868,
+      "mem_available_bytes": 2933022720,
+      "process_tree_rss_bytes": 466419712,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 111.204889632,
+      "temperature_max_c": 72.275,
+      "mem_available_bytes": 2882035712,
+      "process_tree_rss_bytes": 518848512,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 112.26520614099991,
+      "temperature_max_c": 74.458,
+      "mem_available_bytes": 2830082048,
+      "process_tree_rss_bytes": 569049088,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 113.33061180699997,
+      "temperature_max_c": 74.871,
+      "mem_available_bytes": 2800967680,
+      "process_tree_rss_bytes": 599326720,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 114.38828777899994,
+      "temperature_max_c": 73.455,
+      "mem_available_bytes": 2742804480,
+      "process_tree_rss_bytes": 659095552,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 115.45019464500001,
+      "temperature_max_c": 74.635,
+      "mem_available_bytes": 2706669568,
+      "process_tree_rss_bytes": 700137472,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 116.51600384799985,
+      "temperature_max_c": 74.753,
+      "mem_available_bytes": 2690801664,
+      "process_tree_rss_bytes": 715735040,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 117.67020751999985,
+      "temperature_max_c": 75.225,
+      "mem_available_bytes": 2648358912,
+      "process_tree_rss_bytes": 759726080,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 118.74586180199981,
+      "temperature_max_c": 75.048,
+      "mem_available_bytes": 2617135104,
+      "process_tree_rss_bytes": 776372224,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 119.81063634299994,
+      "temperature_max_c": 75.815,
+      "mem_available_bytes": 2616631296,
+      "process_tree_rss_bytes": 788561920,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 120.88573278399986,
+      "temperature_max_c": 74.458,
+      "mem_available_bytes": 2602594304,
+      "process_tree_rss_bytes": 803762176,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 121.99169983899992,
+      "temperature_max_c": 76.287,
+      "mem_available_bytes": 2588983296,
+      "process_tree_rss_bytes": 817131520,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 123.06014434999997,
+      "temperature_max_c": 78.529,
+      "mem_available_bytes": 2575056896,
+      "process_tree_rss_bytes": 831680512,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 124.16870490199994,
+      "temperature_max_c": 77.762,
+      "mem_available_bytes": 2562846720,
+      "process_tree_rss_bytes": 842559488,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19701,
+        19746,
+        19747,
+        19748,
+        19702,
+        19703
+      ]
+    },
+    {
+      "elapsed_s": 125.24345921199983,
+      "temperature_max_c": 76.051,
+      "mem_available_bytes": 2912493568,
+      "process_tree_rss_bytes": 486092800,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 99.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 126.30314184600002,
+      "temperature_max_c": 74.753,
+      "mem_available_bytes": 2838081536,
+      "process_tree_rss_bytes": 563929088,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.89999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 127.37855508299981,
+      "temperature_max_c": 77.467,
+      "mem_available_bytes": 2790629376,
+      "process_tree_rss_bytes": 616882176,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 128.5380795409999,
+      "temperature_max_c": 72.983,
+      "mem_available_bytes": 2740666368,
+      "process_tree_rss_bytes": 661127168,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 129.61023481400002,
+      "temperature_max_c": 77.703,
+      "mem_available_bytes": 2715070464,
+      "process_tree_rss_bytes": 687955968,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 130.686366936,
+      "temperature_max_c": 75.52,
+      "mem_available_bytes": 2659078144,
+      "process_tree_rss_bytes": 745299968,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 131.75548578999997,
+      "temperature_max_c": 76.11,
+      "mem_available_bytes": 2608758784,
+      "process_tree_rss_bytes": 794189824,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 132.82772898099984,
+      "temperature_max_c": 75.697,
+      "mem_available_bytes": 2575200256,
+      "process_tree_rss_bytes": 825516032,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 133.893773582,
+      "temperature_max_c": 79.001,
+      "mem_available_bytes": 2563629056,
+      "process_tree_rss_bytes": 841506816,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 134.969372238,
+      "temperature_max_c": 79.119,
+      "mem_available_bytes": 2552254464,
+      "process_tree_rss_bytes": 853303296,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 136.05613797299998,
+      "temperature_max_c": 78.293,
+      "mem_available_bytes": 2538233856,
+      "process_tree_rss_bytes": 866934784,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 137.13454908699987,
+      "temperature_max_c": 79.532,
+      "mem_available_bytes": 2529492992,
+      "process_tree_rss_bytes": 879648768,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19746,
+        19793,
+        19794,
+        19795,
+        19747,
+        19748
+      ]
+    },
+    {
+      "elapsed_s": 138.22005772099988,
+      "temperature_max_c": 77.054,
+      "mem_available_bytes": 2974183424,
+      "process_tree_rss_bytes": 424660992,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 139.296721101,
+      "temperature_max_c": 76.759,
+      "mem_available_bytes": 2906656768,
+      "process_tree_rss_bytes": 501911552,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 140.430225931,
+      "temperature_max_c": 77.408,
+      "mem_available_bytes": 2857676800,
+      "process_tree_rss_bytes": 548110336,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 141.48343122099982,
+      "temperature_max_c": 77.88,
+      "mem_available_bytes": 2833092608,
+      "process_tree_rss_bytes": 570916864,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 142.55773277499998,
+      "temperature_max_c": 80.417,
+      "mem_available_bytes": 2807861248,
+      "process_tree_rss_bytes": 595165184,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 143.62858094499984,
+      "temperature_max_c": 79.473,
+      "mem_available_bytes": 2753847296,
+      "process_tree_rss_bytes": 652312576,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 144.6960065249998,
+      "temperature_max_c": 77.998,
+      "mem_available_bytes": 2700767232,
+      "process_tree_rss_bytes": 704610304,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 145.76854559499998,
+      "temperature_max_c": 78.116,
+      "mem_available_bytes": 2652696576,
+      "process_tree_rss_bytes": 751403008,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        19793,
+        20034,
+        20035,
+        20036,
+        19794,
+        19795
+      ]
+    },
+    {
+      "elapsed_s": 146.843665161,
+      "temperature_max_c": 79.355,
+      "mem_available_bytes": 2975944704,
+      "process_tree_rss_bytes": 428040192,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 100.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 147.90918067099983,
+      "temperature_max_c": 79.355,
+      "mem_available_bytes": 2921615360,
+      "process_tree_rss_bytes": 485482496,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 197.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 148.96856542499995,
+      "temperature_max_c": 77.703,
+      "mem_available_bytes": 2867437568,
+      "process_tree_rss_bytes": 538435584,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.10000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 150.0347565699999,
+      "temperature_max_c": 77.29,
+      "mem_available_bytes": 2806140928,
+      "process_tree_rss_bytes": 601309184,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 151.10075637799991,
+      "temperature_max_c": 78.824,
+      "mem_available_bytes": 2744066048,
+      "process_tree_rss_bytes": 664113152,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 152.17745009199984,
+      "temperature_max_c": 78.293,
+      "mem_available_bytes": 2724831232,
+      "process_tree_rss_bytes": 684953600,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 198.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 153.24991782799998,
+      "temperature_max_c": 80.476,
+      "mem_available_bytes": 2707496960,
+      "process_tree_rss_bytes": 702910464,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 154.32258831699983,
+      "temperature_max_c": 80.653,
+      "mem_available_bytes": 2691751936,
+      "process_tree_rss_bytes": 716935168,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.89999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 155.39109811999992,
+      "temperature_max_c": 78.647,
+      "mem_available_bytes": 2675240960,
+      "process_tree_rss_bytes": 733057024,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 197.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 156.46485170799997,
+      "temperature_max_c": 83.072,
+      "mem_available_bytes": 2658611200,
+      "process_tree_rss_bytes": 748523520,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 157.541576006,
+      "temperature_max_c": 83.78,
+      "mem_available_bytes": 2646810624,
+      "process_tree_rss_bytes": 761892864,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 199.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 158.62795773499988,
+      "temperature_max_c": 81.656,
+      "mem_available_bytes": 2629292032,
+      "process_tree_rss_bytes": 774090752,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 159.71712213,
+      "temperature_max_c": 86.73,
+      "mem_available_bytes": 2613239808,
+      "process_tree_rss_bytes": 779464704,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 201.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 160.8136461319998,
+      "temperature_max_c": 81.184,
+      "mem_available_bytes": 2617225216,
+      "process_tree_rss_bytes": 784707584,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 161.90845264999984,
+      "temperature_max_c": 82.718,
+      "mem_available_bytes": 2597871616,
+      "process_tree_rss_bytes": 790081536,
+      "process_tree_swap_bytes": 0,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 163.008487328,
+      "temperature_max_c": 84.252,
+      "mem_available_bytes": 2611613696,
+      "process_tree_rss_bytes": 792834048,
+      "process_tree_swap_bytes": 3555328,
+      "process_tree_cpu_percent": 199.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20034,
+        20065,
+        20066,
+        20067,
+        20035,
+        20036
+      ]
+    },
+    {
+      "elapsed_s": 164.1162769099999,
+      "temperature_max_c": 84.901,
+      "mem_available_bytes": 3005255680,
+      "process_tree_rss_bytes": 386912256,
+      "process_tree_swap_bytes": 3489792,
+      "process_tree_cpu_percent": 99.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20065,
+        20325,
+        20326,
+        20327,
+        20066,
+        20067
+      ]
+    },
+    {
+      "elapsed_s": 165.18286906100002,
+      "temperature_max_c": 80.712,
+      "mem_available_bytes": 2941046784,
+      "process_tree_rss_bytes": 460017664,
+      "process_tree_swap_bytes": 3489792,
+      "process_tree_cpu_percent": 196.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20065,
+        20325,
+        20326,
+        20327,
+        20066,
+        20067
+      ]
+    },
+    {
+      "elapsed_s": 166.2483920289999,
+      "temperature_max_c": 81.833,
+      "mem_available_bytes": 2961973248,
+      "process_tree_rss_bytes": 437788672,
+      "process_tree_swap_bytes": 3477504,
+      "process_tree_cpu_percent": 99.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20065,
+        20333,
+        20334,
+        20335,
+        20066,
+        20067
+      ]
+    },
+    {
+      "elapsed_s": 167.339877291,
+      "temperature_max_c": 79.827,
+      "mem_available_bytes": 2917314560,
+      "process_tree_rss_bytes": 478187520,
+      "process_tree_swap_bytes": 3477504,
+      "process_tree_cpu_percent": 198.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20065,
+        20333,
+        20334,
+        20335,
+        20066,
+        20067
+      ]
+    },
+    {
+      "elapsed_s": 168.40954440299993,
+      "temperature_max_c": 83.898,
+      "mem_available_bytes": 3141959680,
+      "process_tree_rss_bytes": 253915136,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 100.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20347,
+        20348,
+        20349,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 169.46800130999986,
+      "temperature_max_c": 81.892,
+      "mem_available_bytes": 3052953600,
+      "process_tree_rss_bytes": 343404544,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20347,
+        20348,
+        20349,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 170.5240166819999,
+      "temperature_max_c": 82.6,
+      "mem_available_bytes": 2942291968,
+      "process_tree_rss_bytes": 456622080,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 200.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20347,
+        20348,
+        20349,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 171.57845461499983,
+      "temperature_max_c": 80.358,
+      "mem_available_bytes": 3028918272,
+      "process_tree_rss_bytes": 360468480,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 99.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20363,
+        20364,
+        20365,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 172.634687365,
+      "temperature_max_c": 83.249,
+      "mem_available_bytes": 2965053440,
+      "process_tree_rss_bytes": 431587328,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 199.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20363,
+        20364,
+        20365,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 173.72752731299988,
+      "temperature_max_c": 81.538,
+      "mem_available_bytes": 2924793856,
+      "process_tree_rss_bytes": 474468352,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 199.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20363,
+        20364,
+        20365,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 174.79111366999996,
+      "temperature_max_c": 78.942,
+      "mem_available_bytes": 2868236288,
+      "process_tree_rss_bytes": 530456576,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 200.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20363,
+        20364,
+        20365,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 175.8564574689999,
+      "temperature_max_c": 81.892,
+      "mem_available_bytes": 2986471424,
+      "process_tree_rss_bytes": 411717632,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 99.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20382,
+        20383,
+        20384,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 176.9239348829999,
+      "temperature_max_c": 78.529,
+      "mem_available_bytes": 2939990016,
+      "process_tree_rss_bytes": 465436672,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 200.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20382,
+        20383,
+        20384,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 178.04409151899995,
+      "temperature_max_c": 81.302,
+      "mem_available_bytes": 2877853696,
+      "process_tree_rss_bytes": 521953280,
+      "process_tree_swap_bytes": 3452928,
+      "process_tree_cpu_percent": 198.10000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20382,
+        20383,
+        20384,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 179.115792327,
+      "temperature_max_c": 83.544,
+      "mem_available_bytes": 2997067776,
+      "process_tree_rss_bytes": 400707584,
+      "process_tree_swap_bytes": 3444736,
+      "process_tree_cpu_percent": 99.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20399,
+        20400,
+        20401,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 180.175024829,
+      "temperature_max_c": 80.948,
+      "mem_available_bytes": 2958626816,
+      "process_tree_rss_bytes": 445652992,
+      "process_tree_swap_bytes": 3444736,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20399,
+        20400,
+        20401,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 181.23989231299993,
+      "temperature_max_c": 81.538,
+      "mem_available_bytes": 2906247168,
+      "process_tree_rss_bytes": 499269632,
+      "process_tree_swap_bytes": 3444736,
+      "process_tree_cpu_percent": 200.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20399,
+        20400,
+        20401,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 182.30409700099995,
+      "temperature_max_c": 80.594,
+      "mem_available_bytes": 2859601920,
+      "process_tree_rss_bytes": 548425728,
+      "process_tree_swap_bytes": 3444736,
+      "process_tree_cpu_percent": 199.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20399,
+        20400,
+        20401,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 183.3779565949999,
+      "temperature_max_c": 81.42,
+      "mem_available_bytes": 2966044672,
+      "process_tree_rss_bytes": 442376192,
+      "process_tree_swap_bytes": 3411968,
+      "process_tree_cpu_percent": 100.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20406,
+        20407,
+        20408,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 184.50984021,
+      "temperature_max_c": 82.718,
+      "mem_available_bytes": 2913533952,
+      "process_tree_rss_bytes": 492191744,
+      "process_tree_swap_bytes": 3411968,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20406,
+        20407,
+        20408,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 185.57551937999983,
+      "temperature_max_c": 82.6,
+      "mem_available_bytes": 2855968768,
+      "process_tree_rss_bytes": 548720640,
+      "process_tree_swap_bytes": 3411968,
+      "process_tree_cpu_percent": 200.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20406,
+        20407,
+        20408,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 186.64488211000003,
+      "temperature_max_c": 85.137,
+      "mem_available_bytes": 2973663232,
+      "process_tree_rss_bytes": 429531136,
+      "process_tree_swap_bytes": 3403776,
+      "process_tree_cpu_percent": 100.60000000000001,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20426,
+        20427,
+        20428,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 187.71263764699984,
+      "temperature_max_c": 81.007,
+      "mem_available_bytes": 2918936576,
+      "process_tree_rss_bytes": 485232640,
+      "process_tree_swap_bytes": 3403776,
+      "process_tree_cpu_percent": 199.39999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20426,
+        20427,
+        20428,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 188.85519343399983,
+      "temperature_max_c": 83.485,
+      "mem_available_bytes": 2847821824,
+      "process_tree_rss_bytes": 552255488,
+      "process_tree_swap_bytes": 3403776,
+      "process_tree_cpu_percent": 200.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20426,
+        20427,
+        20428,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 189.9277228819999,
+      "temperature_max_c": 83.308,
+      "mem_available_bytes": 2961117184,
+      "process_tree_rss_bytes": 432283648,
+      "process_tree_swap_bytes": 3395584,
+      "process_tree_cpu_percent": 99.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20444,
+        20445,
+        20446,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 190.98866351799984,
+      "temperature_max_c": 83.249,
+      "mem_available_bytes": 2907480064,
+      "process_tree_rss_bytes": 486916096,
+      "process_tree_swap_bytes": 3395584,
+      "process_tree_cpu_percent": 201.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20333,
+        20444,
+        20445,
+        20446,
+        20334,
+        20335
+      ]
+    },
+    {
+      "elapsed_s": 192.05191085699994,
+      "temperature_max_c": 84.901,
+      "mem_available_bytes": 3174785024,
+      "process_tree_rss_bytes": 218013696,
+      "process_tree_swap_bytes": 3387392,
+      "process_tree_cpu_percent": 99.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20444,
+        20450,
+        20451,
+        20452,
+        20445,
+        20446
+      ]
+    },
+    {
+      "elapsed_s": 193.104578317,
+      "temperature_max_c": 80.83,
+      "mem_available_bytes": 3069759488,
+      "process_tree_rss_bytes": 325861376,
+      "process_tree_swap_bytes": 3387392,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20444,
+        20450,
+        20451,
+        20452,
+        20445,
+        20446
+      ]
+    },
+    {
+      "elapsed_s": 194.16258477999986,
+      "temperature_max_c": 82.128,
+      "mem_available_bytes": 3123802112,
+      "process_tree_rss_bytes": 264790016,
+      "process_tree_swap_bytes": 3379200,
+      "process_tree_cpu_percent": 99.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20450,
+        20454,
+        20455,
+        20456,
+        20451,
+        20452
+      ]
+    },
+    {
+      "elapsed_s": 195.2233785389999,
+      "temperature_max_c": 83.957,
+      "mem_available_bytes": 3217997824,
+      "process_tree_rss_bytes": 166916096,
+      "process_tree_swap_bytes": 3375104,
+      "process_tree_cpu_percent": 100.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20454,
+        20472,
+        20473,
+        20474,
+        20455,
+        20456
+      ]
+    },
+    {
+      "elapsed_s": 196.270140654,
+      "temperature_max_c": 83.426,
+      "mem_available_bytes": 3102973952,
+      "process_tree_rss_bytes": 287621120,
+      "process_tree_swap_bytes": 3375104,
+      "process_tree_cpu_percent": 200.10000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20454,
+        20472,
+        20473,
+        20474,
+        20455,
+        20456
+      ]
+    },
+    {
+      "elapsed_s": 197.33057407299998,
+      "temperature_max_c": 83.367,
+      "mem_available_bytes": 3209646080,
+      "process_tree_rss_bytes": 175841280,
+      "process_tree_swap_bytes": 3342336,
+      "process_tree_cpu_percent": 99.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20472,
+        20478,
+        20479,
+        20480,
+        20473,
+        20474
+      ]
+    },
+    {
+      "elapsed_s": 198.379100549,
+      "temperature_max_c": 82.659,
+      "mem_available_bytes": 3081519104,
+      "process_tree_rss_bytes": 310517760,
+      "process_tree_swap_bytes": 3342336,
+      "process_tree_cpu_percent": 198.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20472,
+        20478,
+        20479,
+        20480,
+        20473,
+        20474
+      ]
+    },
+    {
+      "elapsed_s": 199.4387569139999,
+      "temperature_max_c": 79.768,
+      "mem_available_bytes": 3146383360,
+      "process_tree_rss_bytes": 243052544,
+      "process_tree_swap_bytes": 3334144,
+      "process_tree_cpu_percent": 100.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20478,
+        20490,
+        20491,
+        20492,
+        20479,
+        20480
+      ]
+    },
+    {
+      "elapsed_s": 200.50421566399996,
+      "temperature_max_c": 83.898,
+      "mem_available_bytes": 3045486592,
+      "process_tree_rss_bytes": 350015488,
+      "process_tree_swap_bytes": 3334144,
+      "process_tree_cpu_percent": 199.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20478,
+        20490,
+        20491,
+        20492,
+        20479,
+        20480
+      ]
+    },
+    {
+      "elapsed_s": 201.60105817099998,
+      "temperature_max_c": 80.83,
+      "mem_available_bytes": 3096371200,
+      "process_tree_rss_bytes": 302399488,
+      "process_tree_swap_bytes": 3330048,
+      "process_tree_cpu_percent": 98.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20490,
+        20497,
+        20498,
+        20499,
+        20491,
+        20492
+      ]
+    },
+    {
+      "elapsed_s": 202.72667297599992,
+      "temperature_max_c": 85.255,
+      "mem_available_bytes": 3184656384,
+      "process_tree_rss_bytes": 208998400,
+      "process_tree_swap_bytes": 3313664,
+      "process_tree_cpu_percent": 99.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20497,
+        20501,
+        20502,
+        20503,
+        20498,
+        20499
+      ]
+    },
+    {
+      "elapsed_s": 203.77540120599997,
+      "temperature_max_c": 79.768,
+      "mem_available_bytes": 3078791168,
+      "process_tree_rss_bytes": 314363904,
+      "process_tree_swap_bytes": 3313664,
+      "process_tree_cpu_percent": 199.60000000000002,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20497,
+        20501,
+        20502,
+        20503,
+        20498,
+        20499
+      ]
+    },
+    {
+      "elapsed_s": 204.82131130699986,
+      "temperature_max_c": 80.771,
+      "mem_available_bytes": 3130437632,
+      "process_tree_rss_bytes": 261414912,
+      "process_tree_swap_bytes": 3309568,
+      "process_tree_cpu_percent": 99.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20501,
+        20515,
+        20516,
+        20517,
+        20502,
+        20503
+      ]
+    },
+    {
+      "elapsed_s": 205.88034299499986,
+      "temperature_max_c": 80.83,
+      "mem_available_bytes": 3204747264,
+      "process_tree_rss_bytes": 189685760,
+      "process_tree_swap_bytes": 3297280,
+      "process_tree_cpu_percent": 100.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20515,
+        20525,
+        20526,
+        20527,
+        20516,
+        20517
+      ]
+    },
+    {
+      "elapsed_s": 206.96070873600002,
+      "temperature_max_c": 83.603,
+      "mem_available_bytes": 3096485888,
+      "process_tree_rss_bytes": 294813696,
+      "process_tree_swap_bytes": 3297280,
+      "process_tree_cpu_percent": 199.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20515,
+        20525,
+        20526,
+        20527,
+        20516,
+        20517
+      ]
+    },
+    {
+      "elapsed_s": 208.022259007,
+      "temperature_max_c": 84.783,
+      "mem_available_bytes": 3183702016,
+      "process_tree_rss_bytes": 204140544,
+      "process_tree_swap_bytes": 3272704,
+      "process_tree_cpu_percent": 100.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20525,
+        20532,
+        20533,
+        20534,
+        20526,
+        20527
+      ]
+    },
+    {
+      "elapsed_s": 209.06770876699989,
+      "temperature_max_c": 82.895,
+      "mem_available_bytes": 3250565120,
+      "process_tree_rss_bytes": 114765824,
+      "process_tree_swap_bytes": 3268608,
+      "process_tree_cpu_percent": 100.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20532,
+        20533,
+        20534
+      ]
+    },
+    {
+      "elapsed_s": 210.1046990159998,
+      "temperature_max_c": 82.246,
+      "mem_available_bytes": 3122610176,
+      "process_tree_rss_bytes": 274014208,
+      "process_tree_swap_bytes": 3268608,
+      "process_tree_cpu_percent": 99.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20532,
+        20544,
+        20545,
+        20546,
+        20533,
+        20534
+      ]
+    },
+    {
+      "elapsed_s": 211.205232541,
+      "temperature_max_c": 81.184,
+      "mem_available_bytes": 3027906560,
+      "process_tree_rss_bytes": 367091712,
+      "process_tree_swap_bytes": 3268608,
+      "process_tree_cpu_percent": 200.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20532,
+        20544,
+        20545,
+        20546,
+        20533,
+        20534
+      ]
+    },
+    {
+      "elapsed_s": 212.26337433899994,
+      "temperature_max_c": 85.019,
+      "mem_available_bytes": 3132895232,
+      "process_tree_rss_bytes": 254873600,
+      "process_tree_swap_bytes": 3260416,
+      "process_tree_cpu_percent": 100.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20544,
+        20551,
+        20552,
+        20553,
+        20545,
+        20546
+      ]
+    },
+    {
+      "elapsed_s": 213.31889501199998,
+      "temperature_max_c": 83.308,
+      "mem_available_bytes": 3203993600,
+      "process_tree_rss_bytes": 183373824,
+      "process_tree_swap_bytes": 3248128,
+      "process_tree_cpu_percent": 100.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20551,
+        20555,
+        20556,
+        20557,
+        20552,
+        20553
+      ]
+    },
+    {
+      "elapsed_s": 214.370780793,
+      "temperature_max_c": 81.892,
+      "mem_available_bytes": 3103047680,
+      "process_tree_rss_bytes": 287846400,
+      "process_tree_swap_bytes": 3248128,
+      "process_tree_cpu_percent": 199.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20551,
+        20555,
+        20556,
+        20557,
+        20552,
+        20553
+      ]
+    },
+    {
+      "elapsed_s": 215.42521490699983,
+      "temperature_max_c": 82.659,
+      "mem_available_bytes": 3173699584,
+      "process_tree_rss_bytes": 193531904,
+      "process_tree_swap_bytes": 3239936,
+      "process_tree_cpu_percent": 100.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20555,
+        20572,
+        20556,
+        20557
+      ]
+    },
+    {
+      "elapsed_s": 216.45608830699985,
+      "temperature_max_c": 85.904,
+      "mem_available_bytes": 3243835392,
+      "process_tree_rss_bytes": 149594112,
+      "process_tree_swap_bytes": 3231744,
+      "process_tree_cpu_percent": 0.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20572,
+        20582,
+        20583,
+        20584,
+        20573,
+        20574
+      ]
+    },
+    {
+      "elapsed_s": 217.56668241099987,
+      "temperature_max_c": 84.606,
+      "mem_available_bytes": 3142782976,
+      "process_tree_rss_bytes": 250085376,
+      "process_tree_swap_bytes": 3231744,
+      "process_tree_cpu_percent": 198.39999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20572,
+        20582,
+        20583,
+        20584,
+        20573,
+        20574
+      ]
+    },
+    {
+      "elapsed_s": 218.62630489999992,
+      "temperature_max_c": 84.783,
+      "mem_available_bytes": 3040710656,
+      "process_tree_rss_bytes": 350490624,
+      "process_tree_swap_bytes": 3231744,
+      "process_tree_cpu_percent": 200.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20572,
+        20582,
+        20583,
+        20584,
+        20573,
+        20574
+      ]
+    },
+    {
+      "elapsed_s": 219.6824554589998,
+      "temperature_max_c": 83.78,
+      "mem_available_bytes": 3103731712,
+      "process_tree_rss_bytes": 287203328,
+      "process_tree_swap_bytes": 3215360,
+      "process_tree_cpu_percent": 100.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20582,
+        20596,
+        20597,
+        20598,
+        20583,
+        20584
+      ]
+    },
+    {
+      "elapsed_s": 220.74340238599984,
+      "temperature_max_c": 83.249,
+      "mem_available_bytes": 3039064064,
+      "process_tree_rss_bytes": 358924288,
+      "process_tree_swap_bytes": 3215360,
+      "process_tree_cpu_percent": 198.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20582,
+        20596,
+        20597,
+        20598,
+        20583,
+        20584
+      ]
+    },
+    {
+      "elapsed_s": 221.82966676399997,
+      "temperature_max_c": 84.96,
+      "mem_available_bytes": 3131793408,
+      "process_tree_rss_bytes": 256057344,
+      "process_tree_swap_bytes": 3211264,
+      "process_tree_cpu_percent": 99.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20596,
+        20603,
+        20604,
+        20605,
+        20597,
+        20598
+      ]
+    },
+    {
+      "elapsed_s": 222.88959075799994,
+      "temperature_max_c": 85.963,
+      "mem_available_bytes": 3203035136,
+      "process_tree_rss_bytes": 187047936,
+      "process_tree_swap_bytes": 3207168,
+      "process_tree_cpu_percent": 99.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20603,
+        20607,
+        20608,
+        20609,
+        20604,
+        20605
+      ]
+    },
+    {
+      "elapsed_s": 223.94156966499986,
+      "temperature_max_c": 82.659,
+      "mem_available_bytes": 3101192192,
+      "process_tree_rss_bytes": 290422784,
+      "process_tree_swap_bytes": 3207168,
+      "process_tree_cpu_percent": 199.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20603,
+        20607,
+        20608,
+        20609,
+        20604,
+        20605
+      ]
+    },
+    {
+      "elapsed_s": 225.00373207099983,
+      "temperature_max_c": 81.774,
+      "mem_available_bytes": 2979139584,
+      "process_tree_rss_bytes": 418729984,
+      "process_tree_swap_bytes": 3207168,
+      "process_tree_cpu_percent": 200.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20603,
+        20607,
+        20608,
+        20609,
+        20604,
+        20605
+      ]
+    },
+    {
+      "elapsed_s": 226.120414106,
+      "temperature_max_c": 83.603,
+      "mem_available_bytes": 2903556096,
+      "process_tree_rss_bytes": 489967616,
+      "process_tree_swap_bytes": 3207168,
+      "process_tree_cpu_percent": 199.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20603,
+        20607,
+        20608,
+        20609,
+        20604,
+        20605
+      ]
+    },
+    {
+      "elapsed_s": 227.1917079089999,
+      "temperature_max_c": 85.904,
+      "mem_available_bytes": 3063771136,
+      "process_tree_rss_bytes": 330633216,
+      "process_tree_swap_bytes": 3203072,
+      "process_tree_cpu_percent": 99.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20607,
+        20627,
+        20628,
+        20629,
+        20608,
+        20609
+      ]
+    },
+    {
+      "elapsed_s": 228.24561484799983,
+      "temperature_max_c": 84.016,
+      "mem_available_bytes": 3010310144,
+      "process_tree_rss_bytes": 385503232,
+      "process_tree_swap_bytes": 3203072,
+      "process_tree_cpu_percent": 199.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20607,
+        20627,
+        20628,
+        20629,
+        20608,
+        20609
+      ]
+    },
+    {
+      "elapsed_s": 229.3065853999999,
+      "temperature_max_c": 88.028,
+      "mem_available_bytes": 3157987328,
+      "process_tree_rss_bytes": 239284224,
+      "process_tree_swap_bytes": 3198976,
+      "process_tree_cpu_percent": 100.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20627,
+        20639,
+        20640,
+        20641,
+        20628,
+        20629
+      ]
+    },
+    {
+      "elapsed_s": 230.38521690499988,
+      "temperature_max_c": 82.541,
+      "mem_available_bytes": 3050409984,
+      "process_tree_rss_bytes": 343859200,
+      "process_tree_swap_bytes": 3198976,
+      "process_tree_cpu_percent": 199.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20627,
+        20639,
+        20640,
+        20641,
+        20628,
+        20629
+      ]
+    },
+    {
+      "elapsed_s": 231.44974393199982,
+      "temperature_max_c": 83.603,
+      "mem_available_bytes": 3118526464,
+      "process_tree_rss_bytes": 282832896,
+      "process_tree_swap_bytes": 3194880,
+      "process_tree_cpu_percent": 100.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20639,
+        20654,
+        20655,
+        20656,
+        20640,
+        20641
+      ]
+    },
+    {
+      "elapsed_s": 232.58184454999991,
+      "temperature_max_c": 88.618,
+      "mem_available_bytes": 3041140736,
+      "process_tree_rss_bytes": 357244928,
+      "process_tree_swap_bytes": 3194880,
+      "process_tree_cpu_percent": 199.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20639,
+        20654,
+        20655,
+        20656,
+        20640,
+        20641
+      ]
+    },
+    {
+      "elapsed_s": 233.65194075,
+      "temperature_max_c": 84.547,
+      "mem_available_bytes": 3182788608,
+      "process_tree_rss_bytes": 205312000,
+      "process_tree_swap_bytes": 3178496,
+      "process_tree_cpu_percent": 99.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20654,
+        20669,
+        20670,
+        20671,
+        20655,
+        20656
+      ]
+    },
+    {
+      "elapsed_s": 234.70721904399988,
+      "temperature_max_c": 84.311,
+      "mem_available_bytes": 3077259264,
+      "process_tree_rss_bytes": 117850112,
+      "process_tree_swap_bytes": 3178496,
+      "process_tree_cpu_percent": 99.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20654,
+        20669,
+        20670,
+        20671,
+        20655
+      ]
+    },
+    {
+      "elapsed_s": 235.75296330899982,
+      "temperature_max_c": 80.771,
+      "mem_available_bytes": 3134578688,
+      "process_tree_rss_bytes": 263241728,
+      "process_tree_swap_bytes": 3178496,
+      "process_tree_cpu_percent": 99.5,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20669,
+        20674,
+        20675,
+        20676,
+        20670,
+        20671
+      ]
+    },
+    {
+      "elapsed_s": 236.82549338199988,
+      "temperature_max_c": 82.187,
+      "mem_available_bytes": 3217412096,
+      "process_tree_rss_bytes": 166023168,
+      "process_tree_swap_bytes": 3174400,
+      "process_tree_cpu_percent": 98.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20674,
+        20680,
+        20681,
+        20682,
+        20675,
+        20676
+      ]
+    },
+    {
+      "elapsed_s": 237.86114648399985,
+      "temperature_max_c": 85.786,
+      "mem_available_bytes": 3108433920,
+      "process_tree_rss_bytes": 285478912,
+      "process_tree_swap_bytes": 3174400,
+      "process_tree_cpu_percent": 200.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20674,
+        20680,
+        20681,
+        20682,
+        20675,
+        20676
+      ]
+    },
+    {
+      "elapsed_s": 238.92087164199984,
+      "temperature_max_c": 83.485,
+      "mem_available_bytes": 3203907584,
+      "process_tree_rss_bytes": 184426496,
+      "process_tree_swap_bytes": 3166208,
+      "process_tree_cpu_percent": 101.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20680,
+        20697,
+        20698,
+        20699,
+        20681,
+        20682
+      ]
+    },
+    {
+      "elapsed_s": 239.97390306599982,
+      "temperature_max_c": 81.066,
+      "mem_available_bytes": 3084996608,
+      "process_tree_rss_bytes": 313389056,
+      "process_tree_swap_bytes": 3166208,
+      "process_tree_cpu_percent": 199.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20680,
+        20697,
+        20698,
+        20699,
+        20681,
+        20682
+      ]
+    },
+    {
+      "elapsed_s": 241.0685476629999,
+      "temperature_max_c": 86.494,
+      "mem_available_bytes": 3139227648,
+      "process_tree_rss_bytes": 253677568,
+      "process_tree_swap_bytes": 3166208,
+      "process_tree_cpu_percent": 99.3,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20697,
+        20702,
+        20703,
+        20704,
+        20698,
+        20699
+      ]
+    },
+    {
+      "elapsed_s": 242.1295415909999,
+      "temperature_max_c": 84.311,
+      "mem_available_bytes": 3193589760,
+      "process_tree_rss_bytes": 135045120,
+      "process_tree_swap_bytes": 3166208,
+      "process_tree_cpu_percent": 99.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20702,
+        20703,
+        20704
+      ]
+    },
+    {
+      "elapsed_s": 243.17728859699992,
+      "temperature_max_c": 86.376,
+      "mem_available_bytes": 3122499584,
+      "process_tree_rss_bytes": 268443648,
+      "process_tree_swap_bytes": 3166208,
+      "process_tree_cpu_percent": 100.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20702,
+        20726,
+        20730,
+        20733,
+        20703,
+        20704
+      ]
+    },
+    {
+      "elapsed_s": 244.23706742199988,
+      "temperature_max_c": 85.078,
+      "mem_available_bytes": 3204505600,
+      "process_tree_rss_bytes": 179777536,
+      "process_tree_swap_bytes": 3158016,
+      "process_tree_cpu_percent": 100.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20726,
+        21129,
+        21130,
+        21131,
+        20730,
+        20733
+      ]
+    },
+    {
+      "elapsed_s": 245.28305710699988,
+      "temperature_max_c": 85.137,
+      "mem_available_bytes": 3087134720,
+      "process_tree_rss_bytes": 303173632,
+      "process_tree_swap_bytes": 3158016,
+      "process_tree_cpu_percent": 199.6,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        20726,
+        21129,
+        21130,
+        21131,
+        20730,
+        20733
+      ]
+    },
+    {
+      "elapsed_s": 246.33366426599991,
+      "temperature_max_c": 85.019,
+      "mem_available_bytes": 3160031232,
+      "process_tree_rss_bytes": 228769792,
+      "process_tree_swap_bytes": 3158016,
+      "process_tree_cpu_percent": 99.2,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21129,
+        21136,
+        21137,
+        21138,
+        21130,
+        21131
+      ]
+    },
+    {
+      "elapsed_s": 247.386171332,
+      "temperature_max_c": 85.727,
+      "mem_available_bytes": 3072614400,
+      "process_tree_rss_bytes": 320626688,
+      "process_tree_swap_bytes": 3158016,
+      "process_tree_cpu_percent": 200.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21129,
+        21136,
+        21137,
+        21138,
+        21130,
+        21131
+      ]
+    },
+    {
+      "elapsed_s": 248.4535689339998,
+      "temperature_max_c": 86.258,
+      "mem_available_bytes": 3138207744,
+      "process_tree_rss_bytes": 255504384,
+      "process_tree_swap_bytes": 3158016,
+      "process_tree_cpu_percent": 99.0,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21136,
+        21141,
+        21142,
+        21143,
+        21137,
+        21138
+      ]
+    },
+    {
+      "elapsed_s": 249.51090082899987,
+      "temperature_max_c": 85.55,
+      "mem_available_bytes": 3044982784,
+      "process_tree_rss_bytes": 348516352,
+      "process_tree_swap_bytes": 3158016,
+      "process_tree_cpu_percent": 200.39999999999998,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21136,
+        21141,
+        21142,
+        21143,
+        21137,
+        21138
+      ]
+    },
+    {
+      "elapsed_s": 250.57319893099998,
+      "temperature_max_c": 83.544,
+      "mem_available_bytes": 3109027840,
+      "process_tree_rss_bytes": 287420416,
+      "process_tree_swap_bytes": 3158016,
+      "process_tree_cpu_percent": 99.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21141,
+        21159,
+        21160,
+        21161,
+        21142,
+        21143
+      ]
+    },
+    {
+      "elapsed_s": 251.68140608199997,
+      "temperature_max_c": 88.795,
+      "mem_available_bytes": 3182551040,
+      "process_tree_rss_bytes": 208068608,
+      "process_tree_swap_bytes": 3149824,
+      "process_tree_cpu_percent": 100.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21159,
+        21163,
+        21164,
+        21165,
+        21160,
+        21161
+      ]
+    },
+    {
+      "elapsed_s": 252.73423256899991,
+      "temperature_max_c": 86.612,
+      "mem_available_bytes": 3087040512,
+      "process_tree_rss_bytes": 303972352,
+      "process_tree_swap_bytes": 3149824,
+      "process_tree_cpu_percent": 200.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21159,
+        21163,
+        21164,
+        21165,
+        21160,
+        21161
+      ]
+    },
+    {
+      "elapsed_s": 253.796726175,
+      "temperature_max_c": 85.373,
+      "mem_available_bytes": 3143512064,
+      "process_tree_rss_bytes": 247316480,
+      "process_tree_swap_bytes": 3149824,
+      "process_tree_cpu_percent": 100.1,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21163,
+        21169,
+        21170,
+        21171,
+        21164,
+        21165
+      ]
+    },
+    {
+      "elapsed_s": 254.85116210499996,
+      "temperature_max_c": 87.497,
+      "mem_available_bytes": 3061227520,
+      "process_tree_rss_bytes": 130686976,
+      "process_tree_swap_bytes": 3149824,
+      "process_tree_cpu_percent": 100.4,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21163,
+        21169,
+        21170,
+        21171,
+        21164
+      ]
+    },
+    {
+      "elapsed_s": 255.89647725999998,
+      "temperature_max_c": 86.258,
+      "mem_available_bytes": 3106238464,
+      "process_tree_rss_bytes": 284946432,
+      "process_tree_swap_bytes": 3141632,
+      "process_tree_cpu_percent": 99.8,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21169,
+        21184,
+        21185,
+        21186,
+        21170,
+        21171
+      ]
+    },
+    {
+      "elapsed_s": 256.95160870199993,
+      "temperature_max_c": 86.73,
+      "mem_available_bytes": 3183382528,
+      "process_tree_rss_bytes": 205504512,
+      "process_tree_swap_bytes": 3141632,
+      "process_tree_cpu_percent": 99.9,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21184,
+        21323,
+        21325,
+        21328,
+        21185,
+        21186
+      ]
+    },
+    {
+      "elapsed_s": 258.0204574539998,
+      "temperature_max_c": 93.397,
+      "mem_available_bytes": 3092267008,
+      "process_tree_rss_bytes": 302239744,
+      "process_tree_swap_bytes": 3141632,
+      "process_tree_cpu_percent": 201.7,
+      "process_tree_pids": [
+        18391,
+        18527,
+        18528,
+        21184,
+        21323,
+        21325,
+        21328,
+        21185,
+        21186
+      ]
+    }
+  ],
+  "inference_executed": false
+}

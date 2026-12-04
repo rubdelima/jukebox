@@ -1,0 +1,169 @@
+From https://github.com/KittenML/kitten-tts-2-cpp
+ * branch            2b9912e72245f5597c664d2be44a6e7ba0a3f293 -> FETCH_HEAD
+HEAD is now at 2b9912e Update pyproject.toml
+M	tools/kitten-tts/CMakeLists.txt
+Prepared resident host; no compilation, model loading or inference performed.
+CMAKE_BUILD_TYPE=Release
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- GGML_SYSTEM_ARCH: ARM
+-- Including CPU backend
+-- ARM detected
+-- ARM detected flags: -mcpu=cortex-a76.cortex-a55+crc+crypto
+-- Checking for ARM features using flags:
+--   -U__ARM_FEATURE_MATMUL_INT8
+--   -U__ARM_FEATURE_SVE
+--   -U__ARM_FEATURE_SME
+--   -mcpu=cortex-a76.cortex-a55+crc+crypto+dotprod+noi8mm+nosve+nosme
+-- Adding CPU backend variant ggml-cpu: -U__ARM_FEATURE_MATMUL_INT8;-U__ARM_FEATURE_SVE;-U__ARM_FEATURE_SME;-mcpu=cortex-a76.cortex-a55+crc+crypto+dotprod+noi8mm+nosve+nosme 
+-- ggml version: 0.18.1
+-- ggml commit:  2b9912e
+CMake Warning at /home/orangepi/jukebox/benchmarks/tts/envs/arm-cpp/lib/python3.12/site-packages/torch/share/cmake/Torch/TorchConfig.cmake:22 (message):
+  static library kineto_LIBRARY-NOTFOUND not found.
+Call Stack (most recent call first):
+  /home/orangepi/jukebox/benchmarks/tts/envs/arm-cpp/lib/python3.12/site-packages/torch/share/cmake/Torch/TorchConfig.cmake:125 (append_torchlib_if_found)
+  tools/kitten-tts/CMakeLists.txt:1 (find_package)
+
+
+-- Generating embedded license file for target: llama-app
+-- Configuring done (1.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/build-arm
+[0/2] Re-checking globbed directories...
+[1/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/mellum.cpp for CXX dependencies
+[2/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/maple.cpp for CXX dependencies
+[3/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/minicpm.cpp for CXX dependencies
+[4/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/mimo2.cpp for CXX dependencies
+[5/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/minimax-m2.cpp for CXX dependencies
+[6/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/minicpm3.cpp for CXX dependencies
+[7/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/minimax-m3.cpp for CXX dependencies
+[8/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/mistral3.cpp for CXX dependencies
+[9/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/mistral4.cpp for CXX dependencies
+[10/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/modern-bert.cpp for CXX dependencies
+[11/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/mpt.cpp for CXX dependencies
+[12/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/nanbeige.cpp for CXX dependencies
+[13/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/nemotron-h-moe.cpp for CXX dependencies
+[14/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/nemotron-h.cpp for CXX dependencies
+[15/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/nemotron.cpp for CXX dependencies
+[16/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/neo-bert.cpp for CXX dependencies
+[17/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/nomic-bert-moe.cpp for CXX dependencies
+[18/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/nomic-bert.cpp for CXX dependencies
+[19/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/olmo.cpp for CXX dependencies
+[20/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/olmo2.cpp for CXX dependencies
+[21/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/olmoe.cpp for CXX dependencies
+[22/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/openai-moe.cpp for CXX dependencies
+[23/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/openelm.cpp for CXX dependencies
+[24/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/orion.cpp for CXX dependencies
+[25/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/paddleocr.cpp for CXX dependencies
+[26/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/pangu-embed.cpp for CXX dependencies
+[27/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/phi2.cpp for CXX dependencies
+[28/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/phi3.cpp for CXX dependencies
+[29/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/phimoe.cpp for CXX dependencies
+[30/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/plamo.cpp for CXX dependencies
+[31/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/plamo2.cpp for CXX dependencies
+[32/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/plamo3.cpp for CXX dependencies
+[33/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/plm.cpp for CXX dependencies
+[34/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen.cpp for CXX dependencies
+[35/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen2.cpp for CXX dependencies
+[36/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen2moe.cpp for CXX dependencies
+[37/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen2vl.cpp for CXX dependencies
+[38/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen3.cpp for CXX dependencies
+[39/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen35.cpp for CXX dependencies
+[40/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen35moe.cpp for CXX dependencies
+[41/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen3moe.cpp for CXX dependencies
+[42/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen3next.cpp for CXX dependencies
+[43/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen3tts.cpp for CXX dependencies
+[44/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen3vl.cpp for CXX dependencies
+[45/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/qwen3vlmoe.cpp for CXX dependencies
+[46/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/refact.cpp for CXX dependencies
+[47/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/rnd1.cpp for CXX dependencies
+[48/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/rwkv6-base.cpp for CXX dependencies
+[49/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/rwkv6.cpp for CXX dependencies
+[50/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/rwkv6qwen2.cpp for CXX dependencies
+[51/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/rwkv7-base.cpp for CXX dependencies
+[52/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/rwkv7.cpp for CXX dependencies
+[53/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/seed-oss.cpp for CXX dependencies
+[54/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/smallthinker.cpp for CXX dependencies
+[55/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/smollm3.cpp for CXX dependencies
+[56/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/stablelm.cpp for CXX dependencies
+[57/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/starcoder.cpp for CXX dependencies
+[58/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/starcoder2.cpp for CXX dependencies
+[59/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/step35.cpp for CXX dependencies
+[60/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/t5.cpp for CXX dependencies
+[61/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/t5encoder.cpp for CXX dependencies
+[62/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/talkie.cpp for CXX dependencies
+[63/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/wavtokenizer-dec.cpp for CXX dependencies
+[64/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/src/models/xverse.cpp for CXX dependencies
+[65/336] Generating CXX dyndep file src/CMakeFiles/llama.dir/CXX.dd
+[66/336] Scanning /home/orangepi/jukebox/benchmarks/tts/vendor/kitten-tts-2-cpp/build-arm/common/build-info.cpp for CXX dependencies
+[67/336] Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o
+[68/336] Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+[69/336] Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o
+[70/336] Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o
+[71/336] Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o
+[72/336] Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+[73/336] Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o
+[74/336] Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+[75/336] Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+[76/336] Building CXX object src/CMakeFiles/llama.dir/llama-impl.cpp.o
+[77/336] Building CXX object src/CMakeFiles/llama.dir/llama-io.cpp.o
+[78/336] Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o
+[79/336] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o
+[80/336] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o
+[81/336] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o
+[82/336] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o
+[83/336] Building CXX object src/CMakeFiles/llama.dir/llama-memory.cpp.o
+[84/336] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o
+[85/336] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o
+[86/336] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o
+[87/336] Building CXX object src/CMakeFiles/llama.dir/llama-mmap.cpp.o
+[88/336] Building CXX object src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o
+[89/336] Building CXX object src/CMakeFiles/llama.dir/llama-model-saver.cpp.o
+[90/336] Building CXX object src/CMakeFiles/llama.dir/llama-model-loader.cpp.o
+[91/336] Building CXX object src/CMakeFiles/llama.dir/llama-model.cpp.o
+[92/336] Building CXX object src/CMakeFiles/llama.dir/llama-quant.cpp.o
+[93/336] Building CXX object src/CMakeFiles/llama.dir/llama-sampler.cpp.o
+[94/336] Building CXX object src/CMakeFiles/llama.dir/unicode-data.cpp.o
+[95/336] Building CXX object src/CMakeFiles/llama.dir/llama-vocab.cpp.o
+[96/336] Building CXX object src/CMakeFiles/llama.dir/models/afmoe.cpp.o
+[97/336] Building CXX object src/CMakeFiles/llama.dir/models/apertus.cpp.o
+[98/336] Building CXX object src/CMakeFiles/llama.dir/models/arcee.cpp.o
+[99/336] Building CXX object src/CMakeFiles/llama.dir/models/arctic.cpp.o
+[100/336] Building CXX object src/CMakeFiles/llama.dir/models/arwkv7.cpp.o
+[101/336] Building CXX object src/CMakeFiles/llama.dir/models/baichuan.cpp.o
+[102/336] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o
+[103/336] Building CXX object src/CMakeFiles/llama.dir/models/bailingmoe.cpp.o
+[104/336] Building CXX object src/CMakeFiles/llama.dir/models/bailingmoe2.cpp.o
+[105/336] Building CXX object src/CMakeFiles/llama.dir/models/bert.cpp.o
+[106/336] Building CXX object src/CMakeFiles/llama.dir/models/bitnet.cpp.o
+[107/336] Building CXX object src/CMakeFiles/llama.dir/models/bloom.cpp.o
+[108/336] Building CXX object src/CMakeFiles/llama.dir/models/chameleon.cpp.o
+[109/336] Building CXX object src/CMakeFiles/llama.dir/models/chatglm.cpp.o
+[110/336] Building CXX object src/CMakeFiles/llama.dir/models/codeshell.cpp.o
+[111/336] Building CXX object src/CMakeFiles/llama.dir/models/cogvlm.cpp.o
+[112/336] Building CXX object src/CMakeFiles/llama.dir/models/cohere2.cpp.o
+[113/336] Building CXX object src/CMakeFiles/llama.dir/models/cohere2moe.cpp.o
+[114/336] Building CXX object src/CMakeFiles/llama.dir/models/command-r.cpp.o
+[115/336] Building CXX object src/CMakeFiles/llama.dir/models/dbrx.cpp.o
+[116/336] Building CXX object src/CMakeFiles/llama.dir/models/deci.cpp.o
+[117/336] Building CXX object src/CMakeFiles/llama.dir/models/deepseek.cpp.o
+[118/336] Building CXX object src/CMakeFiles/llama.dir/models/deepseek2.cpp.o
+[119/336] Building CXX object src/CMakeFiles/llama.dir/models/deepseek2ocr.cpp.o
+[120/336] Building CXX object src/CMakeFiles/llama.dir/models/deepseek32.cpp.o
+[121/336] Building CXX object src/CMakeFiles/llama.dir/models/deepseek4.cpp.o
+[122/336] Building CXX object src/CMakeFiles/llama.dir/models/delta-net-base.cpp.o
+[123/336] Building CXX object src/CMakeFiles/llama.dir/models/dflash.cpp.o
+[124/336] Building CXX object src/CMakeFiles/llama.dir/models/dots1.cpp.o
+[125/336] Building CXX object src/CMakeFiles/llama.dir/models/dream.cpp.o
+[126/336] Building CXX object src/CMakeFiles/llama.dir/models/eagle3.cpp.o
+[127/336] Building CXX object src/CMakeFiles/llama.dir/models/ernie4-5-moe.cpp.o
+[128/336] Building CXX object src/CMakeFiles/llama.dir/models/ernie4-5.cpp.o
+[129/336] Building CXX object src/CMakeFiles/llama.dir/models/eurobert.cpp.o
+[130/336] Building CXX object src/CMakeFiles/llama.dir/models/exaone-moe.cpp.o
+[131/336] Building CXX object src/CMakeFiles/llama.dir/models/exaone.cpp.o
+[132/336] Building CXX object src/CMakeFiles/llama.dir/models/exaone4.cpp.o
+[133/336] Building CXX object src/CMakeFiles/llama.dir/models/falcon-h1.cpp.o
+[134/336] Building CXX object src/CMakeFiles/llama.dir/models/falcon.cpp.o
+[135/336] Building CXX object src/CMakeFiles/llama.dir/models/gemma-embedding.cpp.o
+[136/336] Building CXX object src/CMakeFiles/llama.dir/models/gemma.cpp.o
+ninja: build stopped: interrupted by user.

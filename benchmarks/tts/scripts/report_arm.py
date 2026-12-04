@@ -10,6 +10,8 @@ MODELS = {'supertonic3': 'Supertonic 3', 'kitten-2-mini': 'Kitten Mini INT4',
 
 
 def main():
+    cooling_path = ARM / 'cooling-context.json'
+    cooling = json.loads(cooling_path.read_text()) if cooling_path.exists() else None
     summaries = []
     for path in sorted((ARM / 'summary').glob('*.json')):
         data = json.loads(path.read_text())
@@ -43,14 +45,26 @@ def main():
             if preflight.exists():
                 item.update(status='RESOURCE_BLOCKED', source=str(preflight.relative_to(ROOT)),
                             preflight=json.loads(preflight.read_text()))
+            elif model == 'kitten-2-ternary-cpp' and (ARM / 'build/kitten-cpp.json').exists():
+                build = json.loads((ARM / 'build/kitten-cpp.json').read_text())
+                if build.get('reason') == 'TEMPERATURE_LIMIT':
+                    item.update(status='BUILD_ABORTED_TEMPERATURE', inference_executed=False,
+                                source='benchmarks/tts/arm/build/kitten-cpp.json')
             table.append(f"| {label} | {item['status']} | — | — | — | — |")
         results.append(item)
     (ARM / 'results.json').write_text(json.dumps(dict(threads=8, cpus=list(range(8)),
         warmup_excluded=True, model_loading_excluded=True, measured_calls_per_complete_run=3,
-        models=results), indent=2, ensure_ascii=False)+'\n')
+        cooling_context=cooling, models=results), indent=2, ensure_ascii=False)+'\n')
     text = '''# Orange Pi: resultados dos modelos selecionados
 
-Medições reais na Orange Pi 4 Pro A733, Linux ARM64, 4 GB de RAM. Oito threads,
+**Refrigeração variável:** o usuário informou que a bateria do ventilador acabou
+durante os testes; as primeiras execuções tinham ventilação. O instante da mudança
+é desconhecido. Os tempos abaixo são observações reais, mas a comparação entre
+modelos e quantidades de threads é provisória. É preciso repetir com refrigeração
+estável. A ausência de queda na frequência amostrada não exclui outros efeitos
+do aquecimento. Não foi atribuído estado ligado/desligado a cada chamada.
+
+Medições na Orange Pi 4 Pro A733, Linux ARM64, 4 GB de RAM. Oito threads,
 afinidade nos oito núcleos (0–7), serviços existentes da placa mantidos ativos.
 Uma frase BASE de 20 palavras em português, três chamadas medidas por modelo no
 mesmo processo residente. Carga e aquecimento ficam fora do tempo de inferência.
@@ -93,6 +107,12 @@ Originais WAV em `audio/`; métricas brutas em `metrics/`; resumos em `summary/`
 Os áudios são preservados sem filtros nem normalização externa. A qualidade
 perceptiva não foi pontuada automaticamente. Compilação não integra o tempo de
 geração. Este benchmark mede processos residentes; não instala uma API nova.
+
+O build C++ foi interrompido pelo limite de temperatura, antes de qualquer
+inferência Ternary na placa. Os objetos compilados permanecem no diretório
+`vendor/kitten-tts-2-cpp/build-arm/`; a próxima compilação é incremental. O
+usuário só poderá restaurar a ventilação mais tarde. Nenhum processo pesado
+de teste ficou ativo aguardando isso.
 
 Regenerar este relatório: `python3 benchmarks/tts/scripts/report_arm.py`.
 '''

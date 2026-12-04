@@ -1,6 +1,13 @@
 # Orange Pi: resultados dos modelos selecionados
 
-Medições reais na Orange Pi 4 Pro A733, Linux ARM64, 4 GB de RAM. Oito threads,
+**Refrigeração variável:** o usuário informou que a bateria do ventilador acabou
+durante os testes; as primeiras execuções tinham ventilação. O instante da mudança
+é desconhecido. Os tempos abaixo são observações reais, mas a comparação entre
+modelos e quantidades de threads é provisória. É preciso repetir com refrigeração
+estável. A ausência de queda na frequência amostrada não exclui outros efeitos
+do aquecimento. Não foi atribuído estado ligado/desligado a cada chamada.
+
+Medições na Orange Pi 4 Pro A733, Linux ARM64, 4 GB de RAM. Oito threads,
 afinidade nos oito núcleos (0–7), serviços existentes da placa mantidos ativos.
 Uma frase BASE de 20 palavras em português, três chamadas medidas por modelo no
 mesmo processo residente. Carga e aquecimento ficam fora do tempo de inferência.
@@ -11,7 +18,7 @@ Ternary C++ usa dois aquecimentos; os demais usam um.
 | Supertonic 3 | 11.80 (10.95–32.68) | 9.47 | 571 | 0 | 82.6 |
 | Kitten Mini INT4 | 17.69 (17.68–18.15) | 7.75 | 548 | 0 | 77.4 |
 | Pocket TTS PT 6l | 38.84 (38.42–40.47) | 7.28 | 952 | 0 | 81.4 |
-| Kitten Ternary C++ | NOT_MEASURED | — | — | — | — |
+| Kitten Ternary C++ | BUILD_ABORTED_TEMPERATURE | — | — | — | — |
 | Chatterbox Multilingual V3 | RESOURCE_BLOCKED | — | — | — | — |
 | OmniVoice INT8 | RESOURCE_BLOCKED | — | — | — | — |
 
@@ -48,5 +55,11 @@ Originais WAV em `audio/`; métricas brutas em `metrics/`; resumos em `summary/`
 Os áudios são preservados sem filtros nem normalização externa. A qualidade
 perceptiva não foi pontuada automaticamente. Compilação não integra o tempo de
 geração. Este benchmark mede processos residentes; não instala uma API nova.
+
+O build C++ foi interrompido pelo limite de temperatura, antes de qualquer
+inferência Ternary na placa. Os objetos compilados permanecem no diretório
+`vendor/kitten-tts-2-cpp/build-arm/`; a próxima compilação é incremental. O
+usuário só poderá restaurar a ventilação mais tarde. Nenhum processo pesado
+de teste ficou ativo aguardando isso.
 
 Regenerar este relatório: `python3 benchmarks/tts/scripts/report_arm.py`.
