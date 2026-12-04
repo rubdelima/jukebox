@@ -2,13 +2,39 @@
 
 A tela inicial contém somente **10 áudios em português, cerca de 84 segundos no total**. Abra `python3 benchmarks/tts/scripts/serve.py` e acesse http://127.0.0.1:8877. Marque as vozes que quiser explorar. A bateria extensa está interrompida; medições e originais já produzidos continuam preservados. A avaliação técnica completa fica no link avançado.
 
-Esta etapa roda no notebook. Os áudios WAV originais ficam em `audio/` para comparação; os pesos ficam separados em `models/`. Nenhum teste deste benchmark precisa acessar a Orange Pi. A avaliação de naturalidade, sotaque, identidade e emoções pertence ao ouvinte.
+A seleção inicial e suas métricas rodam no notebook. A etapa posterior, autorizada pelo usuário, mede os selecionados na Orange Pi e preserva os resultados separadamente em `arm/`. Os áudios WAV originais ficam em `audio/` para comparação; os pesos ficam separados em `models/`. A avaliação de naturalidade, sotaque, identidade e emoções pertence ao ouvinte.
 
 Os 10 candidatos são Supertonic 3, Pocket TTS Multilingual, Kitten 2 Pico/Nano/Mini/Ternary, Kokoro 82M int8, Piper medium, Chatterbox Multilingual V3 e OmniVoice. `pocket24l` é a variante adicional com português de 24 camadas; inglês permanece no checkpoint padrão. Temperaturas e int8 do Pocket são configurações distintas.
 
 As variantes `omnivoice-int8`, `pocket-int8` e `kitten-2-ternary-cpp` mantêm os baselines separados. OmniVoice int8 aplica o helper local apenas no transformer, com codec FP32; Pocket int8 usa o controle nativo, com atenção/FFN quantizados. Os arquivos originais continuam iguais. `research/cpu_variants.json` declara o escopo de cada variante.
 
 ## Preparação
+
+### Orange Pi (Linux ARM64)
+
+Com os pesos dos manifestos ARM já transferidos para `models/`, prepare os ambientes CPU:
+
+```bash
+bash benchmarks/tts/scripts/setup_arm_small.sh --only all
+bash benchmarks/tts/scripts/setup_arm_kitten.sh mini
+bash benchmarks/tts/scripts/setup_arm_kitten.sh cpp
+```
+
+Uma frase em português, um aquecimento e três inferências no mesmo processo, com oito threads e acesso aos oito núcleos:
+
+```bash
+benchmarks/tts/envs/arm-supertonic3/bin/python benchmarks/tts/scripts/benchmark_arm.py \
+  --config benchmarks/tts/configs/arm/supertonic3.json \
+  --threads 8 --cpus 0,1,2,3,4,5,6,7 --max-temp 90 --timeout 600
+```
+
+Troque a configuração por `kitten-2-mini.json` ou `pocket.json`. Para o host nativo, compile com `benchmarks/tts/envs/arm-supertonic3/bin/python benchmarks/tts/scripts/build_arm_guarded.py --jobs 2` e use `kitten-2-ternary-cpp.json` com dois aquecimentos. A compilação usa a mesma trava de inferência para não disputar CPU com as medições.
+
+Os JSONs em `arm/summary/` separam carga, inferência medida, pico de RSS durante inferência, pico total, swap e temperatura. As tentativas com uma thread são referências separadas; não representam o desempenho paralelo. O monitor encerra apenas o processo de teste quando atinge o limite configurado. Na configuração observada da placa, os pontos passivos do kernel são 70/90 °C e o crítico é 110 °C. Isso não garante ausência de redução de frequência: consulte o CSV de cada execução. A NPU não participa destes testes.
+
+OmniVoice INT8 e Chatterbox V3 exigem a verificação `arm_reference_preflight.py` antes de uma carga nova. O pico observado dos carregadores padrão no notebook excedeu a RAM física desta placa de 4 GB; uma reprovação dessa verificação não é uma medição de inferência na Orange Pi.
+
+### Notebook
 
 Na raiz do repositório, com `uv` instalado:
 

@@ -1,0 +1,8 @@
+{
+  "id": "supertonic3",
+  "adapter": "benchmarks.tts.adapters.supertonic3",
+  "model_dir": "/home/orangepi/jukebox/benchmarks/tts/models/supertonic3",
+  "python": "/home/orangepi/jukebox/benchmarks/tts/envs/arm-supertonic3/bin/python",
+  "device": "cpu",
+  "options": {}
+}

@@ -1,0 +1,188 @@
+{
+  "threads": 8,
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "warmup_excluded": true,
+  "model_loading_excluded": true,
+  "measured_calls_per_complete_run": 3,
+  "models": [
+    {
+      "model": "supertonic3",
+      "label": "Supertonic 3",
+      "status": "PASS",
+      "source": "benchmarks/tts/arm/summary/supertonic3_20261204T093421_13205.json",
+      "statistics": {
+        "generation_s": {
+          "n": 3,
+          "min": 10.948801008000032,
+          "median": 11.797292196000058,
+          "max": 32.675136396000084
+        },
+        "synthesis_excluding_reference_s": {
+          "n": 3,
+          "min": 10.948801008000032,
+          "median": 11.797292196000058,
+          "max": 32.675136396000084
+        },
+        "audio_duration_s": {
+          "n": 3,
+          "min": 9.47374149659864,
+          "median": 9.47374149659864,
+          "max": 9.47374149659864
+        },
+        "rtf": {
+          "n": 3,
+          "min": 1.1556997847081836,
+          "median": 1.245262201869836,
+          "max": 3.4490213193732853
+        },
+        "first_audio_s": {
+          "n": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        }
+      },
+      "inference_peak_rss_bytes": 570724352,
+      "inference_peak_swap_bytes": 0,
+      "overall_peak_rss_bytes": 570724352,
+      "maximum_temperature_c": 82.6,
+      "reason": null
+    },
+    {
+      "model": "kitten-2-mini",
+      "label": "Kitten Mini INT4",
+      "status": "PASS",
+      "source": "benchmarks/tts/arm/summary/kitten-2-mini_20261204T093532_14992.json",
+      "statistics": {
+        "generation_s": {
+          "n": 3,
+          "min": 17.67921727600003,
+          "median": 17.68702964900001,
+          "max": 18.152816222999945
+        },
+        "synthesis_excluding_reference_s": {
+          "n": 3,
+          "min": 17.67921727600003,
+          "median": 17.68702964900001,
+          "max": 18.152816222999945
+        },
+        "audio_duration_s": {
+          "n": 3,
+          "min": 7.75,
+          "median": 7.75,
+          "max": 7.75
+        },
+        "rtf": {
+          "n": 3,
+          "min": 2.281189325935488,
+          "median": 2.2821973740645176,
+          "max": 2.342298867483864
+        },
+        "first_audio_s": {
+          "n": 3,
+          "min": 17.6789689819999,
+          "median": 17.686563728000124,
+          "max": 18.152556928999957
+        }
+      },
+      "inference_peak_rss_bytes": 547790848,
+      "inference_peak_swap_bytes": 0,
+      "overall_peak_rss_bytes": 547790848,
+      "maximum_temperature_c": 77.408,
+      "reason": null
+    },
+    {
+      "model": "pocket",
+      "label": "Pocket TTS PT 6l",
+      "status": "PASS",
+      "source": "benchmarks/tts/arm/summary/pocket_20261204T093649_13204.json",
+      "statistics": {
+        "generation_s": {
+          "n": 3,
+          "min": 38.42449331800003,
+          "median": 38.835408326000106,
+          "max": 40.46882247999997
+        },
+        "synthesis_excluding_reference_s": {
+          "n": 3,
+          "min": 38.42449331800003,
+          "median": 38.835408326000106,
+          "max": 40.46882247999997
+        },
+        "audio_duration_s": {
+          "n": 3,
+          "min": 7.28,
+          "median": 7.28,
+          "max": 7.52
+        },
+        "rtf": {
+          "n": 3,
+          "min": 5.27808974148352,
+          "median": 5.3345341107143005,
+          "max": 5.381492351063827
+        },
+        "first_audio_s": {
+          "n": 3,
+          "min": 1.0659328829999595,
+          "median": 1.08820206900009,
+          "max": 1.3375437370000327
+        }
+      },
+      "inference_peak_rss_bytes": 951963648,
+      "inference_peak_swap_bytes": 0,
+      "overall_peak_rss_bytes": 951963648,
+      "maximum_temperature_c": 81.361,
+      "reason": null
+    },
+    {
+      "model": "kitten-2-ternary-cpp",
+      "label": "Kitten Ternary C++",
+      "status": "NOT_MEASURED"
+    },
+    {
+      "model": "chatterbox-v3",
+      "label": "Chatterbox Multilingual V3",
+      "status": "RESOURCE_BLOCKED",
+      "source": "benchmarks/tts/arm/preflight/chatterbox-v3.json",
+      "preflight": {
+        "model": "chatterbox-v3",
+        "status": "RESOURCE_BLOCKED",
+        "physical_total_bytes": 4034035712,
+        "physical_available_bytes": 3031158784,
+        "notebook_observed_peak_rss_bytes": 7058518016,
+        "safety_reserve_bytes": 536870912,
+        "swap_counted_as_capacity": false,
+        "model_loaded": false,
+        "scope": "Conservative gate from observed notebook stock-loader peak; not an ARM measurement or prediction of steady-state RAM",
+        "next_action": "Do not launch the stock loader. Record RESOURCE_BLOCKED or validate a separate lower-memory loader first."
+      }
+    },
+    {
+      "model": "omnivoice-int8",
+      "label": "OmniVoice INT8",
+      "status": "RESOURCE_BLOCKED",
+      "source": "benchmarks/tts/arm/preflight/omnivoice-int8.json",
+      "preflight": {
+        "model": "omnivoice-int8",
+        "status": "RESOURCE_BLOCKED",
+        "physical_total_bytes": 4034035712,
+        "physical_available_bytes": 3031793664,
+        "notebook_observed_peak_rss_bytes": 7394656256,
+        "safety_reserve_bytes": 536870912,
+        "swap_counted_as_capacity": false,
+        "model_loaded": false,
+        "scope": "Conservative gate from observed notebook stock-loader peak; not an ARM measurement or prediction of steady-state RAM",
+        "next_action": "Do not launch the stock loader. Record RESOURCE_BLOCKED or validate a separate lower-memory loader first."
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": -1, "generation_s": 10.815096246000053}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 10.948801008000032}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 1, "generation_s": 11.797292196000058}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 2, "generation_s": 32.675136396000084}
+RESULTS=/home/orangepi/jukebox/benchmarks/tts/arm/metrics/supertonic3_cpu_t8_base_fdb11117.jsonl

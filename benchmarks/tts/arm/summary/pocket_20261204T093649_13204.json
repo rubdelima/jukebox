@@ -1,0 +1,264 @@
+{
+  "model": "pocket",
+  "status": "PASS",
+  "reason": null,
+  "error": null,
+  "worker_returncode": 0,
+  "command": [
+    "/home/orangepi/jukebox/benchmarks/tts/envs/arm-pocket/bin/python",
+    "/home/orangepi/jukebox/benchmarks/tts/scripts/worker.py",
+    "--config",
+    "/home/orangepi/jukebox/benchmarks/tts/arm/configs/pocket_20261204T093649_13204.json",
+    "--phase",
+    "base",
+    "--languages",
+    "pt-br",
+    "--threads",
+    "8",
+    "--device",
+    "cpu",
+    "--repeats",
+    "3",
+    "--state-file",
+    "/home/orangepi/jukebox/benchmarks/tts/arm/state/pocket.json",
+    "--output-root",
+    "/home/orangepi/jukebox/benchmarks/tts/arm"
+  ],
+  "elapsed_including_load_and_warmup_s": 168.84857270800012,
+  "queue_wait_s": 0.2245980690001943,
+  "limits": {
+    "max_temperature_c": 90.0,
+    "min_mem_available_bytes": 67108864,
+    "timeout_s": 600.0
+  },
+  "hardware": {
+    "platform": "Linux-6.6.98-sun60iw2-aarch64-with-glibc2.41",
+    "architecture": "aarch64",
+    "hostname": "orangepi4pro",
+    "python": "3.12.16",
+    "cpu_count_logical": 8,
+    "cpu_count_physical": 8,
+    "cpu_pinning": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "inherited_by_descendants": true,
+    "supervisor_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "system_memory_total_bytes": 4034035712,
+    "system_swap_total_bytes": 2017013760,
+    "proc_cpuinfo": "processor\t: 0\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 1\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 2\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 3\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 4\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 5\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x2\nCPU part\t: 0xd05\nCPU revision\t: 0\n\nprocessor\t: 6\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x4\nCPU part\t: 0xd0b\nCPU revision\t: 1\n\nprocessor\t: 7\nBogoMIPS\t: 48.00\nFeatures\t: fp asimd aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x4\nCPU part\t: 0xd0b\nCPU revision\t: 1\n\n"
+  },
+  "worker_rows": [
+    "/home/orangepi/jukebox/benchmarks/tts/arm/metrics/pocket_cpu_t8_base_1f91f490.jsonl"
+  ],
+  "monitor_csv": "/home/orangepi/jukebox/benchmarks/tts/arm/metrics/pocket_20261204T093649_13204_monitor.csv",
+  "log": "/home/orangepi/jukebox/benchmarks/tts/arm/logs/pocket_20261204T093649_13204.log",
+  "sample_interval_s": 0.2,
+  "overall_peak_rss_bytes": 951963648,
+  "overall_peak_swap_bytes": 0,
+  "measured_synthesis_peak_rss_bytes": 951963648,
+  "measured_synthesis_peak_swap_bytes": 0,
+  "maximum_temperature_c": 81.361,
+  "cpu_frequency_note": "Sampled current frequency, not a claim of sustained clock or NPU acceleration",
+  "measured_repeats": [
+    0,
+    1,
+    2
+  ],
+  "per_inference": [
+    {
+      "repeat": 0,
+      "audio": "audio/pocket/pt-br/pocket_pt-br_BASE_E00_cpu-t8-base-r0-1f91f490.wav",
+      "generation_s": 40.46882247999997,
+      "synthesis_excluding_reference_s": 40.46882247999997,
+      "audio_duration_s": 7.52,
+      "rtf": 5.381492351063827,
+      "first_audio_s": 1.3375437370000327
+    },
+    {
+      "repeat": 1,
+      "audio": "audio/pocket/pt-br/pocket_pt-br_BASE_E00_cpu-t8-base-r1-1f91f490.wav",
+      "generation_s": 38.835408326000106,
+      "synthesis_excluding_reference_s": 38.835408326000106,
+      "audio_duration_s": 7.28,
+      "rtf": 5.3345341107143005,
+      "first_audio_s": 1.08820206900009
+    },
+    {
+      "repeat": 2,
+      "audio": "audio/pocket/pt-br/pocket_pt-br_BASE_E00_cpu-t8-base-r2-1f91f490.wav",
+      "generation_s": 38.42449331800003,
+      "synthesis_excluding_reference_s": 38.42449331800003,
+      "audio_duration_s": 7.28,
+      "rtf": 5.27808974148352,
+      "first_audio_s": 1.0659328829999595
+    }
+  ],
+  "statistics": {
+    "generation_s": {
+      "n": 3,
+      "min": 38.42449331800003,
+      "median": 38.835408326000106,
+      "max": 40.46882247999997
+    },
+    "synthesis_excluding_reference_s": {
+      "n": 3,
+      "min": 38.42449331800003,
+      "median": 38.835408326000106,
+      "max": 40.46882247999997
+    },
+    "audio_duration_s": {
+      "n": 3,
+      "min": 7.28,
+      "median": 7.28,
+      "max": 7.52
+    },
+    "rtf": {
+      "n": 3,
+      "min": 5.27808974148352,
+      "median": 5.3345341107143005,
+      "max": 5.381492351063827
+    },
+    "first_audio_s": {
+      "n": 3,
+      "min": 1.0659328829999595,
+      "median": 1.08820206900009,
+      "max": 1.3375437370000327
+    }
+  },
+  "load_records": [
+    {
+      "model": "pocket",
+      "device": "cpu",
+      "threads": 8,
+      "phase": "base",
+      "architecture": "aarch64",
+      "hostname": "orangepi4pro",
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "timestamp": "2026-12-04T09:36:52+0000",
+      "config": {
+        "id": "pocket",
+        "adapter": "benchmarks.tts.adapters.pocket",
+        "model_dir": "/home/orangepi/jukebox/benchmarks/tts/models/pocket",
+        "python": "/home/orangepi/jukebox/benchmarks/tts/envs/arm-pocket/bin/python",
+        "device": "cpu",
+        "options": {
+          "languages": [
+            "pt"
+          ]
+        }
+      },
+      "kind": "load",
+      "status": "PASS",
+      "load_s": 6.112520469999936,
+      "process_peak_rss_bytes": 970240000,
+      "metadata": {
+        "model": "kyutai/pocket-tts-without-voice-cloning",
+        "runtime": "pocket-tts==4.0.1 / PyTorch",
+        "precision": "float32",
+        "checkpoint_storage_precision": "bfloat16",
+        "parameter_count": 109501826,
+        "parameter_count_by_language": {
+          "pt": 109501826
+        },
+        "floating_parameter_count_by_language": {
+          "pt": 109501826
+        },
+        "parameter_accounting_by_language": {
+          "pt": {
+            "total_parameters": 109501826,
+            "floating_parameters": 109501826,
+            "registered_parameters": 109501826,
+            "packed_weight_parameters": 0,
+            "packed_bias_parameters": 0,
+            "components": {
+              "model": {
+                "total_parameters": 109501826,
+                "floating_parameters": 109501826,
+                "registered_parameters": 109501826,
+                "packed_weight_parameters": 0,
+                "packed_bias_parameters": 0
+              }
+            },
+            "method": "unique registered tensor elements plus unregistered callable packed weight()/bias(); shared modules counted once"
+          }
+        },
+        "parameter_count_note": "Includes registered parameters and packed quantized weights/biases; excludes runtime state and voice caches. Earlier int8 smoke metadata counted only registered parameters and underreported total size.",
+        "reference_preparation_during_load_s": {
+          "pt": 0.0031548239999210637
+        },
+        "voices": {
+          "pt": "rafael",
+          "en": "charles"
+        },
+        "conditions": [
+          "neutral"
+        ],
+        "events": [],
+        "streaming": true,
+        "native_control_tests": [],
+        "startup_control_tests": [
+          {
+            "id": "temp-04",
+            "config": "pocket-temp-04.json",
+            "native_parameters": {
+              "temp": 0.4
+            }
+          },
+          {
+            "id": "temp-07",
+            "config": "pocket-temp-07.json",
+            "native_parameters": {
+              "temp": 0.7
+            }
+          },
+          {
+            "id": "temp-10",
+            "config": "pocket-temp-10.json",
+            "native_parameters": {
+              "temp": 1.0
+            }
+          },
+          {
+            "id": "dynamic-int8",
+            "config": "pocket-int8.json",
+            "quantization": "int8"
+          }
+        ],
+        "brazilian_portuguese_documented": true,
+        "limits": [
+          "Separate model per language; default load includes both",
+          "Native text formatting may capitalize/add punctuation",
+          "GPU is documented as experimental; dynamic int8 CPU only",
+          "Voice gender/age must be confirmed by listening; not encoded in catalog metadata"
+        ]
+      }
+    }
+  ],
+  "load_excluded_from_inference_statistics": true,
+  "warmup_rows_excluded": 1
+}

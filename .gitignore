@@ -14,3 +14,5 @@ benchmarks/tts/.venvs/
 benchmarks/tts/vendor/
 benchmarks/tts/reports/progress.json
 benchmarks/tts/metrics/worker_states/
+benchmarks/tts/arm/.inference.lock
+benchmarks/tts/arm/state/

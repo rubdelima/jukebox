@@ -1,0 +1,12 @@
+{
+  "id": "pocket",
+  "adapter": "benchmarks.tts.adapters.pocket",
+  "model_dir": "/home/orangepi/jukebox/benchmarks/tts/models/pocket",
+  "python": "/home/orangepi/jukebox/benchmarks/tts/envs/arm-pocket/bin/python",
+  "device": "cpu",
+  "options": {
+    "languages": [
+      "pt"
+    ]
+  }
+}

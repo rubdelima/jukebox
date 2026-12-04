@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/orangepi/jukebox/benchmarks/tts/scripts/worker.py", line 186, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/orangepi/jukebox/benchmarks/tts/scripts/worker.py", line 99, in main
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

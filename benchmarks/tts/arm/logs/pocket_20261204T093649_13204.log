@@ -1,0 +1,6 @@
+{"status": "PASS"}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": -1, "generation_s": 40.00415587900011}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 0, "generation_s": 40.46882247999997}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 1, "generation_s": 38.835408326000106}
+{"status": "PASS", "language": "pt-br", "scenario_id": "BASE", "repeat": 2, "generation_s": 38.42449331800003}
+RESULTS=/home/orangepi/jukebox/benchmarks/tts/arm/metrics/pocket_cpu_t8_base_1f91f490.jsonl

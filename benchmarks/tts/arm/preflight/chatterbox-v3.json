@@ -1,0 +1,12 @@
+{
+  "model": "chatterbox-v3",
+  "status": "RESOURCE_BLOCKED",
+  "physical_total_bytes": 4034035712,
+  "physical_available_bytes": 3031158784,
+  "notebook_observed_peak_rss_bytes": 7058518016,
+  "safety_reserve_bytes": 536870912,
+  "swap_counted_as_capacity": false,
+  "model_loaded": false,
+  "scope": "Conservative gate from observed notebook stock-loader peak; not an ARM measurement or prediction of steady-state RAM",
+  "next_action": "Do not launch the stock loader. Record RESOURCE_BLOCKED or validate a separate lower-memory loader first."
+}

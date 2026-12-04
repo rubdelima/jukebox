@@ -1,0 +1,79 @@
+{
+  "hostname": "orangepi4pro",
+  "architecture": "aarch64",
+  "platform": "Linux-6.6.98-sun60iw2-aarch64-with-glibc2.41",
+  "captured_utc": "2026-12-04T09:41:10.559980+00:00",
+  "thermal": {
+    "thermal_zone2": {
+      "trip_point_0_hyst": "0",
+      "type": "npu_thermal_zone",
+      "trip_point_0_type": "critical",
+      "temp": "63860",
+      "trip_point_0_temp": "110000"
+    },
+    "thermal_zone0": {
+      "trip_point_0_hyst": "2000",
+      "trip_point_2_type": "critical",
+      "trip_point_1_type": "passive",
+      "type": "cpub_thermal_zone",
+      "trip_point_2_temp": "110000",
+      "trip_point_0_type": "passive",
+      "trip_point_2_hyst": "0",
+      "trip_point_1_temp": "90000",
+      "temp": "70623",
+      "trip_point_1_hyst": "2000",
+      "trip_point_0_temp": "70000"
+    },
+    "thermal_zone3": {
+      "trip_point_0_hyst": "2000",
+      "trip_point_2_type": "critical",
+      "trip_point_1_type": "passive",
+      "type": "cpul_thermal_zone",
+      "trip_point_2_temp": "110000",
+      "trip_point_0_type": "passive",
+      "trip_point_2_hyst": "0",
+      "trip_point_1_temp": "90000",
+      "temp": "70092",
+      "trip_point_1_hyst": "2000",
+      "trip_point_0_temp": "70000"
+    },
+    "thermal_zone1": {
+      "trip_point_0_hyst": "0",
+      "type": "ddr_thermal_zone",
+      "trip_point_0_type": "critical",
+      "temp": "64664",
+      "trip_point_0_temp": "110000"
+    },
+    "thermal_zone4": {
+      "trip_point_0_hyst": "0",
+      "trip_point_2_type": "critical",
+      "trip_point_1_type": "passive",
+      "type": "gpu_thermal_zone",
+      "trip_point_2_temp": "110000",
+      "trip_point_0_type": "passive",
+      "trip_point_2_hyst": "0",
+      "trip_point_1_temp": "90000",
+      "temp": "66198",
+      "trip_point_1_hyst": "0",
+      "trip_point_0_temp": "60000"
+    }
+  },
+  "cpufreq_policies": {
+    "policy6": {
+      "related_cpus": "6 7",
+      "scaling_driver": "cpufreq-dt",
+      "scaling_governor": "schedutil",
+      "scaling_available_frequencies": "416000 780000 1014000 1196000 1404000 1508000 1612000 1716000 1794000 1898000 1950000 2002000",
+      "cpuinfo_max_freq": "2002000"
+    },
+    "policy0": {
+      "related_cpus": "0 1 2 3 4 5",
+      "scaling_driver": "cpufreq-dt",
+      "scaling_governor": "ondemand",
+      "scaling_available_frequencies": "416000 780000 1014000 1196000 1404000 1508000 1612000 1716000 1794000",
+      "cpuinfo_max_freq": "1794000"
+    }
+  },
+  "meminfo": "MemTotal:        3939488 kB\nMemFree:          219016 kB\nMemAvailable:    2861104 kB\nBuffers:          104308 kB\nCached:          2475468 kB\nSwapCached:            0 kB\nActive:          1154600 kB\nInactive:        2260248 kB\nActive(anon):       3060 kB\nInactive(anon):   860788 kB\nActive(file):    1151540 kB\nInactive(file):  1399460 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:       1969740 kB\nSwapFree:        1963596 kB\nDirty:               532 kB\nWriteback:             0 kB\nAnonPages:        835140 kB\nMapped:           446508 kB\nShmem:             28776 kB\nKReclaimable:     134540 kB\nSlab:             194840 kB\nSReclaimable:     134540 kB\nSUnreclaim:        60300 kB\nKernelStack:        7516 kB\nPageTables:         9460 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:     3939484 kB\nCommitted_AS:    2798952 kB\nVmallocTotal:   257687552 kB\nVmallocUsed:       32396 kB\nVmallocChunk:          0 kB\nPercpu:             2944 kB\nCmaTotal:          16384 kB\nCmaFree:               4 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\n",
+  "npu_used": false
+}

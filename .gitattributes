@@ -1,3 +1,4 @@
 benchmarks/tts/metrics/*.csv whitespace=cr-at-eol
+benchmarks/tts/arm/metrics/*.csv whitespace=cr-at-eol
 benchmarks/tts/research/vctk-speaker-info-primary.txt -whitespace
 benchmarks/tts/metrics/native_logs/*.log -whitespace
