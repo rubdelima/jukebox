@@ -1,7 +1,14 @@
 """Pure supervisor logic tests: no child process, hardware read, or inference."""
 from benchmarks.tts.scripts.benchmark_arm import (
-    measured_stage, stop_reason, summarize_worker_rows, temperatures,
+    executable_path, measured_stage, stop_reason, summarize_worker_rows, temperatures,
 )
+
+
+def test_python_executable_keeps_virtual_environment_symlink(tmp_path):
+    interpreter = tmp_path / 'env/bin/python'
+    interpreter.parent.mkdir(parents=True)
+    interpreter.symlink_to('/usr/bin/python3')
+    assert executable_path('env/bin/python', tmp_path) == str(interpreter)
 
 
 def test_only_measured_synthesis_state_is_included_in_warm_ram_peak():

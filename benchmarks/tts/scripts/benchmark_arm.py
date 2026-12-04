@@ -23,6 +23,11 @@ def resolve_path(value, root=ROOT):
     return path.resolve() if path.is_absolute() else (root / path).resolve()
 
 
+def executable_path(value, root=ROOT):
+    path = Path(value).expanduser()
+    return os.path.abspath(path if path.is_absolute() else root / path)
+
+
 def read_state(path):
     try:
         return json.loads(path.read_text())
@@ -161,9 +166,22 @@ def main():
     cpus = sorted(set(int(cpu) for cpu in args.cpus.split(',')))
     if not cpus or not set(cpus) <= os.sched_getaffinity(0):
         parser.error('Requested CPUs are outside the current allowed CPU affinity')
+    # Allow the board to cool between separate models; never include this idle
+    # interval in model loading or inference timings.
+    cooling_started = time.monotonic()
+    while True:
+        thermal = temperatures()
+        if not thermal or max(thermal.values()) <= 55:
+            break
+        if time.monotonic() - cooling_started >= 120:
+            print('COOLDOWN_TIMEOUT: board did not return below 55 C; no worker started', flush=True)
+            return 1
+        time.sleep(2)
     config_path = resolve_path(args.config)
     config = json.loads(config_path.read_text())
-    config['python'] = str(resolve_path(config.get('python', '.venv/bin/python')))
+    # Resolving the executable's symlink escapes the virtual environment and
+    # makes Python lose its installed dependencies (uv links to a shared binary).
+    config['python'] = executable_path(config.get('python', '.venv/bin/python'))
     config['model_dir'] = str(resolve_path(config['model_dir']))
     ident = config['id']
     if Path(ident).name != ident or ident in {'.', '..'}:
@@ -193,6 +211,7 @@ def main():
     reason = None
     error = None
     started = time.monotonic()
+    acquired_start = None
     print(f'START {ident} CPUs={cpus} threads={args.threads}; monitor={sample_path}', flush=True)
     try:
         with log_path.open('w') as log, sample_path.open('w', newline='') as stream:
@@ -203,6 +222,8 @@ def main():
             while True:
                 elapsed = time.monotonic() - started
                 state = read_state(state_file)
+                if state and acquired_start is None:
+                    acquired_start = time.monotonic()
                 thermal = temperatures()
                 sample = dict(timestamp_utc=datetime.now(timezone.utc).isoformat(), elapsed_s=elapsed,
                               stage=state.get('stage'), repeat=state.get('repeat'),
@@ -212,18 +233,25 @@ def main():
                               mem_available_bytes=psutil.virtual_memory().available,
                               system_swap_used_bytes=psutil.swap_memory().used,
                               system_cpu_percent=psutil.cpu_percent(interval=None), **sampler.sample())
-                try:
-                    frequencies = psutil.cpu_freq(percpu=True)
-                    sample['pinned_cpu_frequency_mhz'] = json.dumps({cpu:frequencies[cpu].current for cpu in cpus if cpu < len(frequencies)})
-                except (OSError, NotImplementedError, TypeError):
-                    sample['pinned_cpu_frequency_mhz'] = '{}'
+                # psutil may return one entry per cpufreq policy on ARM,
+                # rather than one per core. Read each core's sysfs link directly.
+                frequencies = {}
+                for cpu in cpus:
+                    try:
+                        frequencies[cpu] = int(Path(f'/sys/devices/system/cpu/cpu{cpu}/cpufreq/scaling_cur_freq').read_text()) / 1000
+                    except (OSError, ValueError):
+                        pass
+                sample['pinned_cpu_frequency_mhz'] = json.dumps(frequencies)
                 if writer is None:
                     writer = csv.DictWriter(stream, fieldnames=list(sample))
                     writer.writeheader()
                 writer.writerow({**sample, 'process_tree_pids': json.dumps(sample['process_tree_pids'])})
                 stream.flush()
                 samples.append(sample)
-                reason = stop_reason(sample, elapsed, args.max_temp, args.timeout)
+                active_elapsed = time.monotonic() - acquired_start if acquired_start is not None else 0
+                reason = stop_reason(sample, active_elapsed, args.max_temp, args.timeout)
+                if acquired_start is None and elapsed >= 3600:
+                    reason = 'QUEUE_TIMEOUT'
                 if reason:
                     kill_child_group(child)
                     break
@@ -259,6 +287,7 @@ def main():
     summary = dict(model=ident, status='FAIL' if reason else 'PASS', reason=reason, error=error,
                    worker_returncode=child.returncode if child else None, command=command,
                    elapsed_including_load_and_warmup_s=time.monotonic()-started,
+                   queue_wait_s=(acquired_start-started) if acquired_start is not None else None,
                    limits={'max_temperature_c':args.max_temp, 'min_mem_available_bytes':64*1024*1024, 'timeout_s':args.timeout},
                    hardware=context, worker_rows=[str(path) for path in paths], monitor_csv=str(sample_path),
                    log=str(log_path), sample_interval_s=0.2,
