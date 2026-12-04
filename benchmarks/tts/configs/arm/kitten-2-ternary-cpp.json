@@ -1,0 +1,17 @@
+{
+  "id": "kitten-2-ternary-cpp",
+  "adapter": "benchmarks.tts.adapters.kitten_cpp",
+  "python": "benchmarks/tts/envs/arm-cpp/bin/python",
+  "model_dir": "benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2",
+  "device": "cpu",
+  "warmup": 2,
+  "options": {
+    "decoder": "student_w4",
+    "preset": "stable",
+    "languages": [
+      "pt"
+    ],
+    "binary": "benchmarks/tts/vendor/kitten-tts-2-cpp/build-arm/bin/kitten-tts-resident"
+  },
+  "scope": "PT-only; root coordinator selects BASE20wordcase, threads2, affinity6,7, three measured warm repeats"
+}

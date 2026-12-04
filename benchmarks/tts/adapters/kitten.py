@@ -13,6 +13,11 @@ class Adapter(BaseAdapter):
         self.family = config['family']
         self.voices = {'en': 'Otis', 'pt': 'Rafael' if self.family == 'mini' else 'Gustavo'}
         self.voices.update(self.options.get('voices', {}))
+        if 'languages' in self.options:
+            languages = set(self.options['languages'])
+            if not languages or not languages.issubset(self.voices):
+                raise ValueError('languages must select a nonempty subset of en/pt')
+            self.voices = {language: voice for language, voice in self.voices.items() if language in languages}
         self.model = KittenTTS2Tiny(str(self.model_dir), backend='onnx', device='cuda' if self.device.startswith('cuda') else self.device,
                                weights=self.options.get('quantization', 'int4'), threads=self.threads)
         # Official wrapper is lazy: materialize models and voice packs in load(),

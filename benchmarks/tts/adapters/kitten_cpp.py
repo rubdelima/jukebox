@@ -25,6 +25,11 @@ class Adapter(PythonAdapter):
             raise FileNotFoundError(binary)
         self.voices = {'en': 'Bruno', 'pt': 'PortugueseGrandpaFarm'}
         self.voices.update(self.options.get('voices', {}))
+        if 'languages' in self.options:
+            languages = set(self.options['languages'])
+            if not languages or not languages.issubset(self.voices):
+                raise ValueError('languages must select a nonempty subset of en/pt')
+            self.voices = {language: voice for language, voice in self.voices.items() if language in languages}
         self.temp = tempfile.TemporaryDirectory(prefix='jukebox-native-',
             dir='/dev/shm' if Path('/dev/shm').is_dir() else None)
         logs = bench / 'metrics/native_logs'

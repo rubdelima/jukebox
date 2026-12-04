@@ -1,0 +1,8 @@
+benchmarks/tts/models/kitten-2-mini/config.json
+benchmarks/tts/models/kitten-2-mini/vocab.json
+benchmarks/tts/models/kitten-2-mini/voices_pt.npz
+benchmarks/tts/models/kitten-2-mini/kitten_tts_2_mini_int4.onnx
+benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/config.json
+benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/model-tq2_1.gguf
+benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/student_w4/decoder.pt
+benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/student_w4/voices.json

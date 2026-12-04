@@ -1,0 +1,50 @@
+[
+  {
+    "model": "kitten-2-mini",
+    "path": "benchmarks/tts/models/kitten-2-mini/config.json",
+    "bytes": 18475,
+    "sha256": "fb960637bf495a6cd363044ca4fb5d358cb7eba7fb3eb233c1914455f64e72fa"
+  },
+  {
+    "model": "kitten-2-mini",
+    "path": "benchmarks/tts/models/kitten-2-mini/vocab.json",
+    "bytes": 1324,
+    "sha256": "b007200ac2a7973ac25c509f8346815076b9d9f33758cb0bfe4de99e2f58f851"
+  },
+  {
+    "model": "kitten-2-mini",
+    "path": "benchmarks/tts/models/kitten-2-mini/voices_pt.npz",
+    "bytes": 6792306,
+    "sha256": "83dc34bca3e2c454548d8d63cda7830aa22748cc1a0643fa5bdac445fe8f4f57"
+  },
+  {
+    "model": "kitten-2-mini",
+    "path": "benchmarks/tts/models/kitten-2-mini/kitten_tts_2_mini_int4.onnx",
+    "bytes": 47468831,
+    "sha256": "1b81e037d2381934d1c3d13dd63b5cbf7243cf78273d4135b5aa7288ff93d2a8"
+  },
+  {
+    "model": "kitten-2-ternary-cpp",
+    "path": "benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/config.json",
+    "bytes": 2435,
+    "sha256": "1b9ec1e0fe936b6233c0f25a984af52b1860f1704a7ad725f1d6aaa114a52599"
+  },
+  {
+    "model": "kitten-2-ternary-cpp",
+    "path": "benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/model-tq2_1.gguf",
+    "bytes": 1029076832,
+    "sha256": "c6ad7ee1dbda3fd7a2b3dc3b8b1689f4687f761b7bd6509569b5592f543548f7"
+  },
+  {
+    "model": "kitten-2-ternary-cpp",
+    "path": "benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/student_w4/decoder.pt",
+    "bytes": 312339253,
+    "sha256": "47ea803ad46a87f876c1b3b02f05e93dad15e4d2b58eafeb34884f52cdec0268"
+  },
+  {
+    "model": "kitten-2-ternary-cpp",
+    "path": "benchmarks/tts/models/kitten-2-ternary-cpp/KittenML/kitten-tts-2/c93cb7c271baa51d9ae8204d5277988906f235a2/cpp/student_w4/voices.json",
+    "bytes": 41084348,
+    "sha256": "5aa77686471a5fedfb6452322bce06d8bfdec8af33329aa24f450b9d71918d8b"
+  }
+]
